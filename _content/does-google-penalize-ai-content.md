@@ -42,7 +42,9 @@ The result is an average of every text the model knows, and Google already has t
 
 QuickTaxCalc, a UK tax calculator, is getting a lot of attention. According to the person behind it, AI agents built the whole site, from data research through hundreds of pages to publishing, and even picked the domain. The site is new and has almost no backlinks. Still, according to its owner, some pages already outrank Zoopla and Manchester City Council.
 
-We could not verify these claims independently. The example is useful anyway, because it shows what matters: data research came before writing, and every page answers a specific question better than what was on page one before.
+We could not verify these claims independently. In the discussion under a [LinkedIn post by our founder Darya Kablash](https://www.linkedin.com/feed/update/urn:li:activity:7505177386687160322/), two fair objections came up. Council and directory pages often sit at the top for such searches because they have existed for years, and hardly anyone ever optimized them, so beating them is a fairly low bar. Google also sometimes tests new pages for a while before their position settles. Searches where several companies actively compete would be the stronger test.
+
+The example still makes one thing clear: data research came before writing, every page answers a specific question, and the fact that AI wrote the text did not stop Google from showing it near the top.
 
 ## How we use AI so content ranks
 
@@ -56,12 +58,18 @@ At GetMarketing, AI writes the first draft. Search data, your knowledge and your
 6. **Your approval.** You read it, add what only you know and approve with one click. Nothing goes live without it.
 7. **Measure and improve.** Pages that bring no clicks after a few weeks get reworked instead of left to sit.
 
-## What this did in client projects
+## Rankings are only half the measurement
+
+Many buyers now ask ChatGPT or read Google's AI Overview before they click a search result. Those answers reward something different from the classic ranking. A good position depends on whether a page fully covers the search intent. Citations often go to the source that states one specific claim most clearly, such as a number in a single sentence. Some pages rank first and never get cited, and some short pages show up in AI answers all the time.
+
+That is why we measure both: clicks and positions from Search Console, and every month, which sources ChatGPT and Google's AI Overview name for our clients' buyer questions. We write so that key statements fit into one sentence and can be quoted without context.
+
+## Results from client projects
 
 - **Jewelry online shop:** About 15 new SEO pages a month, written with AI support and published to the shop automatically. Today the shop gets 383,943 organic visitors a month and ranks for 54,376 keywords. [See the case](/case-studies/jewelry-online-shop/)
-- **AI software startup Lovelaice:** 8 new pages from this exact process, and after two months 105% more clicks from people who did not search for the brand by name. One new glossary page reached page one for about 20 searches within 16 days, and Google's AI Overview now names the client for one of its main comparison searches. [See the case](/case-studies/ai-software-startup/)
+- **AI software startup Lovelaice:** Merged competing pages and built 8 new pages around the searches buyers actually make. After two months, 105% more clicks from people who did not search for the brand by name. One new glossary page reached page one for about 20 searches within 16 days, and Google's AI Overview now names the client for one of its main comparison searches. [See the case](/case-studies/ai-software-startup/)
 
-In both projects Google rewarded the pages because they were built for real searches, checked and improved over time. The share of AI text played no visible part.
+In both projects Google rewarded the pages because they were built for real searches, checked and improved over time.
 
 ## Signs of AI content that causes problems
 
@@ -83,6 +91,12 @@ Google does not require a label for regular website text. It recommends disclosu
 
 **How many AI articles can I publish per month?**
 Google gives no number. Volume becomes risky once it outpaces review and nobody reads and measures every page anymore. That pattern is exactly what scaled content abuse describes. The jewelry shop published about 15 pages a month.
+
+**Can a fully autonomous AI pipeline rank for the long term?**
+In the short term, yes, as examples like QuickTaxCalc show. The risk comes with the next Google updates: if no person checks whether a page matches the search intent and whether the facts hold, small errors pile up until Google rates the whole site as unhelpful. That is why no page goes live without approval with us. As the saying goes, a fool with a tool is still a fool, and with AI that is truer than ever.
+
+**Didn't the latest spam update finish off AI content?**
+Google's spam updates target large numbers of pages without value. Because much of that is produced with AI today, AI sites are often hit. According to the Ahrefs analysis, though, pages with AI text still make up most of the top results. What counts is whether a site fits that pattern.
 
 **Does a copywriter write better than AI?**
 A good copywriter with a brief writes better than AI without one. Give both the same search data, the same expertise and the same approval step, and quality evens out, while AI is many times faster and cheaper.

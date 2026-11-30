@@ -42,7 +42,9 @@ Heraus kommt ein Durchschnitt aller Texte, die das Modell kennt, und diesen Durc
 
 Viel diskutiert wird gerade QuickTaxCalc, ein britischer Steuerrechner. Nach Angaben des Betreibers haben KI-Agenten die gesamte Seite aufgebaut, von der Datenrecherche über die Erstellung Hunderter Seiten bis zur Veröffentlichung, und sogar die Domain ausgesucht. Die Website ist neu und hat kaum Backlinks. Trotzdem ranken einzelne Seiten laut Betreiber bereits vor Zoopla und dem Manchester City Council.
 
-Unabhängig prüfen konnten wir diese Angaben nicht. Interessant ist das Beispiel trotzdem, weil es zeigt, worauf es ankommt: Vor dem Schreiben stand eine Datenrecherche, und jede Seite beantwortet eine konkrete Frage besser als das, was vorher auf Seite eins stand.
+Unabhängig prüfen konnten wir diese Angaben nicht. In der Diskussion unter einem [LinkedIn-Beitrag unserer Gründerin Darya Kablash](https://www.linkedin.com/feed/update/urn:li:activity:7505177386687160322/) kamen dazu zwei berechtigte Einwände. Behörden- und Verzeichnisseiten stehen bei solchen Suchen oft weit oben, weil sie schon lange existieren, und kaum jemand hat sie je dafür optimiert. Wer sie überholt, nimmt also eine eher niedrige Hürde. Außerdem testet Google neue Seiten manchmal eine Weile, bevor sich ihre Position einpendelt. Aussagekräftiger sind Suchbegriffe, um die mehrere Anbieter aktiv kämpfen.
+
+Etwas zeigt das Beispiel trotzdem deutlich: Vor dem Schreiben stand eine Datenrecherche, jede Seite beantwortet eine konkrete Frage, und dass die Texte von KI stammen, hat Google nicht davon abgehalten, sie weit oben zu zeigen.
 
 ## Wie wir KI einsetzen, damit Inhalte ranken
 
@@ -56,12 +58,18 @@ Bei GetMarketing schreibt die KI den Entwurf vor. Welche Seite entsteht, was dar
 6. **Deine Freigabe.** Du liest, ergänzt, was nur du weißt, und gibst mit einem Klick frei. Ohne Freigabe geht nichts live.
 7. **Messen und nachbessern.** Seiten, die nach einigen Wochen keine Klicks bringen, werden überarbeitet und bleiben nicht einfach liegen.
 
-## Was das in Kundenprojekten gebracht hat
+## Rankings sind nur die halbe Messung
+
+Viele Käufer fragen heute zuerst ChatGPT oder lesen Googles KI-Übersicht, bevor sie auf ein Suchergebnis klicken. Diese Antworten belohnen etwas anderes als die klassische Rangliste. Für eine gute Position zählt, ob eine Seite die Suchabsicht vollständig abdeckt. Zitiert wird häufig die Quelle, die eine konkrete Aussage am klarsten formuliert, etwa eine Zahl in einem einzigen Satz. So gibt es Seiten auf Platz 1, die nie zitiert werden, und kurze Seiten, die ständig in KI-Antworten auftauchen.
+
+Deshalb messen wir beides: Klicks und Positionen aus der Search Console und jeden Monat, welche Quellen ChatGPT und Googles KI-Übersicht bei den Käuferfragen unserer Kunden nennen. Die Texte schreiben wir so, dass zentrale Aussagen in einem Satz stehen und sich ohne Kontext zitieren lassen.
+
+## Ergebnisse aus Kundenprojekten
 
 - **Schmuck-Onlineshop:** Rund 15 neue SEO-Seiten pro Monat, mit KI-Unterstützung geschrieben und automatisiert im Shop veröffentlicht. Heute kommen 383.943 organische Besucher im Monat, die Seite rankt für 54.376 Keywords. [Zum Case](/de/referenzen/schmuck-onlineshop/)
-- **KI-Software-Startup Lovelaice:** 8 neue Seiten aus genau diesem Ablauf, nach zwei Monaten 105 % mehr Klicks von Menschen, die nicht nach dem Markennamen gesucht haben. Eine neue Glossarseite stand nach 16 Tagen für rund 20 Suchen auf Seite eins, und Googles KI-Übersicht nennt den Kunden bei einer seiner wichtigsten Vergleichssuchen. [Zum Case](/de/referenzen/ki-software-startup/)
+- **KI-Software-Startup Lovelaice:** Konkurrierende Seiten zusammengeführt und 8 neue Seiten gezielt auf die Suchen der Käufer ausgerichtet. Nach zwei Monaten kamen 105 % mehr Klicks von Menschen, die nicht nach dem Markennamen gesucht haben. Eine neue Glossarseite stand nach 16 Tagen für rund 20 Suchen auf Seite eins, und Googles KI-Übersicht nennt den Kunden bei einer seiner wichtigsten Vergleichssuchen. [Zum Case](/de/referenzen/ki-software-startup/)
 
-In beiden Projekten hat Google die Seiten belohnt, weil sie auf echte Suchen zugeschnitten, geprüft und laufend verbessert wurden. Der Anteil an KI-Text spielte dafür keine erkennbare Rolle.
+In beiden Projekten hat Google die Seiten belohnt, weil sie auf echte Suchen zugeschnitten, geprüft und laufend verbessert wurden.
 
 ## Woran du KI-Content erkennst, der Probleme macht
 
@@ -83,6 +91,12 @@ Google verlangt für normale Website-Texte keine Kennzeichnung. Es empfiehlt Tra
 
 **Wie viele KI-Artikel kann ich pro Monat veröffentlichen?**
 Google nennt keine Zahl. Gefährlich wird Menge dann, wenn sie die Prüfung überholt und niemand mehr jede Seite liest und misst. Genau dieses Muster fällt unter Scaled Content Abuse. Im Schmuck-Shop waren es rund 15 Seiten im Monat.
+
+**Kann eine komplett autonome KI-Pipeline dauerhaft ranken?**
+Kurzfristig ja, das zeigen Beispiele wie QuickTaxCalc. Das Risiko kommt mit den nächsten Google-Updates: Wenn kein Mensch prüft, ob eine Seite die Suchabsicht trifft und ob die Fakten stimmen, häufen sich kleine Fehler, bis Google die ganze Website als wenig hilfreich einstuft. Deshalb geht bei uns keine Seite ohne Freigabe live. Im Englischen gibt es dafür den Satz „A fool with a tool is still a fool“, und mit KI gilt er mehr denn je.
+
+**Hat das letzte Spam-Update KI-Content nicht ohnehin erledigt?**
+Googles Spam-Updates richten sich gegen massenhaft erstellte Seiten ohne Mehrwert. Weil ein großer Teil davon heute mit KI produziert wird, trifft es oft KI-Websites. Seiten mit KI-Anteil stellen laut der Ahrefs-Analyse aber weiterhin den Großteil der Top-Ergebnisse. Entscheidend ist, ob eine Website zu diesem Muster gehört.
 
 **Schreibt ein Texter bessere Texte als eine KI?**
 Ein guter Texter mit Briefing schreibt bessere Texte als eine KI ohne Briefing. Bekommen beide dieselben Suchdaten, dasselbe Fachwissen und dieselbe Freigabe, gleicht sich die Qualität weitgehend an, und die KI ist um ein Vielfaches schneller und günstiger.
