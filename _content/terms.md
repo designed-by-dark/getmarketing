@@ -1,4 +1,4 @@
-# General Terms and Conditions of GetMarketing
+# Terms of Service of GetMarketing
 
 Last updated: 30 November 2026
 
