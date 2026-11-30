@@ -345,7 +345,7 @@ def support(lang):
             ("Something on my website looks wrong after a change. What now?", f"Every change shows before and after and can be undone with one click in your GetMarketing account. If you are unsure, send us the link to the page by <a href=\"{SUPPORT_WA}\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> or <a href=\"mailto:{SUPPORT_MAIL}\">email</a> and we will look at&nbsp;it."),
             ("I need an invoice or want to change billing details.", f"Write to <a href=\"mailto:{SUPPORT_MAIL}\">{SUPPORT_MAIL}</a> with your domain and the details you need&nbsp;changed."),
             f[10], f[7], f[8],
-            ("How do you handle my data?", "We only use your details to answer your request and to run the service. Everything else is in our <a href=\"/datenschutz-en.html\">privacy policy</a>.")]
+            ("How do you handle my data?", "We only use your details to answer your request and to run the service. Everything else is in our <a href=\"/privacy/\">privacy policy</a>.")]
         body = "\n\n".join([
             sup_cards("How to reach&nbsp;us", items, "Contact", "contact"),
             faq_section(lang, faq_items, sec_id="support-faq"),
@@ -367,7 +367,7 @@ def support(lang):
             ("Auf meiner Website sieht nach einer Änderung etwas falsch aus. Was jetzt?", f"Jede Änderung zeigt vorher und nachher und lässt sich in deinem GetMarketing-Konto mit einem Klick zurücknehmen. Wenn du unsicher bist, schick uns den Link zur Seite per <a href=\"{SUPPORT_WA}\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> oder <a href=\"mailto:{SUPPORT_MAIL}\">E-Mail</a>, und wir schauen es uns&nbsp;an."),
             ("Ich brauche eine Rechnung oder möchte Rechnungsdaten ändern.", f"Schreib an <a href=\"mailto:{SUPPORT_MAIL}\">{SUPPORT_MAIL}</a> mit deiner Domain und den Angaben, die geändert werden&nbsp;sollen."),
             f[10], f[7], f[8],
-            ("Wie geht ihr mit meinen Daten um?", "Wir nutzen deine Angaben nur, um deine Anfrage zu beantworten und den Dienst zu erbringen. Alles Weitere steht in unserer <a href=\"/datenschutz.html\">Datenschutzerklärung</a>.")]
+            ("Wie geht ihr mit meinen Daten um?", "Wir nutzen deine Angaben nur, um deine Anfrage zu beantworten und den Dienst zu erbringen. Alles Weitere steht in unserer <a href=\"/de/datenschutz/\">Datenschutzerklärung</a>.")]
         body = "\n\n".join([
             sup_cards("So erreichst du&nbsp;uns", items, "Kontakt", "kontakt"),
             faq_section(lang, faq_items, sec_id="support-faq"),
