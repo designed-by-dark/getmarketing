@@ -4,7 +4,7 @@
 Copy lives in _content/agb.md and _content/terms.md. Head, nav and footer come from
 de/impressum/index.html and legal-notice/index.html.
   python3 _tools/build_agb.py
-Writes de/agb/index.html and terms/index.html.
+Writes de/agb/index.html and terms-of-service/index.html.
 """
 import html, pathlib, re
 
@@ -106,14 +106,14 @@ def toc(md, label):
 
 CFG = {
     "de": dict(src=ROOT / "_content" / "agb.md", tpl=ROOT / "de" / "impressum" / "index.html", out=ROOT / "de" / "agb" / "index.html",
-               url="/de/agb/", alt="/terms/", tpl_title="Impressum — GetMarketing", title="AGB — GetMarketing",
+               url="/de/agb/", alt="/terms-of-service/", tpl_title="Impressum — GetMarketing", title="AGB — GetMarketing",
                h1="Allgemeine Geschäftsbedingungen", toc="Inhalt",
                desc="Allgemeine Geschäftsbedingungen für die Nutzung der Software GetMarketing.",
                meta="Anbieterin: Darya Kablash, handelnd unter „GetMarketing“, Berlin", note="",
                src_links='<a href="/de/impressum/">Impressum</a> · <a href="/de/datenschutz/">Datenschutzerklärung</a>'),
-    "en": dict(src=ROOT / "_content" / "terms.md", tpl=ROOT / "legal-notice" / "index.html", out=ROOT / "terms" / "index.html",
-               url="/terms/", alt="/de/agb/", tpl_title="Legal Notice — GetMarketing", title="Terms and Conditions — GetMarketing",
-               h1="Terms and Conditions", toc="Contents",
+    "en": dict(src=ROOT / "_content" / "terms.md", tpl=ROOT / "legal-notice" / "index.html", out=ROOT / "terms-of-service" / "index.html",
+               url="/terms-of-service/", alt="/de/agb/", tpl_title="Legal Notice — GetMarketing", title="Terms of Service — GetMarketing",
+               h1="Terms of Service", toc="Contents",
                desc="General terms and conditions for using the GetMarketing software.",
                meta="Provider: Darya Kablash, trading as “GetMarketing”, Berlin, Germany",
                note='<p class="agb-note">This English version is a convenience translation. The contract language is German, and only the <a href="/de/agb/">German version</a> is legally binding.</p>',
