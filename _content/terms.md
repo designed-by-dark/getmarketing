@@ -8,7 +8,7 @@ Last updated: 30 November 2026
 2. These terms apply to all contracts for the use of GetMarketing. The customer’s own terms of business or purchasing conditions do not apply, even if we do not expressly object to them or provide services in knowledge of them.
 3. The contract consists of the following documents, in this order of precedence:
    1. the booking with domain, plan, price and monthly commitment (the “Start” page and the “Your marketing plan” preview),
-   2. the [data processing agreement (DPA, Annex 1)](/de/avv/) for all questions concerning the processing of personal data,
+   2. the [data processing agreement (DPA, Annex 1)](/data-processing-agreement/) for all questions concerning the processing of personal data,
    3. these terms.
    For Enterprise customers, a separate written contract takes precedence over all other documents insofar as it expressly provides otherwise.
 
@@ -161,7 +161,7 @@ Last updated: 30 November 2026
 
 ## § 19 Data and data protection
 
-1. Insofar as GetMarketing processes personal data on behalf of the customer, the [data processing agreement under Art. 28 GDPR (Annex 1)](/de/avv/) applies. It becomes part of the contract upon booking; a separate signature is not required.
+1. Insofar as GetMarketing processes personal data on behalf of the customer, the [data processing agreement under Art. 28 GDPR (Annex 1)](/data-processing-agreement/) applies. It becomes part of the contract upon booking; a separate signature is not required.
 2. Database and files are located in Germany (Hetzner Online GmbH). Sub-processors are listed in the privacy policy and in the DPA. Some are located in the USA (e.g. Anthropic for AI, Resend for email); transfers are based on the EU Standard Contractual Clauses or the EU-US Data Privacy Framework.
 3. We store the customer’s access credentials (CMS, Google, social accounts) in encrypted form. We only access Google data in read-only mode.
 4. We do not use a customer’s content, documents, comments and corrections to train AI models or for other customers, unless the customer expressly agrees. Under their business terms, our AI providers do not use the data for training. Excepted are general style rules from the quality review and pure counts (e.g. share of approved drafts per industry), which are only evaluated in aggregate across at least 5 customers and without texts, domains or company names.

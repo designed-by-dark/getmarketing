@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """AGB pages: German (binding, contract language), an English convenience translation,
-and the AVV (Anlage 1 to the AGB, German only).
+and the AVV (Anlage 1 to the AGB) in German with an English convenience translation.
 
-Copy lives in _content/agb.md, _content/terms.md and _content/avv.md. Head, nav and footer come from
+Copy lives in _content/agb.md, terms.md, avv.md and dpa.md. Head, nav and footer come from
 de/impressum/index.html and legal-notice/index.html.
   python3 _tools/build_agb.py
-Writes de/agb/index.html, terms-of-service/index.html and de/avv/index.html.
+Writes de/agb/, terms-of-service/, de/avv/ and data-processing-agreement/ (index.html each).
 """
 import html, pathlib, re
 
@@ -25,8 +25,8 @@ def anchor(title):
     m = re.match(r"§\s*(\d+)", title)
     if m:
         return "p" + m.group(1)
-    m = re.match(r"Anlage ([A-Z])\b", title)
-    return "anlage-" + m.group(1).lower() if m else ""
+    m = re.match(r"(Anlage|Annex) ([A-Z])\b", title)
+    return f"{m.group(1).lower()}-{m.group(2).lower()}" if m else ""
 
 
 def convert(md):
@@ -150,11 +150,18 @@ CFG = {
                note='<p class="agb-note">This English version is a convenience translation. The contract language is German, and only the <a href="/de/agb/">German version</a> is legally binding.</p>',
                src_links='<a href="/legal-notice/">Legal Notice</a> · <a href="/privacy/">Privacy Policy</a>'),
     "avv": dict(src=ROOT / "_content" / "avv.md", tpl=ROOT / "de" / "impressum" / "index.html", out=ROOT / "de" / "avv" / "index.html",
-               url="/de/avv/", alt=None, tpl_title="Impressum — GetMarketing", title="AVV — GetMarketing",
+               url="/de/avv/", alt="/data-processing-agreement/", tpl_title="Impressum — GetMarketing", title="AVV — GetMarketing",
                h1="Vertrag zur Auftragsverarbeitung", toc="Inhalt",
                desc="Vertrag zur Auftragsverarbeitung (AVV) nach Art. 28 DSGVO, Anlage 1 zu den AGB von GetMarketing.",
                meta='Anlage 1 zu den <a href="/de/agb/">AGB</a> · Auftragsverarbeiterin: Darya Kablash, handelnd unter „GetMarketing“, Berlin', note="",
                src_links='<a href="/de/agb/">AGB</a> · <a href="/de/datenschutz/">Datenschutzerklärung</a> · <a href="/de/impressum/">Impressum</a>'),
+    "dpa": dict(src=ROOT / "_content" / "dpa.md", tpl=ROOT / "legal-notice" / "index.html", out=ROOT / "data-processing-agreement" / "index.html",
+               url="/data-processing-agreement/", alt="/de/avv/", tpl_title="Legal Notice — GetMarketing", title="Data Processing Agreement — GetMarketing",
+               h1="Data Processing Agreement", toc="Contents", lang="en",
+               desc="Data processing agreement (DPA) under Art. 28 GDPR, Annex 1 to the GetMarketing Terms of Service.",
+               meta='Annex 1 to the <a href="/terms-of-service/">Terms of Service</a> · Processor: Darya Kablash, trading as “GetMarketing”, Berlin, Germany',
+               note='<p class="agb-note">This English version is a convenience translation. The contract language is German, and only the <a href="/de/avv/">German version</a> is legally binding.</p>',
+               src_links='<a href="/terms-of-service/">Terms of Service</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/legal-notice/">Legal Notice</a>'),
 }
 
 
@@ -167,7 +174,7 @@ def build(lang):
     s = s.replace(f"<title>{c['tpl_title']}</title>", f"<title>{c['title']}</title>", 1)
     alt = c["alt"] or "/"  # pages without a translation switch to the other language's home page
     if c["alt"]:
-        en, de = (c["url"], c["alt"]) if lang == "en" else (c["alt"], c["url"])
+        en, de = (c["url"], c["alt"]) if c.get("lang", lang) == "en" else (c["alt"], c["url"])
         alts = f'<link rel="alternate" hreflang="en" href="{SITE}{en}" />\n<link rel="alternate" hreflang="de" href="{SITE}{de}" />\n'
     else:
         alts = ""
@@ -194,5 +201,5 @@ def build(lang):
 
 
 if __name__ == "__main__":
-    for lang in ("de", "en", "avv"):
+    for lang in ("de", "en", "avv", "dpa"):
         build(lang)
