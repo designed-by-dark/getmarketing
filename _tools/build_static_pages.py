@@ -197,6 +197,11 @@ def offer_ld(lang):
 # ======================================================================
 # PRICING
 # ======================================================================
+def fq(lang, en_question):
+    """FAQ item from site_faq by its English question, so the order there can change safely."""
+    return FAQ[lang][[q for q, _ in FAQ["en"]].index(en_question)]
+
+
 def pricing(lang):
     en = lang == "en"
     f = FAQ[lang]
@@ -204,9 +209,8 @@ def pricing(lang):
         faq_items = [
             ("I have several shops or brands. What do I pay?", "One plan per domain, all in one cockpit. Three shops cost 3 × €249 a month. There is no separate multi-brand&nbsp;plan."),
             ("Is there a setup fee?", "No. Onboarding is part of the first&nbsp;month."),
-            f[8],
             ("What does Enterprise cost exactly?", "It starts with a free diagnosis. A foundation sprint costs from €990 one time, ongoing work from €750 a month per domain, with a minimum of 3 months and monthly after that. After the diagnosis you get a fixed offer. <a href=\"/enterprise/\">More about Enterprise</a>."),
-            f[4], f[9], f[7]]
+            fq(lang, "Do you run paid ads?"), fq(lang, "Can I cancel, and what happens to my content?"), fq(lang, "When will I see results?")]
         body = "\n\n".join([
             "{OFFER}",
             split("What the €249 plan&nbsp;includes", ul([
@@ -248,9 +252,8 @@ def pricing(lang):
         faq_items = [
             ("Ich habe mehrere Shops oder Marken. Was zahle ich?", "Ein Tarif pro Domain, alles in einem Cockpit. Drei Shops kosten 3 × 249 € im Monat. Einen eigenen Tarif für mehrere Marken gibt es&nbsp;nicht."),
             ("Gibt es eine Einrichtungsgebühr?", "Nein. Das Onboarding ist im ersten Monat&nbsp;enthalten."),
-            f[8],
             ("Was kostet Enterprise genau?", "Es beginnt mit einer kostenlosen Diagnose. Ein Fundament-Sprint kostet einmalig ab 990 €, die laufende Umsetzung ab 750 € im Monat pro Domain, mit 3 Monaten Mindestlaufzeit und danach monatlich kündbar. Nach der Diagnose bekommst du ein festes Angebot. <a href=\"/de/enterprise/\">Mehr zu Enterprise</a>."),
-            f[4], f[9], f[7]]
+            fq(lang, "Do you run paid ads?"), fq(lang, "Can I cancel, and what happens to my content?"), fq(lang, "When will I see results?")]
         body = "\n\n".join([
             "{OFFER}",
             split("Was im Tarif für 249 € drin&nbsp;ist", ul([
@@ -344,7 +347,7 @@ def support(lang):
             ("What should I write in my message?", "Your domain, what you wanted to do and what happened instead. A screenshot or the link to the page helps us answer in one go instead of asking&nbsp;back."),
             ("Something on my website looks wrong after a change. What now?", f"Every change shows before and after and can be undone with one click in your GetMarketing account. If you are unsure, send us the link to the page by <a href=\"{SUPPORT_WA}\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> or <a href=\"mailto:{SUPPORT_MAIL}\">email</a> and we will look at&nbsp;it."),
             ("I need an invoice or want to change billing details.", f"Write to <a href=\"mailto:{SUPPORT_MAIL}\">{SUPPORT_MAIL}</a> with your domain and the details you need&nbsp;changed."),
-            f[10], f[7], f[8],
+            fq(lang, "Can I cancel, and what happens to my content?"), fq(lang, "Which systems does it work with?"), fq(lang, "When will I see results?"),
             ("How do you handle my data?", "We only use your details to answer your request and to run the service. Everything else is in our <a href=\"/privacy/\">privacy policy</a>.")]
         body = "\n\n".join([
             sup_cards("How to reach&nbsp;us", items, "Contact", "contact"),
@@ -366,7 +369,7 @@ def support(lang):
             ("Was sollte in meiner Nachricht stehen?", "Deine Domain, was du machen wolltest und was stattdessen passiert ist. Ein Screenshot oder der Link zur Seite hilft, damit wir gleich antworten können, statt&nbsp;nachzufragen."),
             ("Auf meiner Website sieht nach einer Änderung etwas falsch aus. Was jetzt?", f"Jede Änderung zeigt vorher und nachher und lässt sich in deinem GetMarketing-Konto mit einem Klick zurücknehmen. Wenn du unsicher bist, schick uns den Link zur Seite per <a href=\"{SUPPORT_WA}\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> oder <a href=\"mailto:{SUPPORT_MAIL}\">E-Mail</a>, und wir schauen es uns&nbsp;an."),
             ("Ich brauche eine Rechnung oder möchte Rechnungsdaten ändern.", f"Schreib an <a href=\"mailto:{SUPPORT_MAIL}\">{SUPPORT_MAIL}</a> mit deiner Domain und den Angaben, die geändert werden&nbsp;sollen."),
-            f[10], f[7], f[8],
+            fq(lang, "Can I cancel, and what happens to my content?"), fq(lang, "Which systems does it work with?"), fq(lang, "When will I see results?"),
             ("Wie geht ihr mit meinen Daten um?", "Wir nutzen deine Angaben nur, um deine Anfrage zu beantworten und den Dienst zu erbringen. Alles Weitere steht in unserer <a href=\"/de/datenschutz/\">Datenschutzerklärung</a>.")]
         body = "\n\n".join([
             sup_cards("So erreichst du&nbsp;uns", items, "Kontakt", "kontakt"),
