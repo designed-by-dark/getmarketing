@@ -6,23 +6,26 @@ Idempotent: replaces the existing FAQ section and its FAQPage JSON-LD on every r
 """
 import pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from site_faq import faq_section, faq_ld
+from site_faq import FAQ, faq_section, faq_ld
 from no_orphans import fix
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = {"en": (ROOT / "index.html", "pricing"), "de": (ROOT / "de" / "index.html", "preise")}
+# questions the pricing page keeps but the homepage leaves out
+HOME_SKIP = {"Is there a cheaper plan for small companies or startups?", "Gibt es einen günstigeren Tarif für kleine Firmen oder Startups?"}
 LD_START, LD_END = "<!-- FAQ JSON-LD (from _tools/site_faq.py) -->", "<!-- /FAQ JSON-LD -->"
 
 for lang, (path, pricing_id) in PAGES.items():
     s = path.read_text()
-    sec = "<!-- ===== FAQ (from _tools/site_faq.py) ===== -->\n" + faq_section(lang)
+    items = [x for x in FAQ[lang] if x[0] not in HOME_SKIP]
+    sec = "<!-- ===== FAQ (from _tools/site_faq.py) ===== -->\n" + faq_section(lang, items)
     if 'class="lp-sec lp-faq" id="faq"' in s:
         s = re.sub(r'<!-- ===== FAQ \(from _tools/site_faq.py\) ===== -->\n<section class="lp-sec lp-faq" id="faq">.*?</section>', lambda m: sec, s, count=1, flags=re.S)
     else:
         m = re.search(r'<section id="' + pricing_id + r'" class="offer-section">.*?</section>\n', s, re.S)
         assert m, (lang, "pricing section")
         s = s[:m.end()] + "\n" + sec + "\n" + s[m.end():]
-    ld = LD_START + "\n" + faq_ld(lang) + "\n" + LD_END
+    ld = LD_START + "\n" + faq_ld(lang, items) + "\n" + LD_END
     if LD_START in s:
         s = re.sub(re.escape(LD_START) + r".*?" + re.escape(LD_END), lambda m: ld, s, count=1, flags=re.S)
     else:
