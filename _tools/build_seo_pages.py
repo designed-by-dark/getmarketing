@@ -35,7 +35,7 @@ SHORT = {"ai-blog-writing": "AI Blog Writing", "ai-marketing-automation": "AI Ma
          "b2b-lead-generation-strategies": "B2B Lead Generation Strategies", "virtual-cmo": "Virtual CMO",
          "b2b-leadgenerierung-strategien": "B2B-Leadgenerierung: Strategien", "ki-blogartikel-schreiben": "KI-Blogartikel",
          "ki-marketing-automatisierung": "KI-Marketing-Automatisierung", "ki-marketingteam": "KI-Marketingteam", "virtueller-cmo": "Virtueller CMO",
-         "bestraft-google-ki-content": "Bestraft Google KI-Content?", "does-google-penalize-ai-content": "Does Google Penalize AI Content?"}
+         "bestraft-google-ki-content": "Bestraft Google KI-Content?", "does-google-penalize-ai-content": "Does Google Penalise AI Content?"}
 
 ALT = {**PAIRS, **{en: de for de, en in PAIRS.items()}}
 TODAY = datetime.date.today().isoformat()
@@ -83,7 +83,7 @@ def cta_buttons(line, lang, ghost_second=True):
 
 def parse(md):
     lines = md.split("\n"); meta = {}
-    while lines and re.match(r"^(TITLE|DESCRIPTION):", lines[0]):
+    while lines and re.match(r"^(TITLE|DESCRIPTION|TYPE|DATE|EYEBROW):", lines[0]):
         k, v = lines.pop(0).split(":", 1); meta[k.lower()] = v.strip()
     blocks, i = [], 0
     while i < len(lines):
@@ -514,14 +514,153 @@ def build_tool(p):
         s = s.replace("</head>", f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>', 1)
     path.write_text(no_orphans(s))
 
+# ---------- Blog posts (TYPE: blog) ----------
+BLOG_T = {
+ "de": dict(toc="Inhalt", read="Min. Lesezeit", updated="Aktualisiert am", role="Gründerin von GetMarketing",
+            bio="Darya Kablash hat GetMarketing gegründet und leitet das Wachstum bei Invictus Lead Generation. Sie baut seit Jahren SEO- und Content-Systeme für kleine und mittlere Unternehmen.",
+            months=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],
+            src=("quellen",), btn="Website kostenlos prüfen"),
+ "en": dict(toc="Contents", read="min read", updated="Updated", role="Founder of GetMarketing",
+            bio="Darya Kablash founded GetMarketing and leads growth at Invictus Lead Generation. She has spent years building SEO and content systems for small and mid-sized companies.",
+            months=["January","February","March","April","May","June","July","August","September","October","November","December"],
+            src=("sources",), btn="Check your website for free"),
+}
+
+def slugify(s):
+    s = plain(s).lower()
+    for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")): s = s.replace(a, b)
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+def blog_h1(h1):
+    # **word** in the H1 becomes the lime bar
+    return re.sub(r"\*\*(.+?)\*\*", r'<span class="hl">\1</span>', html.escape(h1, quote=False))
+
+def blog_blocks(blocks, lang):
+    out = []
+    for k, v in blocks:
+        if k == "p": out.append(f"<p>{inline(' '.join(v))}</p>")
+        elif k == "h3": out.append(f"<h3>{inline(v)}</h3>")
+        elif k == "ul": out.append("<ul>" + "".join(f"<li>{inline(x)}</li>" for x in v) + "</ul>")
+        elif k == "ol": out.append('<ol class="steps">' + "".join(f"<li>{inline(x)}</li>" for x in v) + "</ol>")
+        elif k == "table":
+            head, *rows = v
+            out.append('<div class="post-table"><table><thead><tr>' + "".join(f"<th>{inline(c)}</th>" for c in head) + "</tr></thead><tbody>"
+                       + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in rows) + "</tbody></table></div>")
+        elif k == "cta":
+            out.append(f'<p><a class="blog-btn" href="{T[lang]["start"]}">{esc(BLOG_T[lang]["btn"])} →</a></p>')
+    return "".join(out)
+
+def build_blog(p):
+    lang, t, B = p["lang"], T[p["lang"]], BLOG_T[p["lang"]]
+    blocks = p["blocks"]
+    h1 = next(v for k, v in blocks if k == "h1")
+    rest = blocks[blocks.index(("h1", h1)) + 1:]
+    lead, body = [], []
+    for i, (k, v) in enumerate(rest):
+        if k == "h2": body = rest[i:]; break
+        if k == "p": lead.append(" ".join(v))
+    secs = sections_of(body)
+    closing = None
+    if secs and any(k == "cta" for k, _ in secs[-1][1]): closing = secs.pop()
+    faq, parts, toc = [], [], []
+    for h2, bs in secs:
+        sid = slugify(h2); low = h2.lower()
+        if is_faq(h2, lang):
+            pairs = faq_pairs(bs); faq.extend(pairs)
+            items = "".join(f'<details><summary>{inline(q)}</summary>' + "".join(f"<p>{inline(a)}</p>" for a in ans) + "</details>" for q, ans in pairs)
+            parts.append(f'<section class="post-faq"><h2 id="{sid}">{inline(h2)}</h2>{items}</section>'); toc.append((sid, h2)); continue
+        if any(w == low for w in B["src"]):
+            parts.append(f'<section class="post-sources"><h2 id="{sid}">{inline(h2)}</h2>{blog_blocks(bs, lang)}</section>'); continue
+        parts.append(f'<h2 id="{sid}">{inline(h2)}</h2>{blog_blocks(bs, lang)}'); toc.append((sid, h2))
+    words = len(re.findall(r"\w+", " ".join(" ".join(v) if isinstance(v, list) and v and isinstance(v[0], str) else str(v) for _, v in blocks)))
+    mins = max(1, round(words / 220))
+    d = datetime.date.fromisoformat(p.get("date") or TODAY)
+    date_txt = f"{d.day}. {B['months'][d.month-1]} {d.year}" if lang == "de" else f"{d.day} {B['months'][d.month-1]} {d.year}"
+    url = f'{SITE}/{p["slug"]}/'
+    de_s, en_s = (p["slug"], ALT[p["slug"]]) if lang == "de" else (ALT[p["slug"]], p["slug"])
+    ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": plain(h1), "description": p["desc"], "url": url, "mainEntityOfPage": url,
+           "inLanguage": lang, "datePublished": d.isoformat(), "dateModified": d.isoformat(), "image": SITE + "/logo.jpg",
+           "author": {"@type": "Person", "name": "Darya Kablash", "url": "https://www.linkedin.com/in/darya-kablash/", "jobTitle": B["role"]},
+           "publisher": {"@type": "Organization", "name": "GetMarketing", "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "/logo.jpg"}}}]
+    if faq:
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(" ".join(a))}} for q, a in faq]})
+    ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
+    toc_html = f'<nav class="post-toc" aria-label="{B["toc"]}"><span>{B["toc"]}</span><ol>' + "".join(f'<li><a href="#{i}">{inline(h)}</a></li>' for i, h in toc) + "</ol></nav>"
+    cta_html = ""
+    if closing:
+        txt = " ".join(" ".join(v) for k, v in closing[1] if k == "p")
+        cta_html = (f'<aside class="blog-cta"><h2>{inline(closing[0])}</h2><p>{inline(txt)}</p>'
+                    f'<a class="blog-btn" href="{t["start"]}">{esc(B["btn"])} →</a></aside>')
+    H = home_parts(lang)
+    return f'''<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{esc(p["title"])}</title>
+<meta name="description" content="{esc(p["desc"])}" />
+<link rel="canonical" href="{url}" />
+<link rel="alternate" hreflang="de" href="{SITE}/{de_s}/" />
+<link rel="alternate" hreflang="en" href="{SITE}/{en_s}/" />
+<link rel="alternate" hreflang="x-default" href="{SITE}/{en_s}/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="{esc(p["title"])}" />
+<meta property="og:description" content="{esc(p["desc"])}" />
+<meta property="og:url" content="{url}" />
+<meta property="og:image" content="{SITE}/logo.jpg" />
+<meta property="article:published_time" content="{d.isoformat()}" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="/logo.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/home.css?v=1" />
+<link rel="stylesheet" href="/home-hero.css?v=15" />
+<link rel="stylesheet" href="/theme.css?v=30" />
+<link rel="stylesheet" href="/blog.css?v=1" />
+{ld_html}
+<script defer src="/site.js?v=3"></script>
+<script defer src="/analytics.js"></script>
+<script defer src="/nav-menu.js?v=3"></script>
+</head>
+<body class="blog">
+<!-- generated from _content/{p["file"]} by _tools/build_seo_pages.py, edit the markdown, not this file -->
+{nav_for(lang, "/" + ALT[p["slug"]] + "/")}
+
+<header class="blog-hero">
+  <div class="blog-hero-inner">
+    {f'<span class="blog-eyebrow">{esc(p["eyebrow"])}</span>' if p.get("eyebrow") else ""}
+    <h1>{blog_h1(h1)}</h1>
+    {f'<p class="blog-lead">{inline(" ".join(lead))}</p>' if lead else ""}
+    <div class="blog-meta"><img src="/darya.jpg" alt="" width="40" height="40" /><span><b>Darya Kablash</b> · {B["role"]}<br>{B["updated"]} {date_txt} · {mins} {B["read"]}</span></div>
+  </div>
+</header>
+
+<main class="blog-main">
+  <article class="post">
+    {toc_html}
+    {"".join(parts)}
+    <div class="post-author"><img src="/darya.jpg" alt="Darya Kablash" width="64" height="64" /><p><b>Darya Kablash</b><br>{B["bio"]}</p></div>
+  </article>
+  {cta_html}
+</main>
+
+{H["footer"]}
+</body>
+</html>
+'''
+
 def main():
     pages = []
     for f in sorted(SRC.glob("*.md")):
         meta, blocks = parse(f.read_text())
         slug = f.stem; lang = "de" if slug in DE_SLUGS else "en"
         h1 = next(v for k, v in blocks if k == "h1")
-        pages.append(dict(file=f.name, slug=slug, lang=lang, blocks=blocks, title=meta.get("title", plain(h1)), desc=meta.get("description", ""), short=SHORT.get(slug) or short_title(meta.get("title", h1), h1)))
+        pages.append(dict(file=f.name, slug=slug, lang=lang, blocks=blocks, type=meta.get("type", ""), date=meta.get("date", ""), eyebrow=meta.get("eyebrow", ""), title=meta.get("title", plain(h1)), desc=meta.get("description", ""), short=SHORT.get(slug) or short_title(meta.get("title", h1), h1)))
     for p in pages:
+        if p["type"] == "blog":
+            out = ROOT / p["slug"] / "index.html"; out.parent.mkdir(exist_ok=True); out.write_text(no_orphans(build_blog(p))); print("blog", p["slug"]); continue
         html_out = build_page(p, pages)
         if p["slug"] in TOOL_PAGES: html_out = html_out.replace(f'href="{T[p["lang"]]["plan"]}" class="btn-lime"', f'href="{LP[p["lang"]]["app"]}" class="btn-lime"')
         out = ROOT / p["slug"] / "index.html"; out.parent.mkdir(exist_ok=True); out.write_text(no_orphans(html_out)); print("page", p["slug"])
