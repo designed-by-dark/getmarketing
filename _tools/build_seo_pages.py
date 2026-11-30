@@ -27,13 +27,15 @@ PAIRS = {"ki-marketing-agentur": "ai-marketing-agency", "ki-marketing-manager": 
          "ki-cmo": "ai-cmo", "virtueller-cmo": "virtual-cmo", "ki-marketingteam": "ai-marketing-team",
          "ki-marketing-automatisierung": "ai-marketing-automation", "marketing-auslagern": "done-for-you-marketing",
          "seo-automatisieren": "automate-seo", "ki-blogartikel-schreiben": "ai-blog-writing", "saas-marketing": "marketing-for-saas",
-         "b2b-leadgenerierung-strategien": "b2b-lead-generation-strategies", "linkedin-leadgenerierung-b2b": "b2b-linkedin-lead-generation"}
+         "b2b-leadgenerierung-strategien": "b2b-lead-generation-strategies", "linkedin-leadgenerierung-b2b": "b2b-linkedin-lead-generation",
+         "bestraft-google-ki-content": "does-google-penalize-ai-content"}
 DE_SLUGS = set(PAIRS)
 # Short names for breadcrumbs, related cards and footers, where the title is too long to shorten automatically
 SHORT = {"ai-blog-writing": "AI Blog Writing", "ai-marketing-automation": "AI Marketing Automation", "ai-marketing-team": "AI Marketing Team",
          "b2b-lead-generation-strategies": "B2B Lead Generation Strategies", "virtual-cmo": "Virtual CMO",
          "b2b-leadgenerierung-strategien": "B2B-Leadgenerierung: Strategien", "ki-blogartikel-schreiben": "KI-Blogartikel",
-         "ki-marketing-automatisierung": "KI-Marketing-Automatisierung", "ki-marketingteam": "KI-Marketingteam", "virtueller-cmo": "Virtueller CMO"}
+         "ki-marketing-automatisierung": "KI-Marketing-Automatisierung", "ki-marketingteam": "KI-Marketingteam", "virtueller-cmo": "Virtueller CMO",
+         "bestraft-google-ki-content": "Bestraft Google KI-Content?", "does-google-penalize-ai-content": "Does Google Penalize AI Content?"}
 
 ALT = {**PAIRS, **{en: de for de, en in PAIRS.items()}}
 TODAY = datetime.date.today().isoformat()
