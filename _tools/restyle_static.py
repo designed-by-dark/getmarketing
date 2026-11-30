@@ -11,7 +11,7 @@ PAGES = {  # file: (lang, counterpart, kind)
  "impressum.html": ("de", "/impressum-en.html", "legal"), "impressum-en.html": ("en", "/impressum.html", "legal"),
  "datenschutz.html": ("de", "/datenschutz-en.html", "legal"), "datenschutz-en.html": ("en", "/datenschutz.html", "legal"),
 }
-CSS = ('<link rel="stylesheet" href="/home.css?v=1" />\n<link rel="stylesheet" href="/home-hero.css?v=15" />\n'
+CSS = ('<link rel="stylesheet" href="/home.css?v=1" />\n<link rel="stylesheet" href="/home-hero.css?v=16" />\n'
        '<link rel="stylesheet" href="/theme.css?v=25" />\n<link rel="stylesheet" href="/landing.css?v=4" />\n<link rel="stylesheet" href="/subpage.css?v=2" />')
 FONT = '<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />'
 

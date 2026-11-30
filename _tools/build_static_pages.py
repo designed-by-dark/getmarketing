@@ -5,7 +5,8 @@ Nav, footer, pricing cards and the lead form are taken from index.html / de/inde
 so a change there shows up here after the next run. The copy follows the offer structure
 (getmarketing-research/angebot-struktur-de.md): only what really exists, prices with "from".
   python3 _tools/build_static_pages.py
-Writes pricing/index.html, de/preise/index.html, enterprise/index.html, de/enterprise/index.html.
+Writes pricing/index.html, de/preise/index.html, enterprise/index.html, de/enterprise/index.html,
+support/index.html, de/support/index.html.
 """
 import html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -16,7 +17,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://getmarketing.team"
 HOME = {"en": ROOT / "index.html", "de": ROOT / "de" / "index.html"}
 HOME_URL = {"en": "/", "de": "/de/"}
-PATHS = {"pricing": {"en": "/pricing/", "de": "/de/preise/"}, "enterprise": {"en": "/enterprise/", "de": "/de/enterprise/"}}
+PATHS = {"pricing": {"en": "/pricing/", "de": "/de/preise/"}, "enterprise": {"en": "/enterprise/", "de": "/de/enterprise/"},
+         "support": {"en": "/support/", "de": "/de/support/"}}
+SUPPORT_MAIL = "darya@getmarketing.team"
+SUPPORT_WA = "https://wa.me/491603030242"
 
 
 def home_parts(lang):
@@ -77,6 +81,12 @@ EXTRA_CSS = """<style>
   .ent-step:nth-child(4n+1) .ent-pts li::before { color: var(--lime); }
   .lp-sec .sec-sub { margin-top: 14px; font-size: 17px; line-height: 1.6; color: #4A504C; }
   #plans { padding-top: 24px; }
+  .sup-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  .sup-row a { text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+  .sup-row .btn-mail { padding: 13px 24px; border-radius: 12px; border: 1px solid rgba(255,255,255,.35); color: #fff; font-weight: 600; font-size: 15px; }
+  .sup-row svg { width: 20px; height: 20px; flex: none; }
+  .sup-card a.sup-link { margin-top: auto; font-weight: 700; color: var(--forest); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .lpc-card:nth-child(4n+1) a.sup-link { color: var(--lime); }
   @media print { nav, footer, .lead-section, .lp-hero .hero-row, .hero-dare { display: none !important; } }
 </style>"""
 
@@ -120,11 +130,11 @@ def page(lang, key, title, desc, h1, sub, action, dare, body, ld, alt_lang_url, 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/home.css?v=1" />
-<link rel="stylesheet" href="/home-hero.css?v=15" />
+<link rel="stylesheet" href="/home-hero.css?v=16" />
 <link rel="stylesheet" href="/theme.css?v=30" />
 <link rel="stylesheet" href="/landing.css?v=4" />
 {EXTRA_CSS}
-<script defer src="/site.js?v=3"></script>
+<script defer src="/site.js?v=4"></script>
 <script defer src="/home.js?v=10"></script>
 <script defer src="/analytics.js"></script>
 <script defer src="/nav-menu.js?v=3"></script>
@@ -305,7 +315,72 @@ def enterprise(lang):
         enterprise_page.build(lang, faq_items, pre)
 
 
+# ======================================================================
+# SUPPORT
+# ======================================================================
+WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35ZM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.37 9.37 0 0 1 6.67 2.77 9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43Zm8.03-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.28l5.68-1.49a11.33 11.33 0 0 0 5.77 1.47h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02Z"/></svg>'
+MAIL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>'
+
+
+def sup_cards(h2, items, k, sid):
+    c = "".join(f'<div class="lpc-card sup-card"><span class="lp-num">{n}</span><h3>{t}</h3><p>{p}</p>{l}</div>' for n, t, p, l in items)
+    return (f'<section class="lp-sec" id="{sid}"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">{k}</span><h2>{h2}</h2></div>'
+            f'<div class="lp-body reveal"><div class="lpc-cards">{c}</div></div></div></section>')
+
+
+def support(lang):
+    en = lang == "en"
+    f = FAQ[lang]
+    mail = f'<a class="sup-link" href="mailto:{SUPPORT_MAIL}">{SUPPORT_MAIL}</a>'
+    wa = f'<a class="sup-link" href="{SUPPORT_WA}" target="_blank" rel="noopener">+49 160 3030242</a>'
+    if en:
+        items = [("WhatsApp", "Quick&nbsp;questions", "The fastest way for short questions, screenshots and anything that can be answered in a few&nbsp;lines.", wa),
+                 ("Email", "Everything with&nbsp;detail", "Billing, access, changes to your plan or anything that needs a longer answer or&nbsp;attachments.", mail),
+                 ("A person", "Darya answers&nbsp;herself", "Your message comes straight to the founder, not to a ticket queue or a&nbsp;chatbot.", "")]
+        faq_items = [
+            ("What should I write in my message?", "Your domain, what you wanted to do and what happened instead. A screenshot or the link to the page helps us answer in one go instead of asking&nbsp;back."),
+            ("Something on my website looks wrong after a change. What now?", f"Every change shows before and after and can be undone with one click in your cockpit. If you are unsure, send us the link to the page by <a href=\"{SUPPORT_WA}\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> or <a href=\"mailto:{SUPPORT_MAIL}\">email</a> and we will look at&nbsp;it."),
+            ("I need an invoice or want to change billing details.", f"Write to <a href=\"mailto:{SUPPORT_MAIL}\">{SUPPORT_MAIL}</a> with your domain and the details you need&nbsp;changed."),
+            f[10], f[7], f[8],
+            ("How do you handle my data?", "We only use your details to answer your request and to run the service. Everything else is in our <a href=\"/datenschutz-en.html\">privacy policy</a>.")]
+        body = "\n\n".join([
+            sup_cards("How to reach&nbsp;us", items, "Contact", "contact"),
+            faq_section(lang, faq_items, sec_id="support-faq"),
+            "{LEAD}"])
+        action = (f'<div class="sup-row"><a href="{SUPPORT_WA}" target="_blank" rel="noopener" class="btn-hero">{WA_ICON}Chat on WhatsApp</a>'
+                  f'<a href="mailto:{SUPPORT_MAIL}" class="btn-mail">{MAIL_ICON}Send an email</a></div>')
+        page(lang, "support", "Support · GetMarketing",
+             "Questions about GetMarketing? Write to us on WhatsApp or by email, and a person answers. Plus answers to common questions about changes, billing and cancelling.",
+             '<span class="hl">Support:</span> <span class="h1-rest">write to us, a person&nbsp;answers</span>',
+             "Questions about your cockpit, a page, your plan or an invoice? Send us a message on WhatsApp or by email. It comes straight to&nbsp;Darya.",
+             action, 'Not a customer yet? <a href="#start">Get your free website analysis&nbsp;→</a>',
+             body, [faq_ld(lang, faq_items)], PATHS["support"]["de"])
+    else:
+        items = [("WhatsApp", "Kurze&nbsp;Fragen", "Der schnellste Weg für kurze Fragen, Screenshots und alles, was sich in ein paar Zeilen beantworten&nbsp;lässt.", wa),
+                 ("E-Mail", "Alles mit&nbsp;Details", "Rechnungen, Zugänge, Änderungen am Tarif oder alles, was eine längere Antwort oder Anhänge&nbsp;braucht.", mail),
+                 ("Ein Mensch", "Darya antwortet&nbsp;selbst", "Deine Nachricht geht direkt an die Gründerin, nicht in ein Ticketsystem oder an einen&nbsp;Chatbot.", "")]
+        faq_items = [
+            ("Was sollte in meiner Nachricht stehen?", "Deine Domain, was du machen wolltest und was stattdessen passiert ist. Ein Screenshot oder der Link zur Seite hilft, damit wir gleich antworten können, statt&nbsp;nachzufragen."),
+            ("Auf meiner Website sieht nach einer Änderung etwas falsch aus. Was jetzt?", f"Jede Änderung zeigt vorher und nachher und lässt sich in deinem Cockpit mit einem Klick zurücknehmen. Wenn du unsicher bist, schick uns den Link zur Seite per <a href=\"{SUPPORT_WA}\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> oder <a href=\"mailto:{SUPPORT_MAIL}\">E-Mail</a>, und wir schauen es uns&nbsp;an."),
+            ("Ich brauche eine Rechnung oder möchte Rechnungsdaten ändern.", f"Schreib an <a href=\"mailto:{SUPPORT_MAIL}\">{SUPPORT_MAIL}</a> mit deiner Domain und den Angaben, die geändert werden&nbsp;sollen."),
+            f[10], f[7], f[8],
+            ("Wie geht ihr mit meinen Daten um?", "Wir nutzen deine Angaben nur, um deine Anfrage zu beantworten und den Dienst zu erbringen. Alles Weitere steht in unserer <a href=\"/datenschutz.html\">Datenschutzerklärung</a>.")]
+        body = "\n\n".join([
+            sup_cards("So erreichst du&nbsp;uns", items, "Kontakt", "kontakt"),
+            faq_section(lang, faq_items, sec_id="support-faq"),
+            "{LEAD}"])
+        action = (f'<div class="sup-row"><a href="{SUPPORT_WA}" target="_blank" rel="noopener" class="btn-hero">{WA_ICON}Auf WhatsApp schreiben</a>'
+                  f'<a href="mailto:{SUPPORT_MAIL}" class="btn-mail">{MAIL_ICON}E-Mail schreiben</a></div>')
+        page(lang, "support", "Support · GetMarketing",
+             "Fragen zu GetMarketing? Schreib uns per WhatsApp oder E-Mail, ein Mensch antwortet. Dazu Antworten auf häufige Fragen zu Änderungen, Rechnungen und Kündigung.",
+             '<span class="hl">Support:</span> <span class="h1-rest">schreib uns, ein Mensch&nbsp;antwortet</span>',
+             "Fragen zu deinem Cockpit, einer Seite, deinem Tarif oder einer Rechnung? Schick uns eine Nachricht per WhatsApp oder E-Mail. Sie geht direkt an&nbsp;Darya.",
+             action, 'Noch kein Kunde? <a href="#start">Kostenlose Website-Analyse holen&nbsp;→</a>',
+             body, [faq_ld(lang, faq_items)], PATHS["support"]["en"])
+
+
 if __name__ == "__main__":
     for lang in ("en", "de"):
         pricing(lang)
         enterprise(lang)
+        support(lang)
