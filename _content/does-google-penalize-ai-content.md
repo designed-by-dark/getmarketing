@@ -1,11 +1,12 @@
-TITLE: Does Google Penalize AI Content? What Google Says and What the Data Shows | GetMarketing
-DESCRIPTION: Does Google penalize content written with AI? Google's official guidance, an analysis of 600,000 pages and our client projects show when AI content ranks and when it drops.
+TITLE: Does Google Penalise AI Content? What Google Says and What the Data Shows | GetMarketing
+TYPE: blog
+DATE: 2026-11-30
+EYEBROW: Guide · AI and SEO
+DESCRIPTION: Does Google penalise content written with AI? Google's official guidance, an analysis of 600,000 pages and our client projects show when AI content ranks and when it drops.
 
-# Does Google penalize AI content? What Google says and what the data shows
+# Does Google penalise **AI content**?
 
 Google demotes content that does nothing for searchers, whether a person or an AI wrote it. Publish hundreds of interchangeable AI pages and you lose rankings. Use AI with real search data, your own expertise and human approval, and it ranks as well as a copywriter's work, at a much faster pace.
-
-[ Check your website for free ] · €249 a month per domain · cancel monthly
 
 ## What Google officially says about AI content
 
@@ -42,13 +43,13 @@ The result is an average of every text the model knows, and Google already has t
 
 QuickTaxCalc, a UK tax calculator, is getting a lot of attention. According to the person behind it, AI agents built the whole site, from data research through hundreds of pages to publishing, and even picked the domain. The site is new and has almost no backlinks. Still, according to its owner, some pages already outrank Zoopla and Manchester City Council.
 
-We could not verify these claims independently. In the discussion under a [LinkedIn post by our founder Darya Kablash](https://www.linkedin.com/feed/update/urn:li:activity:7505177386687160322/), two fair objections came up. Council and directory pages often sit at the top for such searches because they have existed for years, and hardly anyone ever optimized them, so beating them is a fairly low bar. Google also sometimes tests new pages for a while before their position settles. Searches where several companies actively compete would be the stronger test.
+We could not verify these claims independently. In the discussion under a [LinkedIn post by our founder Darya Kablash](https://www.linkedin.com/feed/update/urn:li:activity:7505177386687160322/), two fair objections came up. Council and directory pages often sit at the top for such searches because they have existed for years, and hardly anyone ever optimised them, so beating them is a fairly low bar. Google also sometimes tests new pages for a while before their position settles. Searches where several companies actively compete would be the stronger test.
 
 The example still makes one thing clear: data research came before writing, every page answers a specific question, and the fact that AI wrote the text did not stop Google from showing it near the top.
 
 ## How we use AI so content ranks
 
-At GetMarketing, AI writes the first draft. Search data, your knowledge and your approval decide which page gets built, what it says and whether it goes live.
+At GetMarketing, AI writes the first draft. Search data, your knowledge and your approval decide which page gets built, what it says and whether it goes live. More on the process: [AI blog writing](/ai-blog-writing/).
 
 1. **Search data first.** From Search Console, keyword data and live Google results we find the searches that bring your competitors visitors and bring you none.
 2. **Read page one.** For every target term we look at what ranks today: which questions those pages answer, what they leave out and which format Google prefers.
@@ -100,9 +101,6 @@ Google's spam updates target large numbers of pages without value. Because much 
 
 **Does a copywriter write better than AI?**
 A good copywriter with a brief writes better than AI without one. Give both the same search data, the same expertise and the same approval step, and quality evens out, while AI is many times faster and cheaper.
-
-**What does GetMarketing cost?**
-€249 a month per domain, including pages, guides, fixes and reporting. More on [AI blog writing](/ai-blog-writing/).
 
 ## Sources
 
