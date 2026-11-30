@@ -167,7 +167,7 @@
     document.head.appendChild(style);
 
     var isDe = (document.documentElement.lang || 'en').toLowerCase().indexOf('de') === 0;
-    var privacyHref = isDe ? '/datenschutz.html' : '/datenschutz-en.html';
+    var privacyHref = isDe ? '/de/datenschutz/' : '/privacy/';
 
     var wrap = document.createElement('div');
     wrap.id = 'gm-consent';

@@ -49,7 +49,7 @@ T = {
             related="More on this topic", faq_words=("frequently", "faq", "questions"),
             ft_tag="Marketing you no longer have to worry about", ft_desc="A team of AI agents that plans, runs and measures your marketing. Built for small and mid-sized companies across Europe.",
             ft_prod="Product", ft_topics="Topics", ft_contact="Contact", ft_start="Get started",
-            legal=[("/impressum-en.html", "Legal Notice"), ("/datenschutz-en.html", "Privacy Policy"), ("/de/", "Deutsch")], city="Berlin, Germany"),
+            legal=[("/legal-notice/", "Legal Notice"), ("/privacy/", "Privacy Policy"), ("/de/agb/", "Terms (German)"), ("/de/", "Deutsch")], city="Berlin, Germany"),
  "de": dict(home="/de/", start="/de/#start", plan="/marketingplan-erstellen/", lang_href="/", lang_label="EN",
             nav=[("/de/#so-funktionierts", "So funktioniert's"), ("/de/preise/", "Preise"), ("/de/enterprise/", "Enterprise"), ("/de/#faq", "FAQ"), ("/de/partners/", "Partner"), ("/marketingplan-erstellen/", "Marketingplan")],
             cta="Jetzt testen", diag="Diagnose anfragen", plan_cta="Marketingplan erstellen", crumb_home="Start",
@@ -57,7 +57,7 @@ T = {
             related="Mehr zum Thema", faq_words=("häufige fragen", "faq", "fragen"),
             ft_tag="Marketing, um das du dich nicht mehr kümmern musst", ft_desc="Ein Team aus KI-Agenten, das dein Marketing plant, umsetzt und misst. Für kleine und mittlere Unternehmen in Europa.",
             ft_prod="Produkt", ft_topics="Themen", ft_contact="Kontakt", ft_start="Jetzt starten",
-            legal=[("/impressum.html", "Impressum"), ("/datenschutz.html", "Datenschutz"), ("/", "English")], city="Berlin, Deutschland"),
+            legal=[("/de/impressum/", "Impressum"), ("/de/datenschutz/", "Datenschutz"), ("/de/agb/", "AGB"), ("/", "English")], city="Berlin, Deutschland"),
 }
 
 def esc(s): return html.escape(s, quote=True)
@@ -448,7 +448,7 @@ def build_page(p, pages):
 {ld_html}
 <script defer src="/content-calendar.js?v=9"></script>
 <script defer src="/dash-demo.js?v=2"></script>
-<script defer src="/site.js?v=5"></script>
+<script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>
 <script defer src="/analytics.js"></script>
 <script defer src="/nav-menu.js?v=3"></script>
@@ -620,7 +620,7 @@ def build_blog(p):
 <link rel="stylesheet" href="/theme.css?v=30" />
 <link rel="stylesheet" href="/blog.css?v=1" />
 {ld_html}
-<script defer src="/site.js?v=5"></script>
+<script defer src="/site.js?v=6"></script>
 <script defer src="/analytics.js"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>

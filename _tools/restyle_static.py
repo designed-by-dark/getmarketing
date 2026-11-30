@@ -8,8 +8,8 @@ ROOT = B.ROOT
 PAGES = {  # file: (lang, counterpart, kind)
  "partners/index.html": ("en", "/de/partners/", "sales"), "de/partners/index.html": ("de", "/partners/", "sales"),
  "press/index.html": ("en", "/de/presse/", "sales"), "de/presse/index.html": ("de", "/press/", "sales"),
- "impressum.html": ("de", "/impressum-en.html", "legal"), "impressum-en.html": ("en", "/impressum.html", "legal"),
- "datenschutz.html": ("de", "/datenschutz-en.html", "legal"), "datenschutz-en.html": ("en", "/datenschutz.html", "legal"),
+ "de/impressum/index.html": ("de", "/legal-notice/", "legal"), "legal-notice/index.html": ("en", "/de/impressum/", "legal"),
+ "de/datenschutz/index.html": ("de", "/privacy/", "legal"), "privacy/index.html": ("en", "/de/datenschutz/", "legal"),
 }
 CSS = ('<link rel="stylesheet" href="/home.css?v=1" />\n<link rel="stylesheet" href="/home-hero.css?v=16" />\n'
        '<link rel="stylesheet" href="/theme.css?v=25" />\n<link rel="stylesheet" href="/landing.css?v=4" />\n<link rel="stylesheet" href="/subpage.css?v=2" />')
