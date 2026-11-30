@@ -134,7 +134,7 @@ def page(lang, key, title, desc, h1, sub, action, dare, body, ld, alt_lang_url, 
 <link rel="stylesheet" href="/theme.css?v=30" />
 <link rel="stylesheet" href="/landing.css?v=4" />
 {EXTRA_CSS}
-<script defer src="/site.js?v=4"></script>
+<script defer src="/site.js?v=5"></script>
 <script defer src="/home.js?v=10"></script>
 <script defer src="/analytics.js"></script>
 <script defer src="/nav-menu.js?v=3"></script>
