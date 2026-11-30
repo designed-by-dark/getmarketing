@@ -20,6 +20,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "_content"
 SITE = "https://getmarketing.team"
 TOOL_PAGES = {"marketing-plan-generator", "marketingplan-erstellen"}
+# legal pages, built by _tools/build_agb.py
+SKIP = {"agb", "terms", "avv"}
 # German slug -> English slug. Every topic exists in both languages.
 PAIRS = {"ki-marketing-agentur": "ai-marketing-agency", "ki-marketing-manager": "ai-marketing-manager", "ki-seo-tool": "ai-seo-tool",
          "marketing-automatisierung": "marketing-automation", "marketing-ki": "ai-in-marketing", "b2b-leadgenerierung": "b2b-lead-generation",
@@ -517,11 +519,11 @@ def build_tool(p):
 # ---------- Blog posts (TYPE: blog) ----------
 BLOG_T = {
  "de": dict(toc="Inhalt", read="Min. Lesezeit", updated="Aktualisiert am", role="Gründerin von GetMarketing",
-            bio="Darya Kablash hat GetMarketing gegründet und leitet das Wachstum bei Invictus Lead Generation. Sie baut seit Jahren SEO- und Content-Systeme für kleine und mittlere Unternehmen.",
+            bio="Darya Kablash hat GetMarketing gegründet. Sie arbeitet seit über acht Jahren als Growth Consultant und Fractional CMO und baut SEO- und Content-Systeme für kleine und mittlere Unternehmen.",
             months=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],
             src=("quellen",), btn="Website kostenlos prüfen"),
  "en": dict(toc="Contents", read="min read", updated="Updated", role="Founder of GetMarketing",
-            bio="Darya Kablash founded GetMarketing and leads growth at Invictus Lead Generation. She has spent years building SEO and content systems for small and mid-sized companies.",
+            bio="Darya Kablash founded GetMarketing. She has worked as a growth consultant and fractional CMO for more than eight years and builds SEO and content systems for small and mid-sized companies.",
             months=["January","February","March","April","May","June","July","August","September","October","November","December"],
             src=("sources",), btn="Check your website for free"),
 }
@@ -586,7 +588,7 @@ def build_blog(p):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(" ".join(a))}} for q, a in faq]})
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
-    toc_html = f'<nav class="post-toc" aria-label="{B["toc"]}"><span>{B["toc"]}</span><ol>' + "".join(f'<li><a href="#{i}">{inline(h)}</a></li>' for i, h in toc) + "</ol></nav>"
+    toc_html = f'<div class="post-toc" role="navigation" aria-label="{B["toc"]}"><span>{B["toc"]}</span><ol>' + "".join(f'<li><a href="#{i}">{inline(h)}</a></li>' for i, h in toc) + "</ol></div>"
     cta_html = ""
     if closing:
         txt = " ".join(" ".join(v) for k, v in closing[1] if k == "p")
@@ -654,6 +656,7 @@ def build_blog(p):
 def main():
     pages = []
     for f in sorted(SRC.glob("*.md")):
+        if f.stem in SKIP: continue
         meta, blocks = parse(f.read_text())
         slug = f.stem; lang = "de" if slug in DE_SLUGS else "en"
         h1 = next(v for k, v in blocks if k == "h1")
