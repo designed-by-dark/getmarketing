@@ -1,17 +1,15 @@
 #!/usr/bin/env python3
-"""AGB page (German only, contract language is German).
+"""AGB pages: German (binding, contract language) and an English convenience translation.
 
-Copy lives in _content/agb.md. Head, nav and footer come from de/impressum/index.html.
+Copy lives in _content/agb.md and _content/terms.md. Head, nav and footer come from
+de/impressum/index.html and legal-notice/index.html.
   python3 _tools/build_agb.py
-Writes de/agb/index.html.
+Writes de/agb/index.html and terms/index.html.
 """
 import html, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SRC = ROOT / "_content" / "agb.md"
-TPL = ROOT / "de" / "impressum" / "index.html"
-OUT = ROOT / "de" / "agb" / "index.html"
-URL = "https://getmarketing.team/de/agb/"
+SITE = "https://getmarketing.team"
 
 
 def inline(s):
@@ -48,7 +46,7 @@ def convert(md):
     for line in md.splitlines():
         if not line.strip() or line.startswith("# "):
             continue
-        if line.startswith("Stand:"):
+        if line.startswith(("Stand:", "Last updated:")):
             stand = line; continue
         if line.startswith("## "):
             close_top()
@@ -83,48 +81,77 @@ def convert(md):
     return stand, "\n".join(out)
 
 
-def toc(md):
+CSS = ("  .agb-meta { color: #4A504C; font-size: 15px; margin-bottom: 20px; }\n"
+       "  .agb-note { background: #FFF8E1; border-radius: 12px; padding: 12px 16px; font-size: 15px; margin-bottom: 20px; }\n"
+       "  .agb-toc { margin: 0 0 28px; padding: 18px 22px; background: #F6F7F4; border-radius: 14px; }\n"
+       "  .agb-toc ol { list-style: none; columns: 2 260px; column-gap: 28px; margin: 0; padding: 0; }\n"
+       "  .agb-toc li { margin: 0 0 6px; break-inside: avoid; font-size: 14.5px; }\n"
+       "  .agb-toc a { color: var(--forest); text-decoration: none; }\n"
+       "  .agb-toc a:hover { text-decoration: underline; }\n"
+       "  .agb h2 { scroll-margin-top: 100px; }\n"
+       "  .agb ol.agb-ol { padding-left: 1.4em; margin: 0 0 18px; }\n"
+       "  .agb ol.agb-ol > li { margin: 0 0 10px; padding-left: .2em; }\n"
+       "  .agb ol.agb-ol ol, .agb ol.agb-ol ul { margin: 8px 0 4px 1.2em; }\n"
+       "  .agb ol.agb-ol ol { list-style: lower-alpha; }\n"
+       "  .agb ol.agb-ol li li { margin: 0 0 4px; }\n"
+       "  .agb ol.agb-ol li p { margin-top: 6px; }\n"
+       "  .agb code { font-size: .92em; }\n")
+
+
+def toc(md, label):
     items = re.findall(r"^## (§\s*(\d+)\s+.*)$", md, re.M)
-    return '<div class="agb-toc" role="navigation" aria-label="Inhalt"><ol>' + "".join(
+    return f'<div class="agb-toc" role="navigation" aria-label="{label}"><ol>' + "".join(
         f'<li><a href="#p{n}">{inline(t)}</a></li>' for t, n in items) + "</ol></div>"
 
 
-def build():
-    md = SRC.read_text()
+CFG = {
+    "de": dict(src=ROOT / "_content" / "agb.md", tpl=ROOT / "de" / "impressum" / "index.html", out=ROOT / "de" / "agb" / "index.html",
+               url="/de/agb/", alt="/terms/", tpl_title="Impressum — GetMarketing", title="AGB — GetMarketing",
+               h1="Allgemeine Geschäftsbedingungen", toc="Inhalt",
+               desc="Allgemeine Geschäftsbedingungen für die Nutzung der Software GetMarketing.",
+               meta="Anbieterin: Darya Kablash, handelnd unter „GetMarketing“, Berlin", note="",
+               src_links='<a href="/de/impressum/">Impressum</a> · <a href="/de/datenschutz/">Datenschutzerklärung</a>'),
+    "en": dict(src=ROOT / "_content" / "terms.md", tpl=ROOT / "legal-notice" / "index.html", out=ROOT / "terms" / "index.html",
+               url="/terms/", alt="/de/agb/", tpl_title="Legal Notice — GetMarketing", title="Terms and Conditions — GetMarketing",
+               h1="Terms and Conditions", toc="Contents",
+               desc="General terms and conditions for using the GetMarketing software.",
+               meta="Provider: Darya Kablash, trading as “GetMarketing”, Berlin, Germany",
+               note='<p class="agb-note">This English version is a convenience translation. The contract language is German, and only the <a href="/de/agb/">German version</a> is legally binding.</p>',
+               src_links='<a href="/legal-notice/">Legal Notice</a> · <a href="/privacy/">Privacy Policy</a>'),
+}
+
+
+def build(lang):
+    c = CFG[lang]
+    md = c["src"].read_text()
     stand, body = convert(md)
-    s = TPL.read_text()
-    s = s.replace("<title>Impressum — GetMarketing</title>", "<title>AGB — GetMarketing</title>", 1)
-    s = re.sub(r'<link rel="canonical"[^>]*/>\n<link rel="alternate" hreflang="en"[^>]*/>\n<link rel="alternate" hreflang="de"[^>]*/>\n',
-               f'<meta name="description" content="Allgemeine Geschäftsbedingungen für die Nutzung der Software GetMarketing." />\n<link rel="canonical" href="{URL}" />\n', s, count=1)
-    css = ("  .agb-meta { color: #4A504C; font-size: 15px; margin-bottom: 20px; }\n"
-           "  .agb-toc { margin: 0 0 28px; padding: 18px 22px; background: #F6F7F4; border-radius: 14px; }\n"
-           "  .agb-toc ol { list-style: none; columns: 2 260px; column-gap: 28px; margin: 0; padding: 0; }\n"
-           "  .agb-toc li { margin: 0 0 6px; break-inside: avoid; font-size: 14.5px; }\n"
-           "  .agb-toc a { color: var(--forest); text-decoration: none; }\n"
-           "  .agb-toc a:hover { text-decoration: underline; }\n"
-           "  .agb h2 { scroll-margin-top: 100px; }\n"
-           "  .agb ol.agb-ol { padding-left: 1.4em; margin: 0 0 18px; }\n"
-           "  .agb ol.agb-ol > li { margin: 0 0 10px; padding-left: .2em; }\n"
-           "  .agb ol.agb-ol ol, .agb ol.agb-ol ul { margin: 8px 0 4px 1.2em; }\n"
-           "  .agb ol.agb-ol ol { list-style: lower-alpha; }\n"
-           "  .agb ol.agb-ol li li { margin: 0 0 4px; }\n"
-           "  .agb ol.agb-ol li p { margin-top: 6px; }\n"
-           "  .agb code { font-size: .92em; }\n")
-    s = s.replace("</style>", css + "</style>", 1)
-    # language switch: there is no English version, point to the English home page
-    s = s.replace('href="/legal-notice/" class="nav-lang"', 'href="/" class="nav-lang"')
-    s = re.sub(r'(<a href=")/legal-notice/(" class="nav-lang")', r"\1/\2", s)
-    card = (f'<div class="legal-card agb">\n<p class="agb-meta">{inline(stand)} · Anbieterin: Darya Kablash, handelnd unter „GetMarketing“, Berlin</p>\n'
-            f"{toc(md)}\n{body}\n</div>")
+    s = c["tpl"].read_text()
+    assert c["tpl_title"] in s
+    s = s.replace(f"<title>{c['tpl_title']}</title>", f"<title>{c['title']}</title>", 1)
+    en, de = (c["url"], c["alt"]) if lang == "en" else (c["alt"], c["url"])
+    s, n = re.subn(r'<link rel="canonical"[^>]*/>\n<link rel="alternate" hreflang="en"[^>]*/>\n<link rel="alternate" hreflang="de"[^>]*/>\n',
+               f'<meta name="description" content="{c["desc"]}" />\n<link rel="canonical" href="{SITE}{c["url"]}" />\n'
+               f'<link rel="alternate" hreflang="en" href="{SITE}{en}" />\n<link rel="alternate" hreflang="de" href="{SITE}{de}" />\n', s, count=1)
+    assert n == 1
+    s = s.replace("</style>", CSS + "</style>", 1)
+    s, n = re.subn(r'(<a href=")[^"]*(" class="nav-lang")', lambda m: m.group(1) + c["alt"] + m.group(2), s, count=1)
+    assert n == 1
+    card = (f'<div class="legal-card agb">\n<p class="agb-meta">{inline(stand)} · {c["meta"]}</p>\n{c["note"]}\n'
+            f"{toc(md, c['toc'])}\n{body}\n</div>")
     s = re.sub(r'<header class="hero hero-light legal-hero"><div class="wrap"><h1>.*?</h1></div></header>',
-               '<header class="hero hero-light legal-hero"><div class="wrap"><h1>Allgemeine Geschäftsbedingungen</h1></div></header>', s, count=1, flags=re.S)
-    s = re.sub(r'<div class="legal-card">.*?</div>\n<p class="legal-src">.*?</p>',
-               lambda m: card + '\n<p class="legal-src"><a href="/de/impressum/">Impressum</a> · <a href="/de/datenschutz/">Datenschutzerklärung</a></p>', s, count=1, flags=re.S)
-    s = s.replace('<!DOCTYPE html>', '<!DOCTYPE html>\n<!-- generated by _tools/build_agb.py from _content/agb.md, edit those, not this file -->', 1)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(s)
-    print("page", OUT.relative_to(ROOT))
+               f'<header class="hero hero-light legal-hero"><div class="wrap"><h1>{c["h1"]}</h1></div></header>', s, count=1, flags=re.S)
+    s, n = re.subn(r'<div class="legal-card">.*?</div>\s*<p class="legal-src">.*?</p>',
+               lambda m: card + f'\n<p class="legal-src">{c["src_links"]}</p>', s, count=1, flags=re.S)
+    assert n == 1
+    s = s.replace("<!DOCTYPE html>", f"<!DOCTYPE html>\n<!-- generated by _tools/build_agb.py from _content/{c['src'].name}, edit those, not this file -->", 1)
+    # footer language switch on the page itself
+    s = re.sub(r'(<div class="ft-legal">.*?)<a href="[^"]*"( id="switch-en-foot")?>(Deutsch|English)</a>',
+               lambda m: m.group(1) + f'<a href="{c["alt"]}">{m.group(3)}</a>', s, count=1, flags=re.S)
+    c["out"].parent.mkdir(parents=True, exist_ok=True)
+    c["out"].write_text(s)
+    print("page", c["out"].relative_to(ROOT))
 
 
 if __name__ == "__main__":
-    build()
+    for lang in ("de", "en"):
+        build(lang)
