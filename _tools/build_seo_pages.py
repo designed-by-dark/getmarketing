@@ -49,7 +49,7 @@ T = {
             related="More on this topic", faq_words=("frequently", "faq", "questions"),
             ft_tag="Marketing you no longer have to worry about", ft_desc="A team of AI agents that plans, runs and measures your marketing. Built for small and mid-sized companies across Europe.",
             ft_prod="Product", ft_topics="Topics", ft_contact="Contact", ft_start="Get started",
-            legal=[("/legal-notice/", "Legal Notice"), ("/privacy/", "Privacy Policy"), ("/de/", "Deutsch")], city="Berlin, Germany"),
+            legal=[("/legal-notice/", "Legal Notice"), ("/privacy/", "Privacy Policy"), ("/de/agb/", "Terms (German)"), ("/de/", "Deutsch")], city="Berlin, Germany"),
  "de": dict(home="/de/", start="/de/#start", plan="/marketingplan-erstellen/", lang_href="/", lang_label="EN",
             nav=[("/de/#so-funktionierts", "So funktioniert's"), ("/de/preise/", "Preise"), ("/de/enterprise/", "Enterprise"), ("/de/#faq", "FAQ"), ("/de/partners/", "Partner"), ("/marketingplan-erstellen/", "Marketingplan")],
             cta="Jetzt testen", diag="Diagnose anfragen", plan_cta="Marketingplan erstellen", crumb_home="Start",
@@ -57,7 +57,7 @@ T = {
             related="Mehr zum Thema", faq_words=("häufige fragen", "faq", "fragen"),
             ft_tag="Marketing, um das du dich nicht mehr kümmern musst", ft_desc="Ein Team aus KI-Agenten, das dein Marketing plant, umsetzt und misst. Für kleine und mittlere Unternehmen in Europa.",
             ft_prod="Produkt", ft_topics="Themen", ft_contact="Kontakt", ft_start="Jetzt starten",
-            legal=[("/de/impressum/", "Impressum"), ("/de/datenschutz/", "Datenschutz"), ("/", "English")], city="Berlin, Deutschland"),
+            legal=[("/de/impressum/", "Impressum"), ("/de/datenschutz/", "Datenschutz"), ("/de/agb/", "AGB"), ("/", "English")], city="Berlin, Deutschland"),
 }
 
 def esc(s): return html.escape(s, quote=True)
