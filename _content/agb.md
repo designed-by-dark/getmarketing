@@ -8,7 +8,7 @@ Stand: 30.11.2026
 2. Diese AGB gelten für alle Verträge über die Nutzung von GetMarketing. Geschäfts- oder Einkaufsbedingungen des Kunden gelten nicht, auch wenn wir ihnen nicht ausdrücklich widersprechen oder Leistungen in ihrer Kenntnis erbringen.
 3. Bestandteile des Vertrags sind, in dieser Rangfolge:
    1. die Buchung mit Domain, Tarif, Preis und Monatszusage (Seite „Starten“ und Vorschau „Dein Marketingplan“),
-   2. der Vertrag zur Auftragsverarbeitung (AVV, Anlage 1) für alle Fragen der Verarbeitung personenbezogener Daten,
+   2. der [Vertrag zur Auftragsverarbeitung (AVV, Anlage 1)](/de/avv/) für alle Fragen der Verarbeitung personenbezogener Daten,
    3. diese AGB.
    Bei Enterprise-Kunden geht ein schriftlicher Einzelvertrag allen anderen Dokumenten vor, soweit er ausdrücklich etwas anderes regelt.
 
@@ -161,7 +161,7 @@ Stand: 30.11.2026
 
 ## § 19 Daten und Datenschutz
 
-1. Soweit GetMarketing personenbezogene Daten im Auftrag des Kunden verarbeitet, gilt der Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO (Anlage 1). Er wird mit der Buchung Bestandteil des Vertrags; eine eigene Unterschrift ist nicht nötig.
+1. Soweit GetMarketing personenbezogene Daten im Auftrag des Kunden verarbeitet, gilt der [Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO (Anlage 1)](/de/avv/). Er wird mit der Buchung Bestandteil des Vertrags; eine eigene Unterschrift ist nicht nötig.
 2. Datenbank und Dateien liegen in Deutschland (Hetzner Online GmbH). Unterauftragsverarbeiter sind in der Datenschutzerklärung und im AVV genannt. Einige sitzen in den USA (z. B. Anthropic für KI, Resend für E-Mail); die Übermittlung erfolgt auf Grundlage der EU-Standardvertragsklauseln bzw. des EU-US Data Privacy Framework.
 3. Zugangsdaten des Kunden (CMS, Google, Social-Konten) speichern wir verschlüsselt. Auf Google-Daten greifen wir nur lesend zu.
 4. Inhalte, Unterlagen, Kommentare und Korrekturen eines Kunden nutzen wir nicht für das Training von KI-Modellen und nicht für andere Kunden, außer der Kunde stimmt ausdrücklich zu. Unsere KI-Anbieter nutzen die Daten nach ihren geschäftlichen Bedingungen nicht für Training. Ausgenommen sind allgemeine Stil-Regeln aus der Qualitätsprüfung sowie reine Zählungen (z. B. Anteil freigegebener Entwürfe je Branche), die nur zusammengefasst über mindestens 5 Kunden und ohne Texte, Domains oder Firmennamen ausgewertet werden.

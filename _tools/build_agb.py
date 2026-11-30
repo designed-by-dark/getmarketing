@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""AGB pages: German (binding, contract language) and an English convenience translation.
+"""AGB pages: German (binding, contract language), an English convenience translation,
+and the AVV (Anlage 1 to the AGB, German only).
 
-Copy lives in _content/agb.md and _content/terms.md. Head, nav and footer come from
+Copy lives in _content/agb.md, _content/terms.md and _content/avv.md. Head, nav and footer come from
 de/impressum/index.html and legal-notice/index.html.
   python3 _tools/build_agb.py
-Writes de/agb/index.html and terms-of-service/index.html.
+Writes de/agb/index.html, terms-of-service/index.html and de/avv/index.html.
 """
 import html, pathlib, re
 
@@ -16,7 +17,16 @@ def inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"`(.+?)`", r"<code>\1</code>", s)
+    s = re.sub(r"\[([^\]]+)\]\((/[^)\s]*)\)", r'<a href="\2">\1</a>', s)
     return s
+
+
+def anchor(title):
+    m = re.match(r"§\s*(\d+)", title)
+    if m:
+        return "p" + m.group(1)
+    m = re.match(r"Anlage ([A-Z])\b", title)
+    return "anlage-" + m.group(1).lower() if m else ""
 
 
 def convert(md):
@@ -43,15 +53,30 @@ def convert(md):
         if top_open:
             out.append("</ol>"); top_open = False
 
+    rows = []
+
+    def flush_table():
+        if not rows:
+            return
+        head, body = rows[0], [r for r in rows[1:] if not re.fullmatch(r"[-:| ]+", "|".join(r))]
+        out.append('<div class="agb-table"><table><thead><tr>' + "".join(f"<th>{inline(c)}</th>" for c in head) + "</tr></thead><tbody>"
+                   + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in body) + "</tbody></table></div>")
+        rows.clear()
+
     for line in md.splitlines():
-        if not line.strip() or line.startswith("# "):
+        if line.startswith("|"):
+            close_top()
+            rows.append([c.strip() for c in line.strip().strip("|").split("|")])
+            continue
+        flush_table()
+        if not line.strip() or line.startswith("# ") or line.strip() == "---":
             continue
         if line.startswith(("Stand:", "Last updated:")):
             stand = line; continue
         if line.startswith("## "):
             close_top()
             t = line[3:].strip()
-            sid = "p" + re.match(r"§\s*(\d+)", t).group(1) if t.startswith("§") else ""
+            sid = anchor(t)
             out.append(f'<h2{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}>{inline(t)}</h2>')
             continue
         m = re.match(r"^(\d+)\. (.*)", line)
@@ -77,6 +102,7 @@ def convert(md):
             close_sub(); out.append(f"<p>{inline(line.strip())}</p>")
             continue
         close_top(); out.append(f"<p>{inline(line.strip())}</p>")
+    flush_table()
     close_top()
     return stand, "\n".join(out)
 
@@ -95,13 +121,18 @@ CSS = ("  .agb-meta { color: #4A504C; font-size: 15px; margin-bottom: 20px; }\n"
        "  .agb ol.agb-ol ol { list-style: lower-alpha; }\n"
        "  .agb ol.agb-ol li li { margin: 0 0 4px; }\n"
        "  .agb ol.agb-ol li p { margin-top: 6px; }\n"
-       "  .agb code { font-size: .92em; }\n")
+       "  .agb code { font-size: .92em; }\n"
+       "  .agb-table { overflow-x: auto; margin: 0 0 22px; }\n"
+       "  .agb-table table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.5; }\n"
+       "  .agb-table th, .agb-table td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid #E6E8E3; }\n"
+       "  .agb-table th { background: #F6F7F4; font-weight: 700; }\n"
+       "  @media (max-width: 640px) { .agb-table table { min-width: 560px; } }\n")
 
 
 def toc(md, label):
-    items = re.findall(r"^## (§\s*(\d+)\s+.*)$", md, re.M)
+    items = [t for t in re.findall(r"^## (.*)$", md, re.M) if anchor(t)]
     return f'<div class="agb-toc" role="navigation" aria-label="{label}"><ol>' + "".join(
-        f'<li><a href="#p{n}">{inline(t)}</a></li>' for t, n in items) + "</ol></div>"
+        f'<li><a href="#{anchor(t)}">{inline(t)}</a></li>' for t in items) + "</ol></div>"
 
 
 CFG = {
@@ -118,6 +149,12 @@ CFG = {
                meta="Provider: Darya Kablash, trading as “GetMarketing”, Berlin, Germany",
                note='<p class="agb-note">This English version is a convenience translation. The contract language is German, and only the <a href="/de/agb/">German version</a> is legally binding.</p>',
                src_links='<a href="/legal-notice/">Legal Notice</a> · <a href="/privacy/">Privacy Policy</a>'),
+    "avv": dict(src=ROOT / "_content" / "avv.md", tpl=ROOT / "de" / "impressum" / "index.html", out=ROOT / "de" / "avv" / "index.html",
+               url="/de/avv/", alt=None, tpl_title="Impressum — GetMarketing", title="AVV — GetMarketing",
+               h1="Vertrag zur Auftragsverarbeitung", toc="Inhalt",
+               desc="Vertrag zur Auftragsverarbeitung (AVV) nach Art. 28 DSGVO, Anlage 1 zu den AGB von GetMarketing.",
+               meta='Anlage 1 zu den <a href="/de/agb/">AGB</a> · Auftragsverarbeiterin: Darya Kablash, handelnd unter „GetMarketing“, Berlin', note="",
+               src_links='<a href="/de/agb/">AGB</a> · <a href="/de/datenschutz/">Datenschutzerklärung</a> · <a href="/de/impressum/">Impressum</a>'),
 }
 
 
@@ -128,15 +165,19 @@ def build(lang):
     s = c["tpl"].read_text()
     assert c["tpl_title"] in s
     s = s.replace(f"<title>{c['tpl_title']}</title>", f"<title>{c['title']}</title>", 1)
-    en, de = (c["url"], c["alt"]) if lang == "en" else (c["alt"], c["url"])
+    alt = c["alt"] or "/"  # pages without a translation switch to the other language's home page
+    if c["alt"]:
+        en, de = (c["url"], c["alt"]) if lang == "en" else (c["alt"], c["url"])
+        alts = f'<link rel="alternate" hreflang="en" href="{SITE}{en}" />\n<link rel="alternate" hreflang="de" href="{SITE}{de}" />\n'
+    else:
+        alts = ""
     s, n = re.subn(r'<link rel="canonical"[^>]*/>\n<link rel="alternate" hreflang="en"[^>]*/>\n<link rel="alternate" hreflang="de"[^>]*/>\n',
-               f'<meta name="description" content="{c["desc"]}" />\n<link rel="canonical" href="{SITE}{c["url"]}" />\n'
-               f'<link rel="alternate" hreflang="en" href="{SITE}{en}" />\n<link rel="alternate" hreflang="de" href="{SITE}{de}" />\n', s, count=1)
+               f'<meta name="description" content="{c["desc"]}" />\n<link rel="canonical" href="{SITE}{c["url"]}" />\n' + alts, s, count=1)
     assert n == 1
     s = s.replace("</style>", CSS + "</style>", 1)
-    s, n = re.subn(r'(<a href=")[^"]*(" class="nav-lang")', lambda m: m.group(1) + c["alt"] + m.group(2), s, count=1)
+    s, n = re.subn(r'(<a href=")[^"]*(" class="nav-lang")', lambda m: m.group(1) + alt + m.group(2), s, count=1)
     assert n == 1
-    card = (f'<div class="legal-card agb">\n<p class="agb-meta">{inline(stand)} · {c["meta"]}</p>\n{c["note"]}\n'
+    card = (f'<div class="legal-card agb">\n<p class="agb-meta">{inline(stand)} · {c["meta"] if c["meta"].count("<a ") else inline(c["meta"])}</p>\n{c["note"]}\n'
             f"{toc(md, c['toc'])}\n{body}\n</div>")
     s = re.sub(r'<header class="hero hero-light legal-hero"><div class="wrap"><h1>.*?</h1></div></header>',
                f'<header class="hero hero-light legal-hero"><div class="wrap"><h1>{c["h1"]}</h1></div></header>', s, count=1, flags=re.S)
@@ -146,12 +187,12 @@ def build(lang):
     s = s.replace("<!DOCTYPE html>", f"<!DOCTYPE html>\n<!-- generated by _tools/build_agb.py from _content/{c['src'].name}, edit those, not this file -->", 1)
     # footer language switch on the page itself
     s = re.sub(r'(<div class="ft-legal">.*?)<a href="[^"]*"( id="switch-en-foot")?>(Deutsch|English)</a>',
-               lambda m: m.group(1) + f'<a href="{c["alt"]}">{m.group(3)}</a>', s, count=1, flags=re.S)
+               lambda m: m.group(1) + f'<a href="{alt}">{m.group(3)}</a>', s, count=1, flags=re.S)
     c["out"].parent.mkdir(parents=True, exist_ok=True)
     c["out"].write_text(s)
     print("page", c["out"].relative_to(ROOT))
 
 
 if __name__ == "__main__":
-    for lang in ("de", "en"):
+    for lang in ("de", "en", "avv"):
         build(lang)
