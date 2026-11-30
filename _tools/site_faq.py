@@ -12,7 +12,7 @@ FAQ = {
    "You write nothing yourself. GetMarketing writes the pages and posts, checks every draft automatically for facts, brand and SEO, and puts it in front of you. You approve with one click and the page goes live in your&nbsp;CMS."),
   ("Why not just use ChatGPT or Claude?",
    "ChatGPT answers what you ask. You still have to know what to do and set aside time for it every week, and that is usually what is missing. GetMarketing decides from real search data what comes next, does it on a schedule, publishes in your CMS, measures the result, warns you when visibility drops and learns from your&nbsp;corrections."),
-  ("Does Google penalize AI-written content?",
+  ("Does Google penalise AI-written content?",
    "Google penalizes low-value content at scale, however it was written, and rewards helpful content, however it was produced. Our pages start from real search data and your knowledge, get checked automatically and go live only after your approval. <a href=\"/does-google-penalize-ai-content/\">What Google says and what the data shows</a>."),
   ("Is this all of my marketing?",
    "No, and on purpose. We cover the channels that proved to be the most important 20% in our projects: Google, AI answers and LinkedIn. More channels would mean more decisions and more approvals for you, the opposite of the relief you want from&nbsp;us."),

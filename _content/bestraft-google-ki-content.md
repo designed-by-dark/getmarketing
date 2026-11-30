@@ -1,11 +1,12 @@
 TITLE: Bestraft Google KI-Content? Was Google sagt und was die Daten zeigen | GetMarketing
+TYPE: blog
+DATE: 2026-11-30
+EYEBROW: Ratgeber · KI und SEO
 DESCRIPTION: Bestraft Google Texte, die mit KI geschrieben wurden? Googles offizielle Richtlinien, eine Analyse von 600.000 Seiten und unsere Kundenprojekte zeigen, wann KI-Content rankt und wann er abstürzt.
 
-# Bestraft Google KI-Content? Was Google selbst sagt und was die Daten zeigen
+# Bestraft Google **KI-Content**?
 
 Google straft Inhalte ab, die Suchenden nichts bringen, egal ob ein Mensch oder eine KI sie geschrieben hat. Wer mit KI Hunderte austauschbare Seiten veröffentlicht, verliert Rankings. Wer KI mit echten Suchdaten, eigenem Fachwissen und einer Freigabe durch Menschen einsetzt, rankt genauso gut wie mit einem Texter und kommt deutlich schneller voran.
-
-[ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
 ## Was Google offiziell zu KI-Inhalten sagt
 
@@ -48,7 +49,7 @@ Etwas zeigt das Beispiel trotzdem deutlich: Vor dem Schreiben stand eine Datenre
 
 ## Wie wir KI einsetzen, damit Inhalte ranken
 
-Bei GetMarketing schreibt die KI den Entwurf vor. Welche Seite entsteht, was darauf steht und ob sie live geht, entscheiden Suchdaten, dein Wissen und deine Freigabe.
+Bei GetMarketing schreibt die KI den Entwurf vor. Welche Seite entsteht, was darauf steht und ob sie live geht, entscheiden Suchdaten, dein Wissen und deine Freigabe. Mehr zum Ablauf steht unter [KI-Blogartikel schreiben](/ki-blogartikel-schreiben/).
 
 1. **Suchdaten zuerst.** Aus Search Console, Keyword-Daten und echten Google-Ergebnissen ermitteln wir, welche Suchanfragen deinen Wettbewerbern Besucher bringen und dir nicht.
 2. **Seite eins lesen.** Für jeden Zielbegriff wird ausgewertet, was aktuell rankt: welche Fragen die Seiten beantworten, was ihnen fehlt und welches Format Google bevorzugt.
@@ -100,9 +101,6 @@ Googles Spam-Updates richten sich gegen massenhaft erstellte Seiten ohne Mehrwer
 
 **Schreibt ein Texter bessere Texte als eine KI?**
 Ein guter Texter mit Briefing schreibt bessere Texte als eine KI ohne Briefing. Bekommen beide dieselben Suchdaten, dasselbe Fachwissen und dieselbe Freigabe, gleicht sich die Qualität weitgehend an, und die KI ist um ein Vielfaches schneller und günstiger.
-
-**Was kostet GetMarketing?**
-249 € im Monat pro Domain, inklusive Seiten, Ratgebern, Fixes und Reporting. Mehr dazu unter [KI-Blogartikel schreiben](/ki-blogartikel-schreiben/).
 
 ## Quellen
 
