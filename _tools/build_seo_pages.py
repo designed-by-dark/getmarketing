@@ -442,13 +442,13 @@ def build_page(p, pages):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/home.css?v=1" />
-<link rel="stylesheet" href="/home-hero.css?v=15" />
+<link rel="stylesheet" href="/home-hero.css?v=16" />
 <link rel="stylesheet" href="/theme.css?v=30" />
 <link rel="stylesheet" href="/landing.css?v=4" />
 {ld_html}
 <script defer src="/content-calendar.js?v=9"></script>
 <script defer src="/dash-demo.js?v=2"></script>
-<script defer src="/site.js?v=3"></script>
+<script defer src="/site.js?v=5"></script>
 <script defer src="/home.js?v=10"></script>
 <script defer src="/analytics.js"></script>
 <script defer src="/nav-menu.js?v=3"></script>
@@ -616,11 +616,11 @@ def build_blog(p):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/home.css?v=1" />
-<link rel="stylesheet" href="/home-hero.css?v=15" />
+<link rel="stylesheet" href="/home-hero.css?v=16" />
 <link rel="stylesheet" href="/theme.css?v=30" />
 <link rel="stylesheet" href="/blog.css?v=1" />
 {ld_html}
-<script defer src="/site.js?v=3"></script>
+<script defer src="/site.js?v=5"></script>
 <script defer src="/analytics.js"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
@@ -664,7 +664,7 @@ def main():
         html_out = build_page(p, pages)
         if p["slug"] in TOOL_PAGES: html_out = html_out.replace(f'href="{T[p["lang"]]["plan"]}" class="btn-lime"', f'href="{LP[p["lang"]]["app"]}" class="btn-lime"')
         out = ROOT / p["slug"] / "index.html"; out.parent.mkdir(exist_ok=True); out.write_text(no_orphans(html_out)); print("page", p["slug"])
-    urls = ["/", "/de/", "/pricing/", "/de/preise/", "/enterprise/", "/de/enterprise/", "/partners/", "/press/", "/de/presse/", "/de/partners/"] + [f'/{p["slug"]}/' for p in pages] + ["/case-studies/", "/de/referenzen/"] + [f'/case-studies/{c["slug"]["en"]}/' for c in CASES] + [f'/de/referenzen/{c["slug"]["de"]}/' for c in CASES]
+    urls = ["/", "/de/", "/pricing/", "/de/preise/", "/enterprise/", "/de/enterprise/", "/partners/", "/press/", "/de/presse/", "/de/partners/", "/support/", "/de/support/"] + [f'/{p["slug"]}/' for p in pages] + ["/case-studies/", "/de/referenzen/"] + [f'/case-studies/{c["slug"]["en"]}/' for c in CASES] + [f'/de/referenzen/{c["slug"]["de"]}/' for c in CASES]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")

@@ -275,6 +275,9 @@ nav .nav-cta:hover { background: #222; border-color: #222; color: #fff; }
 .ft-col a { color: var(--gray); text-decoration: none; transition: color .14s; }
 .ft-col a:hover { color: var(--black); }
 .ft-plain { color: var(--gray); }
+.ft-col a.ft-strong { font-weight: 700; color: var(--black); }
+.ft .ft-col a.ft-strong { color: #fff; }
+.ft .ft-col a.ft-strong:hover { color: var(--lime); }
 .ft-bottom { margin-top: 48px; padding-top: 20px; border-top: 1px solid #ECECE8; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 13px; }
 .ft-legal { display: flex; gap: 20px; flex-wrap: wrap; }
 .ft-legal a { color: var(--gray); text-decoration: none; }
