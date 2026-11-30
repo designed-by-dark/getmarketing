@@ -46,7 +46,7 @@ A blog alone rarely fixes visibility. GetMarketing also:
 Yes. The real question is whether anyone will search for it and whether it says something specific. That's why GetMarketing plans topics from search data and builds every post on your expertise.
 
 **Will Google penalise AI content?**
-Google penalises unhelpful content, especially at scale, not AI as such. Specific posts that answer real searches rank.
+Google penalises unhelpful content, especially at scale, whoever wrote it. Specific posts that answer real searches rank. More: [Does Google penalize AI content?](/does-google-penalize-ai-content/)
 
 **Can I control tone and brand voice?**
 Yes. Through onboarding, your materials and your edits before approval.
