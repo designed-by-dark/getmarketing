@@ -46,7 +46,7 @@ Ein Blog allein behebt Sichtbarkeitsprobleme selten. GetMarketing kümmert sich 
 Ja. Die eigentliche Frage ist, ob jemand danach sucht und ob er etwas Konkretes sagt. Deshalb plant GetMarketing Themen aus Suchdaten und baut jeden Beitrag auf deinem Wissen auf.
 
 **Bestraft Google KI-Content?**
-Google bestraft wenig hilfreiche Inhalte, besonders in großer Menge, nicht KI an sich. Spezifische Beiträge, die echte Suchanfragen beantworten, ranken.
+Google bestraft wenig hilfreiche Inhalte, besonders in großer Menge, egal wer sie geschrieben hat. Spezifische Beiträge, die echte Suchanfragen beantworten, ranken. Mehr dazu: [Bestraft Google KI-Content?](/bestraft-google-ki-content/)
 
 **Kann ich Tonalität und Markenstimme steuern?**
 Ja. Über das Onboarding, deine Unterlagen und deine Änderungen vor der Freigabe.
