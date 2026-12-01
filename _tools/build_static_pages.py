@@ -67,6 +67,66 @@ def steps(h2, items, k="", sub=""):
             f'{f"<p class={chr(34)}sec-sub{chr(34)}>{sub}</p>" if sub else ""}</div><div class="lp-body reveal"><div class="lpc-cards ent-steps">{li}</div></div></div></section>')
 
 
+PRICE_CSS = """<style>
+  /* Enterprise band: a different offer, shown as one dark card with a clear call to action */
+  .px-ent { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 56px); align-items: center; border-radius: 28px;
+            padding: clamp(30px, 5vw, 60px); color: #fff; box-shadow: var(--card-shadow);
+            background: radial-gradient(520px 300px at 92% 0%, rgba(82,183,136,.32), transparent 70%), #121614; }
+  .px-ent .lp-k { color: var(--lime); }
+  .px-ent h2 { font-size: clamp(30px, 3.6vw, 46px); font-weight: 700; letter-spacing: -0.04em; line-height: 1.08; color: #fff; }
+  .px-ent > div > p { margin-top: 16px; font-size: 17px; line-height: 1.65; color: rgba(255,255,255,.78); max-width: 52ch; }
+  .px-ent ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .px-ent li { padding: 14px 16px; border-radius: 14px; background: rgba(255,255,255,.06); box-shadow: inset 0 0 0 1px rgba(255,255,255,.08);
+               font-size: 15px; line-height: 1.5; color: rgba(255,255,255,.82); text-wrap: pretty; }
+  .px-ent li b { display: block; color: #fff; font-weight: 650; margin-bottom: 2px; }
+  .px-ent .px-ent-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px;
+                         padding-top: 22px; border-top: 1px solid rgba(255,255,255,.12); }
+  .px-ent .px-ent-foot p { font-size: 15px; color: rgba(255,255,255,.7); margin: 0; }
+  .px-ent .px-ent-foot .btn-hero { text-decoration: none; }
+  @media (max-width: 900px) { .px-ent { grid-template-columns: 1fr; } }
+  /* scope: what stays out, as equal tiles without check marks */
+  .px-scope { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+  .px-scope > div { display: flex; flex-direction: column; gap: 8px; background: #fff; border-radius: 20px; padding: 24px 22px; box-shadow: var(--card-shadow); }
+  .px-scope small { align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8A8F8B;
+                    border: 1px solid #DADCD7; border-radius: 6px; padding: 3px 8px; }
+  .px-scope b { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; color: var(--black); margin-top: 6px; }
+  .px-scope p { font-size: 15px; line-height: 1.6; color: #4A504C; text-wrap: pretty; }
+  @media (max-width: 1000px) { .px-scope { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .px-scope { grid-template-columns: 1fr; } }
+  /* price ladder: three equal tiles, from the most expensive option to ours */
+  .px-ladder { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .px-ladder > div { display: flex; flex-direction: column; gap: 6px; background: #fff; border-radius: 22px; padding: 28px 26px; box-shadow: var(--card-shadow); }
+  .px-ladder small { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6B706C; }
+  .px-ladder b { font-size: clamp(26px, 2.6vw, 34px); font-weight: 700; letter-spacing: -0.03em; color: var(--black); line-height: 1.1; margin-top: 6px; }
+  .px-ladder p { margin-top: 6px; font-size: 15.5px; line-height: 1.6; color: #4A504C; text-wrap: pretty; }
+  .px-ladder > div.px-us { background: var(--forest); }
+  .px-ladder > div.px-us small { color: var(--lime); }
+  .px-ladder > div.px-us b { color: #fff; }
+  .px-ladder > div.px-us p { color: rgba(255,255,255,.8); }
+  .px-note { margin: 22px auto 0; max-width: 62ch; text-align: center; font-size: 15.5px; line-height: 1.6; color: #4A504C; }
+  @media (max-width: 800px) { .px-ladder { grid-template-columns: 1fr; } }
+</style>"""
+
+
+def ent_band(k, h2, p, points, foot, btn, href):
+    li = "".join(f"<li><b>{t}</b>{d}</li>" for t, d in points)
+    return (f'<section class="lp-sec"><div class="wrap"><div class="px-ent reveal"><div><span class="lp-k">{k}</span><h2>{h2}</h2><p>{p}</p></div>'
+            f'<ul>{li}</ul><div class="px-ent-foot"><p>{foot}</p><a class="btn-hero" href="{href}">{btn}&nbsp;→</a></div></div></div></section>')
+
+
+def scope(k, h2, sub, label, items):
+    tiles = "".join(f"<div><small>{label}</small><b>{t}</b><p>{d}</p></div>" for t, d in items)
+    return (f'<section class="lp-sec"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">{k}</span><h2>{h2}</h2>'
+            f'<p class="sec-sub">{sub}</p></div><div class="px-scope reveal">{tiles}</div></div></section>')
+
+
+def ladder(k, h2, sub, items, note):
+    tiles = "".join(f'<div{" class=" + chr(34) + "px-us" + chr(34) if i == len(items) - 1 else ""}><small>{a}</small><b>{b}</b><p>{c}</p></div>'
+                    for i, (a, b, c) in enumerate(items))
+    return (f'<section class="lp-sec"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">{k}</span><h2>{h2}</h2>'
+            f'<p class="sec-sub">{sub}</p></div><div class="px-ladder reveal">{tiles}</div><p class="px-note reveal">{note}</p></div></section>')
+
+
 EXTRA_CSS = """<style>
   .lp-hero .hero-row .btn-hero { text-decoration: none; display: inline-block; }
   .ent-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -170,10 +230,11 @@ def page(lang, key, title, desc, h1, sub, action, dare, body, ld, alt_lang_url, 
     print("page", path.relative_to(ROOT))
 
 
-def form(lang, btn):
+def form(lang, btn, facts=None):
+    """Hero form. `facts` is the small line under it; every page passes its own, the homepage line stays on the homepage."""
     ph = "yourcompany.com" if lang == "en" else "deinefirma.de"
     lbl = "Your website" if lang == "en" else "Deine Website"
-    facts = "Too good to be true? Let us prove you&nbsp;wrong." if lang == "en" else "Zu gut, um wahr zu sein? Lass dich&nbsp;überzeugen."
+    facts = facts or ("Free, with real search data for your&nbsp;website" if lang == "en" else "Kostenlos, mit echten Suchdaten zu deiner&nbsp;Website")
     return (f'<form class="hero-url" action="#start" data-lead-prefill><input type="text" name="website" inputmode="url" autocomplete="url" placeholder="{ph}" aria-label="{lbl}">'
             f'<button type="submit" class="btn-hero">{btn}</button></form><p class="hero-facts">{facts}</p>')
 
@@ -212,7 +273,7 @@ def pricing(lang):
             ("What does Enterprise cost exactly?", "It starts with a free diagnosis. A foundation sprint costs from €990 one time, ongoing work from €750 a month per domain, with a minimum of 3 months and monthly after that. After the diagnosis you get a fixed offer. <a href=\"/enterprise/\">More about Enterprise</a>."),
             fq(lang, "Do you run paid ads?"), fq(lang, "Can I cancel, and what happens to my content?"), fq(lang, "When will I see results?")]
         body = "\n\n".join([
-            "{OFFER}",
+            PRICE_CSS, "{OFFER}",
             split("What the €249 plan&nbsp;includes", ul([
                 "<strong>A visibility check</strong> of your website with real search data: losses, brand share, technical errors and the demand you are not reaching",
                 "<strong>A plan of actions</strong>: technical fixes, new pages and posts, each with the searches it can bring and a priority",
@@ -221,32 +282,32 @@ def pricing(lang):
                 "<strong>Content for AI answers</strong> (GEO) and LinkedIn drafts for your management",
                 "<strong>An alert</strong> as soon as your visibility drops, and a <strong>monthly report</strong>: what went live, what ranks, which enquiries came in",
                 "<strong>Your part:</strong> approve. You write nothing yourself"]), k="Software"),
-            table("GetMarketing or&nbsp;Enterprise?", ["", "GetMarketing", "Enterprise"], [
-                ["Price", "€249 a month per domain, or €2,490 a year", "Sprint from €990, then from €750 a month per&nbsp;domain"],
-                ["Who does the work", "The system. You approve", "The system plus a named person who owns the&nbsp;result"],
-                ["Who checks the texts", "Automatic checks for facts, brand, SEO and compliance, plus spot checks", "A person checks every text before you&nbsp;approve"],
-                ["Website changes", "Content and SEO settings through your CMS", "Also theme code, page speed and robots.txt"],
-                ["Ads", "No", "Google Ads and Shopping as an&nbsp;add-on"],
-                ["Contract", "Cancel monthly", "3 months minimum, then&nbsp;monthly"]], k="Compare",
-                after="Not sure? Send us your website. The free analysis shows which of the two makes sense for&nbsp;you."),
-            split("What GetMarketing deliberately does not&nbsp;do", ul([
-                "<strong>Everything.</strong> We cover the most important 20%: Google, AI answers and LinkedIn. More channels would mean more decisions for you",
-                "<strong>Video.</strong> No client has asked for it, and it stops working long before a page that ranks",
-                "<strong>Paid ads in the software.</strong> That needs your ad budget and accounts. With Enterprise it is an add-on",
-                "<strong>Theme code.</strong> You get a ready brief for your developer, or we do it with Enterprise",
-                "<strong>Posting on LinkedIn for you.</strong> You copy the post and publish it yourself, so there is no bot risk"]), k="Honest scope", flip=True),
-            cards("How the price&nbsp;compares", [
-                ("€249", "Less than a part-time&nbsp;hire", "A marketer, even part time, costs more, and still needs you to decide what to do every&nbsp;week."),
-                ("€2,000–7,000", "What an agency costs a&nbsp;month", "Agencies often hand the work to juniors, and the results are hard to trace. Enterprise starts at €750 with a named&nbsp;person."),
-                ("€0", "No credits, no seat&nbsp;prices", "You pay per website. More users or more approvals don’t cost&nbsp;extra.")], k="Context"),
+            ent_band("Enterprise", "Or we build it for&nbsp;you",
+                "Enterprise is marketing built for your company. We look at how you work and set up the marketing automation around your own processes, from content to ads. A named person runs it and owns the&nbsp;result.",
+                [("Built around how you work", "Your approvals, your tools, your brands and&nbsp;markets."),
+                 ("Technical work included", "Theme code, page speed and robots.txt, plus Google Ads and Shopping as an&nbsp;add-on."),
+                 ("A person on every text", "Your contact checks each text before it reaches&nbsp;you.")],
+                "Starts with a free diagnosis. Sprint from €990, then from €750 a month per&nbsp;domain.", "Get an offer", "/enterprise/"),
+            scope("Focus", "What we leave out on&nbsp;purpose",
+                "GetMarketing covers Google, AI answers and LinkedIn. In our projects these channels brought most of the enquiries, the Pareto principle in practice: about 20% of the possible channels for about 80% of the result. The rest stays out, so you have fewer decisions to&nbsp;make.",
+                "Not included", [
+                ("Video", "No client has asked for it, and a video stops working long before a page that&nbsp;ranks."),
+                ("Paid ads", "Ads need your budget and account access. With Enterprise they are an&nbsp;add-on."),
+                ("Theme code", "You get a ready brief for your developer, or we do it with&nbsp;Enterprise."),
+                ("Posting for you", "You copy each LinkedIn post and publish it yourself, so there is no bot&nbsp;risk.")]),
+            ladder("Context", "What €249 a month&nbsp;replaces", "Three ways to get the same work done, from the most expensive to&nbsp;ours.", [
+                ("Agency", "€2,000–7,000<br>a month", "Often juniors do the work, and it is hard to trace what it&nbsp;brought."),
+                ("Enterprise", "from €750<br>a month", "Built for your company, with a named person who owns the&nbsp;result."),
+                ("GetMarketing", "€249<br>a month", "The full system for one website. It does the work, you&nbsp;approve.")],
+                "You pay per website. There are no credits and no seat prices, so more users and approvals cost nothing&nbsp;extra."),
             faq_section(lang, faq_items, sec_id="pricing-faq"),
             "{LEAD}"])
         page(lang, "pricing", "Pricing · GetMarketing",
              "GetMarketing costs €249 a month per domain, everything included, or €2,490 a year. Enterprise with a named person starts from €750 a month. No credits, cancel monthly.",
              '<span class="hl">Pricing:</span> <span class="h1-rest">one plan per website, everything&nbsp;included</span>',
-             "€249 a month per domain. No credits, no add-on maze, cancel monthly. If you would rather have it done for you, Enterprise starts with a free&nbsp;diagnosis.",
-             form(lang, "Check my website for free"),
-             'Want it done for you? <a href="/enterprise/">See Enterprise&nbsp;→</a>',
+             '€249 a month per domain, cancel monthly. Or let us build and run it for your company: <a href="/enterprise/">get an Enterprise&nbsp;offer</a>.',
+             form(lang, "Check my website for free", "Start with the free check, then&nbsp;decide"),
+             'Several websites or brands? <a href="#pricing-faq">How we bill&nbsp;→</a>',
              body, [offer_ld(lang), faq_ld(lang, faq_items)], PATHS["pricing"]["de"])
     else:
         faq_items = [
@@ -255,8 +316,8 @@ def pricing(lang):
             ("Was kostet Enterprise genau?", "Es beginnt mit einer kostenlosen Diagnose. Ein Fundament-Sprint kostet einmalig ab 990 €, die laufende Umsetzung ab 750 € im Monat pro Domain, mit 3 Monaten Mindestlaufzeit und danach monatlich kündbar. Nach der Diagnose bekommst du ein festes Angebot. <a href=\"/de/enterprise/\">Mehr zu Enterprise</a>."),
             fq(lang, "Do you run paid ads?"), fq(lang, "Can I cancel, and what happens to my content?"), fq(lang, "When will I see results?")]
         body = "\n\n".join([
-            "{OFFER}",
-            split("Was im Tarif für 249 € drin&nbsp;ist", ul([
+            PRICE_CSS, "{OFFER}",
+            split("Was im Tarif für 249&nbsp;€ drin&nbsp;ist", ul([
                 "<strong>Ein Sichtbarkeits-Check</strong> deiner Website mit echten Suchdaten: Verluste, Anteil der Markensuchen, technische Fehler und die Nachfrage, die du nicht erreichst",
                 "<strong>Ein Maßnahmenplan</strong>: technische Fixes, neue Seiten und Beiträge, jeweils mit den Suchen, die sie bringen können, und einer Priorität",
                 "<strong>Technische Fixes</strong> über dein CMS: Weiterleitungen, Kategorieseiten, Titles, Meta-Beschreibungen, Dubletten",
@@ -264,32 +325,32 @@ def pricing(lang):
                 "<strong>Inhalte für KI-Antworten</strong> (GEO) und LinkedIn-Entwürfe für die Geschäftsführung",
                 "<strong>Ein Alarm</strong>, sobald deine Sichtbarkeit sinkt, und ein <strong>Monatsbericht</strong>: was live ging, was rankt, welche Anfragen kamen",
                 "<strong>Dein Teil:</strong> freigeben. Du schreibst nichts selbst"]), k="Software"),
-            table("GetMarketing oder&nbsp;Enterprise?", ["", "GetMarketing", "Enterprise"], [
-                ["Preis", "249 € im Monat pro Domain, oder 2.490 € im Jahr", "Sprint ab 990 €, danach ab 750 € im Monat pro&nbsp;Domain"],
-                ["Wer macht die Arbeit", "Das System. Du gibst frei", "Das System plus eine feste Person, die für das Ergebnis verantwortlich&nbsp;ist"],
-                ["Wer prüft die Texte", "Automatische Prüfungen auf Fakten, Marke, SEO und Compliance, dazu Stichproben", "Ein Mensch prüft jeden Text, bevor du&nbsp;freigibst"],
-                ["Änderungen an der Website", "Inhalte und SEO-Einstellungen über dein CMS", "Auch Theme-Code, Ladezeit und robots.txt"],
-                ["Werbung", "Nein", "Google Ads und Shopping als&nbsp;Add-on"],
-                ["Vertrag", "Monatlich kündbar", "3 Monate Mindestlaufzeit, danach&nbsp;monatlich"]], k="Vergleich",
-                after="Unsicher? Schick uns deine Website. Die kostenlose Analyse zeigt, was von beidem für dich Sinn&nbsp;ergibt."),
-            split("Was GetMarketing bewusst nicht&nbsp;macht", ul([
-                "<strong>Alles.</strong> Wir machen die wichtigsten 20 %: Google, KI-Antworten und LinkedIn. Mehr Kanäle hießen mehr Entscheidungen für dich",
-                "<strong>Video.</strong> Kein Kunde hat danach gefragt, und es wirkt viel kürzer als eine Seite, die rankt",
-                "<strong>Werbung in der Software.</strong> Dafür braucht es dein Werbebudget und deine Konten. Bei Enterprise gibt es das als Add-on",
-                "<strong>Theme-Code.</strong> Du bekommst eine fertige Anleitung für deinen Entwickler, oder wir setzen es bei Enterprise um",
-                "<strong>Für dich auf LinkedIn posten.</strong> Du kopierst den Post und veröffentlichst ihn selbst, so gibt es kein Bot-Risiko"]), k="Ehrlicher Umfang", flip=True),
-            cards("Was der Preis im Vergleich&nbsp;bedeutet", [
-                ("249 €", "Weniger als ein&nbsp;Minijob", "Ein Minijob darf 2026 bis zu 603 € im Monat kosten, und auch dann musst du jede Woche entscheiden, was zu tun&nbsp;ist."),
-                ("2.000–7.000 €", "Was eine Agentur im Monat&nbsp;kostet", "Agenturen geben die Arbeit oft an Junioren ab, und die Ergebnisse sind schwer nachzuvollziehen. Enterprise beginnt bei 750 € mit einer festen&nbsp;Person."),
-                ("0 €", "Keine Credits, keine Preise pro&nbsp;Nutzer", "Du zahlst pro Website. Mehr Nutzer oder mehr Freigaben kosten nichts&nbsp;extra.")], k="Einordnung"),
+            ent_band("Enterprise", "Oder wir bauen es für&nbsp;euch",
+                "Enterprise ist Marketing, gebaut für euer Unternehmen. Wir schauen uns an, wie ihr arbeitet, und richten die Marketing-Automatisierung um eure eigenen Abläufe ein, vom Content bis zur Werbung. Eine feste Person betreut alles und ist für das Ergebnis&nbsp;verantwortlich.",
+                [("Gebaut um eure Abläufe", "Eure Freigaben, eure Tools, eure Marken und&nbsp;Märkte."),
+                 ("Technik inklusive", "Theme-Code, Ladezeit und robots.txt, dazu Google Ads und Shopping als&nbsp;Add-on."),
+                 ("Ein Mensch prüft jeden Text", "Eure Ansprechperson prüft jeden Text, bevor er bei euch&nbsp;ankommt.")],
+                "Beginnt mit einer kostenlosen Diagnose. Sprint ab 990 €, danach ab 750 € im Monat pro&nbsp;Domain.", "Angebot anfordern", "/de/enterprise/"),
+            scope("Fokus", "Was wir bewusst weglassen",
+                "GetMarketing deckt Google, KI-Antworten und LinkedIn ab. In unseren Projekten kamen über diese Kanäle die meisten Anfragen, das Pareto-Prinzip in der Praxis: rund 20 % der möglichen Kanäle für rund 80 % des Ergebnisses. Der Rest bleibt draußen, damit du weniger entscheiden&nbsp;musst.",
+                "Nicht enthalten", [
+                ("Video", "Kein Kunde hat danach gefragt, und ein Video wirkt viel kürzer als eine Seite, die&nbsp;rankt."),
+                ("Werbung", "Werbung braucht dein Budget und Zugriff auf deine Konten. Bei Enterprise gibt es sie als&nbsp;Add-on."),
+                ("Theme-Code", "Du bekommst eine fertige Anleitung für deinen Entwickler, oder wir setzen es bei Enterprise&nbsp;um."),
+                ("Posten für dich", "Du kopierst jeden LinkedIn-Post und veröffentlichst ihn selbst, so gibt es kein&nbsp;Bot-Risiko.")]),
+            ladder("Einordnung", "Was 249 € im Monat&nbsp;ersetzen", "Drei Wege, dieselbe Arbeit erledigt zu bekommen, vom teuersten bis zu&nbsp;unserem.", [
+                ("Agentur", "2.000–7.000&nbsp;€<br>im Monat", "Oft machen Junioren die Arbeit, und was sie gebracht hat, ist schwer&nbsp;nachzuvollziehen."),
+                ("Enterprise", "ab 750&nbsp;€<br>im Monat", "Gebaut für euer Unternehmen, mit einer festen Person, die für das Ergebnis&nbsp;geradesteht."),
+                ("GetMarketing", "249&nbsp;€<br>im Monat", "Das ganze System für eine Website. Es macht die Arbeit, du gibst&nbsp;frei.")],
+                "Du zahlst pro Website. Es gibt keine Credits und keine Preise pro Nutzer, weitere Nutzer und Freigaben kosten also nichts&nbsp;extra."),
             faq_section(lang, faq_items, sec_id="preise-faq"),
             "{LEAD}"])
         page(lang, "pricing", "Preise · GetMarketing",
              "GetMarketing kostet 249 € im Monat pro Domain, alles inklusive, oder 2.490 € im Jahr. Enterprise mit fester Ansprechperson ab 750 € im Monat. Keine Credits, monatlich kündbar.",
              '<span class="hl">Preise:</span> <span class="h1-rest">ein Tarif pro Website, alles&nbsp;drin</span>',
-             "249 € im Monat pro Domain. Keine Credits, kein Add-on-Dschungel, monatlich kündbar. Wenn du es lieber machen lässt, beginnt Enterprise mit einer kostenlosen&nbsp;Diagnose.",
-             form(lang, "Website kostenlos prüfen"),
-             'Lieber machen lassen? <a href="/de/enterprise/">Enterprise ansehen&nbsp;→</a>',
+             '249&nbsp;€ im Monat pro Domain, monatlich kündbar. Oder lass es für dein Unternehmen aufbauen und betreiben: <a href="/de/enterprise/">Enterprise-Angebot&nbsp;anfordern</a>.',
+             form(lang, "Website kostenlos prüfen", "Erst der kostenlose Check, dann entscheidest&nbsp;du"),
+             'Mehrere Websites oder Marken? <a href="#preise-faq">So rechnen wir ab&nbsp;→</a>',
              body, [offer_ld(lang), faq_ld(lang, faq_items)], PATHS["pricing"]["en"])
 
 

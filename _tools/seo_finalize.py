@@ -163,6 +163,7 @@ def apply(path, css_hash):
     if url in LEAD_H2:
         txt, em = (html.escape(x, quote=False) for x in LEAD_H2[url])
         em = re.sub(r" (\S+)$", r"&nbsp;\1", em)
+        txt = re.sub(r"(\d) (€)", r"\1&nbsp;\2", txt)
         s = re.sub(r'(<section id="start" class="lead-section">.*?<h2>).*?(</h2>)',
                    lambda m: f"{m.group(1)}{txt} <em>{em}</em>{m.group(2)}", s, count=1, flags=re.S)
     s = re.sub(r"<img\b[^>]*>", lambda m: fix_img(m.group(0), lang), s)

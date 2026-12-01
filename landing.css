@@ -29,10 +29,15 @@
 .lp-sec strong { color: var(--black); font-weight: 650; }
 .lp-sec h3 { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; color: var(--black); }
 
-/* split: heading left, text right, in a white card */
-.lp-split-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 72px); align-items: start;
-  max-width: calc(var(--maxw) - 56px); background: #fff; border-radius: 28px; padding: clamp(28px, 5vw, 64px); box-shadow: var(--card-shadow); }
-.lp-split-head { position: sticky; top: 100px; }
+/* text block: heading on top, text below, in a white card. One reading column, so long German words
+   and lists don't get squeezed into a narrow column next to the heading. */
+.lp-split-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: start;
+  max-width: 920px; background: #fff; border-radius: 28px; padding: clamp(28px, 5vw, 60px) clamp(24px, 6vw, 72px); box-shadow: var(--card-shadow); }
+.lp-split-head { position: static; }
+.lp-split-head .lp-k { margin-bottom: 12px; }
+.lp-split-body { max-width: 72ch; }
+.lp-split-body li, .lp-checks li, .lpc-card p, .lp-split-body p { text-wrap: pretty; }
+.lp-flip .lp-k { color: var(--lime); }
 .lp-split-body > * + * { margin-top: 16px; }
 .lp-split-body p { font-size: 17px; line-height: 1.7; color: #4A504C; }
 .lp-split-body h3 { margin-top: 26px; }
@@ -130,7 +135,7 @@
 .lp .ba-section { padding-top: 72px; }
 .lpc-card, .lpc-step, .lp-olist li, .lp-faq-list, .lp-split-grid { text-align: left; }
 @media (min-width: 1000px) { .lpc-steps { grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr)); } }
-.lp-split-head h2 { font-size: clamp(26px, 2.7vw, 38px); hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+.lp-split-head h2 { font-size: clamp(28px, 3vw, 40px); overflow-wrap: break-word; }
 .lp-sec .sec-head h2, .lp-faq-head h2 { hyphens: auto; -webkit-hyphens: auto; }
 .lp-defs { display: grid; gap: 10px; }
 .lp-def { padding: 16px 18px; border-radius: 14px; background: #F5F6F3; }
@@ -147,7 +152,7 @@
 .lpc-step h3 { margin-top: 18px; font-weight: 500; font-size: clamp(22px, 2vw, 28px); letter-spacing: -0.03em; line-height: 1.1; color: #111; hyphens: auto; -webkit-hyphens: auto; }
 .lpc-step p { margin-top: 12px; font-size: 15.5px; line-height: 1.6; color: #555; }
 .lpc-steps { gap: 20px; }
-.lpc-cards { align-items: start; }
+.lpc-cards { align-items: stretch; }
 
 /* plan generator: market scan demo */
 .mkt-demo { max-width: 1040px; margin: 56px auto 0; background: #fff; border-radius: 24px; box-shadow: 0 40px 80px -40px rgba(13,29,21,.45), 0 0 0 1px rgba(27,67,50,.06); padding: 20px; text-align: left; color: #1B2B22; }
@@ -202,3 +207,11 @@
   .mk-bar { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) 34px; }
   .mk-bar span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 12.5px; }
 }
+.lp-hero .sub a { color: var(--lime); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+/* five steps: three on top, two wide below, so long German texts get room */
+@media (min-width: 1000px) {
+  .lpc-steps[style*="--n:5"] { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .lpc-steps[style*="--n:5"] > * { grid-column: span 2; }
+  .lpc-steps[style*="--n:5"] > :nth-child(n+4) { grid-column: span 3; }
+}
+.lpc-step p { overflow-wrap: break-word; }
