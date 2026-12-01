@@ -7,6 +7,7 @@
   and the JSON-LD name/description of the page (adds the meta description where it is missing).
 - Images: large JPG/PNG files are delivered as WebP (files made once with Pillow, see IMG),
   every <img> gets width/height so nothing jumps while loading, portraits get an alt text.
+- The lead form headline gets a page-specific variant (LEAD_H2 in seo_meta.py).
 - Pages without any JSON-LD get a WebPage block with a breadcrumb.
 - The four template stylesheets (home, home-hero, theme, landing) are served as one minified
   file, site.bundle.css, so the browser waits for one request instead of four before painting.
@@ -15,7 +16,7 @@ Idempotent. Offer pages (angebot/) and intern/ are left alone. build_all.py runs
 """
 import hashlib, html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from seo_meta import META
+from seo_meta import META, LEAD_H2
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://getmarketing.team"
@@ -159,6 +160,11 @@ def apply(path, css_hash):
         m = re.search(r'<meta name="description" content="([^"]*)"', s)
         desc = html.unescape(m.group(1)) if m else ""
     s = add_ld(s, url, lang, title, desc)
+    if url in LEAD_H2:
+        txt, em = (html.escape(x, quote=False) for x in LEAD_H2[url])
+        em = re.sub(r" (\S+)$", r"&nbsp;\1", em)
+        s = re.sub(r'(<section id="start" class="lead-section">.*?<h2>).*?(</h2>)',
+                   lambda m: f"{m.group(1)}{txt} <em>{em}</em>{m.group(2)}", s, count=1, flags=re.S)
     s = re.sub(r"<img\b[^>]*>", lambda m: fix_img(m.group(0), lang), s)
     s = CSS_LINK.sub(lambda m: f'<link rel="stylesheet" href="/{BUNDLE_OUT}?v={css_hash}" />\n', s, count=1)
     s = re.sub(r"/%s\?v=\w+" % re.escape(BUNDLE_OUT), f"/{BUNDLE_OUT}?v={css_hash}", s)
