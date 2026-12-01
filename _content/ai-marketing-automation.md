@@ -1,5 +1,5 @@
-TITLE: AI Marketing Automation That Delivers Enquiries, Not Just Workflows | GetMarketing
-DESCRIPTION: AI marketing automation that starts with a diagnosis: GetMarketing finds what costs your website visibility, fixes it and builds the pages that bring enquiries. You approve. €249/month.
+TITLE: AI Marketing Automation That Brings Enquiries
+DESCRIPTION: AI marketing automation that starts with a diagnosis: GetMarketing finds what costs your website visibility, fixes it and builds the pages that sell.
 
 # AI marketing automation that delivers enquiries, not just workflows
 

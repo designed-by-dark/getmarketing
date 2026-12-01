@@ -1,5 +1,5 @@
-TITLE: Marketing-KI: KI im Marketing, die dir Anfragen bringt | GetMarketing
-DESCRIPTION: KI im Marketing sinnvoll einsetzen: Was Marketing-KI kann, wo sie scheitert und wie GetMarketing deine Website prüft, Fehler behebt und Seiten baut, die Anfragen bringen. 249 € im Monat.
+TITLE: Marketing-KI: Was KI im Marketing wirklich kann
+DESCRIPTION: Was Marketing-KI kann, wo sie scheitert und wie GetMarketing damit deine Website prüft, Fehler behebt und Seiten baut, die Anfragen bringen.
 
 # Marketing-KI, die dir Anfragen bringt statt nur Texte
 

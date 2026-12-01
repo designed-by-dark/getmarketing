@@ -1,5 +1,5 @@
-TITLE: KI-CMO: bei Google und in KI-Antworten gefunden werden, ohne Marketingteam | GetMarketing
-DESCRIPTION: GetMarketing ist ein KI-CMO für Unternehmen ohne Marketingteam. Er prüft deine Website, behebt, was Sichtbarkeit kostet, und baut die Seiten, die Anfragen bringen. Du gibst nur frei. 249 € im Monat.
+TITLE: KI-CMO: Marketingleitung ohne Festanstellung | GetMarketing
+DESCRIPTION: GetMarketing ist ein KI-CMO für Unternehmen ohne Marketingteam: Er prüft deine Website, behebt, was Sichtbarkeit kostet, und baut Seiten für Anfragen.
 
 # KI-CMO: die Marketingleitung, die du nie einstellen musstest
 

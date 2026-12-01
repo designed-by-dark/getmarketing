@@ -37,6 +37,9 @@ SHORT = {"ai-blog-writing": "AI Blog Writing", "ai-marketing-automation": "AI Ma
          "b2b-lead-generation-strategies": "B2B Lead Generation Strategies", "virtual-cmo": "Virtual CMO",
          "b2b-leadgenerierung-strategien": "B2B-Leadgenerierung: Strategien", "ki-blogartikel-schreiben": "KI-Blogartikel",
          "ki-marketing-automatisierung": "KI-Marketing-Automatisierung", "ki-marketingteam": "KI-Marketingteam", "virtueller-cmo": "Virtueller CMO",
+         "ai-marketing-agency": "AI Marketing Agency", "ai-marketing-manager": "AI Marketing Manager", "b2b-linkedin-lead-generation": "B2B LinkedIn Lead Generation",
+         "done-for-you-marketing": "Done-for-You Marketing", "ki-marketing-agentur": "KI-Marketing-Agentur", "ki-marketing-manager": "KI-Marketing-Manager",
+         "marketing-auslagern": "Marketing auslagern",
          "bestraft-google-ki-content": "Bestraft Google KI-Content?", "does-google-penalize-ai-content": "Does Google Penalise AI Content?"}
 
 ALT = {**PAIRS, **{en: de for de, en in PAIRS.items()}}

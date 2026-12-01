@@ -1,5 +1,5 @@
-TITLE: B2B Lead Generation: The Guide to Getting More Leads | GetMarketing
-DESCRIPTION: B2B lead generation explained: the process, MQL and SQL, the key channels, cost per lead, qualification and measurement. Plus: how to win leads through Google and AI search.
+TITLE: B2B Lead Generation: The Complete Guide | GetMarketing
+DESCRIPTION: B2B lead generation explained: process, MQL and SQL, the key channels, cost per lead, qualification and measurement, plus leads from Google and AI search.
 
 # B2B lead generation: the complete guide to predictably more leads
 

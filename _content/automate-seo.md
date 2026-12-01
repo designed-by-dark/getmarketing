@@ -1,5 +1,5 @@
-TITLE: Automate SEO: From Diagnosis to Live Pages, You Just Approve | GetMarketing
-DESCRIPTION: Automate SEO the right way: GetMarketing finds what costs your website rankings, fixes it, builds the pages that rank and alerts you when visibility drops. €249/month per domain.
+TITLE: Automate SEO: From Diagnosis to Live Page | GetMarketing
+DESCRIPTION: Automate SEO the right way: GetMarketing finds what costs your website rankings, fixes it, builds pages that rank and alerts you when visibility drops.
 
 # Automate SEO from diagnosis to live pages
 

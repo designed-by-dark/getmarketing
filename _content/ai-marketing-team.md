@@ -1,5 +1,5 @@
-TITLE: AI Marketing Team That Gets You Found, Without Hiring | GetMarketing
-DESCRIPTION: An AI marketing team for companies without one: GetMarketing diagnoses your website, fixes what costs visibility and builds pages and posts that bring enquiries. You approve. €249/month.
+TITLE: AI Marketing Team: Get Found Without Hiring | GetMarketing
+DESCRIPTION: An AI marketing team for companies without one: GetMarketing diagnoses your website, fixes what costs visibility and builds pages and posts for enquiries.
 
 # An AI marketing team that gets you found, without hiring one
 

@@ -1,5 +1,5 @@
-TITLE: Marketingplan erstellen: kostenloser KI-Marketingplan-Generator | GetMarketing
-DESCRIPTION: Marketingplan kostenlos erstellen, aus deiner Website und echten Suchdaten: Kanal-Prioritäten, Keyword-Roadmap, Wettbewerbslücken und Content-Plan. Danach setzt GetMarketing ihn auf Wunsch um.
+TITLE: Marketingplan erstellen: kostenloser KI-Generator
+DESCRIPTION: Marketingplan kostenlos erstellen, aus deiner Website und echten Suchdaten: Kanal-Prioritäten, Keyword-Roadmap, Wettbewerbslücken und Content-Plan.
 
 # Marketingplan erstellen: kostenlos und auf Basis echter Suchdaten
 

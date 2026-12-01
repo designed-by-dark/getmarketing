@@ -1,5 +1,5 @@
-TITLE: Marketing for SaaS: Get Found by Buyers, Not Just Visitors | GetMarketing
-DESCRIPTION: Marketing for B2B SaaS without a marketing team: GetMarketing diagnoses your site, fixes what costs visibility and builds pages for buying searches and AI answers. €249/month per domain.
+TITLE: Marketing for SaaS: Get Found by Buyers | GetMarketing
+DESCRIPTION: Marketing for B2B SaaS without a marketing team: GetMarketing diagnoses your site, fixes what costs visibility and builds pages for buying searches.
 
 # Marketing for SaaS that gets you found by buyers, not just visitors
 

@@ -170,8 +170,11 @@ def build(lang):
     md = c["src"].read_text()
     stand, body = convert(md)
     s = c["tpl"].read_text()
-    assert c["tpl_title"] in s
-    s = s.replace(f"<title>{c['tpl_title']}</title>", f"<title>{c['title']}</title>", 1)
+    # the template already went through seo_finalize.py: take title, description and JSON-LD out again
+    s, n = re.subn(r"<title>.*?</title>", f"<title>{c['title']}</title>", s, count=1, flags=re.S)
+    assert n == 1
+    s = re.sub(r'<meta name="description" content="[^"]*" />\n', "", s, count=1)
+    s = re.sub(r'<script type="application/ld\+json">.*?</script>\n', "", s, flags=re.S)
     alt = c["alt"] or "/"  # pages without a translation switch to the other language's home page
     if c["alt"]:
         en, de = (c["url"], c["alt"]) if c.get("lang", lang) == "en" else (c["alt"], c["url"])

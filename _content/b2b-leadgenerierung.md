@@ -1,5 +1,5 @@
-TITLE: B2B-Leadgenerierung: der Leitfaden für mehr Leads | GetMarketing
-DESCRIPTION: B2B-Leadgenerierung verständlich erklärt: Prozess, MQL und SQL, die wichtigsten Kanäle, Kosten pro Lead, Qualifizierung und Messung. Plus: wie du Leads über Google und KI-Suche gewinnst.
+TITLE: B2B-Leadgenerierung: der komplette Leitfaden 2026
+DESCRIPTION: B2B-Leadgenerierung erklärt: Prozess, MQL und SQL, wichtige Kanäle, Kosten pro Lead, Qualifizierung und Messung, plus Leads über Google und KI-Suche.
 
 # B2B-Leadgenerierung: der komplette Leitfaden für planbar mehr Leads
 

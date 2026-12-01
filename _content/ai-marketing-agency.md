@@ -1,7 +1,7 @@
-TITLE: AI Marketing Agency: More Enquiries from Google and AI Search | GetMarketing
-DESCRIPTION: An AI marketing agency for companies without a marketing team: we check your website, fix what costs you visibility and build pages that bring enquiries. From €249 per month or as Enterprise.
+TITLE: AI Marketing Agency for Companies Without a Team
+DESCRIPTION: An AI marketing agency for companies without a marketing team: we check your website, fix what costs visibility and build pages that bring enquiries.
 
-# AI Marketing Agency: we find the problem, fix it and build what brings enquiries
+# AI marketing agency: we find what costs you enquiries and fix it
 
 You don't need another agency that costs thousands a month and delivers two articles. GetMarketing checks your website with real search data, fixes what costs you visibility and keeps building the pages and posts that get you found on Google, in AI answers and on LinkedIn. You just approve.
 

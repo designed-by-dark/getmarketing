@@ -1,7 +1,7 @@
-TITLE: Marketing auslagern: bei Google gefunden werden, du gibst nur frei | GetMarketing
-DESCRIPTION: Marketing komplett auslagern, ohne eigenes Marketingteam: Wir analysieren deine Website, beheben, was Sichtbarkeit kostet, und bauen die Seiten, die Anfragen bringen. Software ab 249 € im Monat oder Enterprise.
+TITLE: Marketing auslagern ohne Agentur | GetMarketing
+DESCRIPTION: Marketing auslagern ohne eigenes Marketingteam: Wir analysieren deine Website, beheben, was Sichtbarkeit kostet, und bauen Seiten, die Anfragen bringen.
 
-# Marketing auslagern: Wir finden das Problem, beheben es und bauen, was Anfragen bringt
+# Marketing auslagern: Wir finden das Problem und beheben es
 
 Du willst kein weiteres Tool bedienen. Du willst, dass Marketing passiert. GetMarketing prüft deine Website mit echten Daten, behebt, was dich Sichtbarkeit kostet, und baut laufend die Seiten und Beiträge, über die du bei Google, in KI-Antworten und auf LinkedIn gefunden wirst. Du gibst frei, und das ist deine ganze Aufgabe.
 

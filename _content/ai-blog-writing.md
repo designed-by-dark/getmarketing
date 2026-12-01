@@ -1,7 +1,7 @@
-TITLE: AI Blog Writing That Ranks: Researched, Written and Published | GetMarketing
-DESCRIPTION: AI blog writing that starts with what your buyers search for: GetMarketing researches, writes and publishes guides and pages that rank on Google and in AI answers. €249/month.
+TITLE: AI Blog Writing: Articles That Rank on Google
+DESCRIPTION: AI blog writing that starts with what your buyers search for: GetMarketing researches, writes and publishes guides that rank on Google and in AI answers.
 
-# AI blog writing that ranks, because it starts with what your buyers search for
+# AI blog writing that ranks: start with what your buyers search for
 
 Most AI blog writers produce text on request. The result: more posts, but no more visitors. GetMarketing starts earlier. It checks which searches your website is missing, writes guides and pages for exactly those and publishes them after your approval.
 

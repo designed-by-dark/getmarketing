@@ -1,7 +1,7 @@
-TITLE: LinkedIn-Leadgenerierung im B2B: der komplette Leitfaden | GetMarketing
-DESCRIPTION: So gewinnst du B2B-Leads über LinkedIn: Profil, Content, Ansprache, Lead Gen Forms, Messung und typische Fehler. Plus: wie du dranbleibst, ohne automatisch zu posten.
+TITLE: LinkedIn-Leadgenerierung im B2B: der Leitfaden
+DESCRIPTION: So gewinnst du B2B-Leads über LinkedIn: Profil, Content, Ansprache, Lead Gen Forms, Messung und typische Fehler, ohne automatisch zu posten.
 
-# LinkedIn-Leadgenerierung im B2B: So wird LinkedIn zum Motor deiner Pipeline
+# LinkedIn-Leadgenerierung im B2B: LinkedIn als Pipeline-Motor
 
 Für B2B-Unternehmen ist LinkedIn der Ort, an dem die Käufer sind. Die meisten B2B-Leads aus sozialen Netzwerken kommen von LinkedIn, deshalb ist LinkedIn zum Standardweg geworden, Entscheider in großer Zahl zu erreichen. Dieser Leitfaden zeigt, wie du LinkedIn zur Leadgenerierung nutzt, vom optimierten Profil über die Ansprache und LinkedIn Ads bis zur Messung, damit du einen stetigen Strom qualifizierter Interessenten aufbaust, statt kalten Kontakten hinterherzulaufen. Ob du ein kleines Team führst oder den Vertrieb selbst machst: Das sind die Taktiken, die LinkedIn zum Motor deiner Pipeline machen.
 

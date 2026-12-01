@@ -1,5 +1,5 @@
-TITLE: AI SEO Tool: From Diagnosis to Finished Page | GetMarketing
-DESCRIPTION: The AI SEO tool that first finds what is costing you rankings: GetMarketing diagnoses, fixes, builds pages that rank and alerts you when visibility drops. You approve. €249 per month.
+TITLE: AI SEO Tool: From Diagnosis to Ranking Page | GetMarketing
+DESCRIPTION: The AI SEO tool that first finds what costs you rankings, then fixes it, builds pages that rank and alerts you when visibility drops. €249 a month.
 
 # AI SEO tool: diagnosis first, then the pages that rank
 

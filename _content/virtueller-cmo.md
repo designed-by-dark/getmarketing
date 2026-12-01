@@ -1,5 +1,5 @@
-TITLE: Virtueller CMO mit KI: Strategie, die auch umgesetzt wird | GetMarketing
-DESCRIPTION: Ein virtueller CMO, der nicht bei der Beratung aufhört: GetMarketing analysiert deine Sichtbarkeit, setzt Prioritäten, behebt Fehler und baut die Seiten, die Anfragen bringen. 249 € im Monat pro Domain.
+TITLE: Virtueller CMO mit KI: Strategie und Umsetzung
+DESCRIPTION: Ein virtueller CMO, der über Beratung hinausgeht: GetMarketing analysiert deine Sichtbarkeit, setzt Prioritäten, behebt Fehler und baut passende Seiten.
 
 # Dein virtueller CMO mit KI, der auch die Arbeit macht
 

@@ -1,8 +1,8 @@
-TITLE: Bestraft Google KI-Content? Was Google sagt und was die Daten zeigen | GetMarketing
+TITLE: Bestraft Google KI-Content? Was die Daten zeigen
 TYPE: blog
 DATE: 2026-11-30
 EYEBROW: Ratgeber · KI und SEO
-DESCRIPTION: Bestraft Google Texte, die mit KI geschrieben wurden? Googles offizielle Richtlinien, eine Analyse von 600.000 Seiten und unsere Kundenprojekte zeigen, wann KI-Content rankt und wann er abstürzt.
+DESCRIPTION: Googles Richtlinien, eine Analyse von 600.000 Seiten und unsere Kundenprojekte zeigen, wann KI-Content bei Google rankt und wann er abstürzt.
 
 # Bestraft Google **KI-Content**?
 

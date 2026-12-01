@@ -247,7 +247,7 @@ UC["agencies"] = {
  "de": dict(
   title="GetMarketing für Agenturen: Umsetzung für eure Kunden im eigenen Branding",
   desc="White-Label für Agenturen: SEO, Content, Social und Reporting für eure Kunden, in einem Portal mit eurem Logo. Ihr bleibt Ansprechpartner und legt eure Preise selbst fest.",
-  h1='<span class="hl">Agenturen:</span> <span class="h1-rest">laufende Umsetzung für eure Kunden, ohne neue Leute&nbsp;einzustellen</span>',
+  h1='<span class="hl">Agenturen:</span> <span class="h1-rest">laufende Umsetzung für eure Kunden ohne neues&nbsp;Personal</span>',
   sub="Ihr verkauft Strategie und Positionierung. GetMarketing übernimmt im Hintergrund SEO, Content, Social und Reporting, in einem Portal mit eurem Logo. Ihr bleibt Ansprechpartner und bestimmt den&nbsp;Preis.",
   btn="Partnerschaft anfragen", dare='Ihr wollt erst die eigene Agentur sichtbarer machen? <a href="/de/referenzen/agentur-leadgenerierung/">So ging das bei einer B2B-Agentur&nbsp;→</a>',
   hx=[("Anfragen", "2–3 pro Tag", "eine B2B-Agentur, vorher pro Woche"), ("Kundenportal", "Mit eurem Logo", ""), ("Vor der Freigabe", "", ""), ("Monatsbericht", "In eurem Branding", "")],
@@ -292,7 +292,7 @@ UC["agencies"] = {
  "en": dict(
   title="GetMarketing for agencies: execution for your clients under your brand",
   desc="White label for agencies: SEO, content, social and reporting for your clients, in a portal with your logo. You stay the contact and set your own prices.",
-  h1='<span class="hl">Agencies:</span> <span class="h1-rest">ongoing execution for your clients, without hiring more&nbsp;people</span>',
+  h1='<span class="hl">Agencies:</span> <span class="h1-rest">ongoing execution for clients, without new&nbsp;hires</span>',
   sub="You sell strategy and positioning. GetMarketing runs SEO, content, social and reporting in the background, in a portal with your logo. You stay the contact and set the&nbsp;price.",
   btn="Ask about a partnership", dare='Want to make your own agency more visible first? <a href="/case-studies/agency-lead-generation/">How one B2B agency did it&nbsp;→</a>',
   hx=[("Enquiries", "2–3 a day", "one B2B agency, before: a week"), ("Client portal", "With your logo", ""), ("Before approval", "", ""), ("Monthly report", "Under your brand", "")],
@@ -343,7 +343,7 @@ UC["b2b"] = {
  "de": dict(
   title="GetMarketing für B2B und Mittelstand: Fachwissen, das gefunden wird",
   desc="Für Industrie, Dienstleister und Verbände: KI-Agenten machen aus eurem Fachwissen Seiten für Google und KI-Antworten und LinkedIn-Posts für die Geschäftsführung. Ihr gebt frei.",
-  h1='<span class="hl">B2B und Mittelstand:</span> <span class="h1-rest">euer Fachwissen, gefunden bei Google und in&nbsp;KI-Antworten</span>',
+  h1='<span class="hl">B2B und Mittelstand:</span> <span class="h1-rest">Fachwissen, das Google und KI-Antworten&nbsp;finden</span>',
   sub="Das Wissen steckt in euren Köpfen, Datenblättern und Vertriebsgesprächen. Die Agenten machen daraus Seiten, die Einkäufer und Ingenieure suchen, und Posts für die Geschäftsführung. Ihr gebt&nbsp;frei.",
   btn="Website kostenlos prüfen", dare='Lieber mit fester Ansprechperson? <a href="/de/enterprise/">Enterprise ansehen&nbsp;→</a>',
   hx=[("Sichtbarkeit", "+96 %", "Sondermaschinenbau, SISTRIX"), ("LinkedIn-Post", "Für die Geschäftsführung", ""), ("Fachlich geprüft", "", ""), ("Neue Produktseite", "Platz 1 bei Google", "")],

@@ -1,7 +1,7 @@
-TITLE: Done-for-You Marketing: Found on Google, You Just Approve | GetMarketing
-DESCRIPTION: Done-for-you marketing for companies without a marketing team: we diagnose your website, fix what costs visibility and build the pages that bring enquiries. Software from €249/month or Enterprise.
+TITLE: Done-for-You Marketing for Small Firms | GetMarketing
+DESCRIPTION: Done-for-you marketing for companies without a marketing team: we diagnose your website, fix what costs visibility and build pages that bring enquiries.
 
-# Done-for-you marketing: we find the problem, fix it and build what brings enquiries
+# Done-for-you marketing: we find the problem and fix it for you
 
 You don't want another tool to operate. You want marketing to happen. GetMarketing checks your website with real data, fixes what costs you visibility and keeps building the pages and posts that get you found on Google, in AI answers and on LinkedIn. You approve, and that's your whole job.
 

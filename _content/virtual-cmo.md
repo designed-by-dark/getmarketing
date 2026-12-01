@@ -1,5 +1,5 @@
-TITLE: Virtual CMO, Powered by AI: Strategy That Also Gets Done | GetMarketing
-DESCRIPTION: A virtual CMO that doesn't stop at advice: GetMarketing diagnoses your visibility, sets priorities, fixes what's broken and builds the pages that bring enquiries. €249/month per domain.
+TITLE: Virtual CMO Powered by AI: Strategy and Execution
+DESCRIPTION: A virtual CMO that goes beyond advice: GetMarketing diagnoses your visibility, sets priorities, fixes what's broken and builds pages that bring enquiries.
 
 # Your virtual CMO, powered by AI, who also does the work
 
