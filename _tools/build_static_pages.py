@@ -306,7 +306,7 @@ def pricing(lang):
              "GetMarketing costs €249 a month per domain, everything included, or €2,490 a year. Enterprise with a named person starts from €750 a month. No credits, cancel monthly.",
              '<span class="hl">Pricing:</span> <span class="h1-rest">one plan per website, everything&nbsp;included</span>',
              '€249 a month per domain, cancel monthly. Or let us build and run it for your company: <a href="/enterprise/">get an Enterprise&nbsp;offer</a>.',
-             form(lang, "Check my website for free", "Cheaper than your last agency’s kickoff&nbsp;meeting."),
+             form(lang, "Check my website for free", "Cheaper than your last agency’s kickoff meeting. Try it and&nbsp;see."),
              'Several websites or brands? <a href="#pricing-faq">How we bill&nbsp;→</a>',
              body, [offer_ld(lang), faq_ld(lang, faq_items)], PATHS["pricing"]["de"])
     else:
@@ -349,7 +349,7 @@ def pricing(lang):
              "GetMarketing kostet 249 € im Monat pro Domain, alles inklusive, oder 2.490 € im Jahr. Enterprise mit fester Ansprechperson ab 750 € im Monat. Keine Credits, monatlich kündbar.",
              '<span class="hl">Preise:</span> <span class="h1-rest">ein Tarif pro Website, alles&nbsp;drin</span>',
              '249&nbsp;€ im Monat pro Domain, monatlich kündbar. Oder lass es für dein Unternehmen aufbauen und betreiben: <a href="/de/enterprise/">Enterprise-Angebot&nbsp;anfordern</a>.',
-             form(lang, "Website kostenlos prüfen", "Günstiger als das Kick-off-Meeting deiner letzten&nbsp;Agentur."),
+             form(lang, "Website kostenlos prüfen", "Günstiger als das Kick-off-Meeting deiner letzten Agentur. Probier’s&nbsp;aus."),
              'Mehrere Websites oder Marken? <a href="#preise-faq">So rechnen wir ab&nbsp;→</a>',
              body, [offer_ld(lang), faq_ld(lang, faq_items)], PATHS["pricing"]["en"])
 
