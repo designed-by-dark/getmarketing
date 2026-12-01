@@ -142,7 +142,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/site.bundle.css?v=b7ce300b" />
+<link rel="stylesheet" href="/site.bundle.css?v=e1229be5" />
 <style>
   .lp-hero .hero-row .btn-hero { text-decoration: none; display: inline-block; }
   .ent-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -199,21 +199,61 @@
 <header class="hero hero-light lp-hero">
   <div class="wrap">
     <h1><span class="hl">Preise:</span> <span class="h1-rest">ein Tarif pro Website, alles&nbsp;drin</span></h1>
-    <p class="sub">249 € im Monat pro Domain. Keine Credits, kein Add-on-Dschungel, monatlich kündbar. Wenn du es lieber machen lässt, beginnt Enterprise mit einer kostenlosen&nbsp;Diagnose.</p>
+    <p class="sub">249&nbsp;€ im Monat pro Domain, monatlich kündbar. Oder lass es für dein Unternehmen aufbauen und betreiben: <a href="/de/enterprise/">Enterprise-Angebot&nbsp;anfordern</a>.</p>
     <div class="hero-row">
-      <form class="hero-url" action="#start" data-lead-prefill><input type="text" name="website" inputmode="url" autocomplete="url" placeholder="deinefirma.de" aria-label="Deine Website"><button type="submit" class="btn-hero">Website kostenlos prüfen</button></form><p class="hero-facts">Zu gut, um wahr zu sein? Lass dich&nbsp;überzeugen.</p>
+      <form class="hero-url" action="#start" data-lead-prefill><input type="text" name="website" inputmode="url" autocomplete="url" placeholder="deinefirma.de" aria-label="Deine Website"><button type="submit" class="btn-hero">Website kostenlos prüfen</button></form><p class="hero-facts">Erst der kostenlose Check, dann entscheidest&nbsp;du</p>
     </div>
-    <p class="hero-dare">Lieber machen lassen? <a href="/de/enterprise/">Enterprise ansehen&nbsp;→</a></p>
+    <p class="hero-dare">Mehrere Websites oder Marken? <a href="#preise-faq">So rechnen wir ab&nbsp;→</a></p>
   </div>
   
 </header>
+
+<style>
+  /* Enterprise band: a different offer, shown as one dark card with a clear call to action */
+  .px-ent { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 56px); align-items: center; border-radius: 28px;
+            padding: clamp(30px, 5vw, 60px); color: #fff; box-shadow: var(--card-shadow);
+            background: radial-gradient(520px 300px at 92% 0%, rgba(82,183,136,.32), transparent 70%), #121614; }
+  .px-ent .lp-k { color: var(--lime); }
+  .px-ent h2 { font-size: clamp(30px, 3.6vw, 46px); font-weight: 700; letter-spacing: -0.04em; line-height: 1.08; color: #fff; }
+  .px-ent > div > p { margin-top: 16px; font-size: 17px; line-height: 1.65; color: rgba(255,255,255,.78); max-width: 52ch; }
+  .px-ent ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .px-ent li { padding: 14px 16px; border-radius: 14px; background: rgba(255,255,255,.06); box-shadow: inset 0 0 0 1px rgba(255,255,255,.08);
+               font-size: 15px; line-height: 1.5; color: rgba(255,255,255,.82); text-wrap: pretty; }
+  .px-ent li b { display: block; color: #fff; font-weight: 650; margin-bottom: 2px; }
+  .px-ent .px-ent-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px;
+                         padding-top: 22px; border-top: 1px solid rgba(255,255,255,.12); }
+  .px-ent .px-ent-foot p { font-size: 15px; color: rgba(255,255,255,.7); margin: 0; }
+  .px-ent .px-ent-foot .btn-hero { text-decoration: none; }
+  @media (max-width: 900px) { .px-ent { grid-template-columns: 1fr; } }
+  /* scope: what stays out, as equal tiles without check marks */
+  .px-scope { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+  .px-scope > div { display: flex; flex-direction: column; gap: 8px; background: #fff; border-radius: 20px; padding: 24px 22px; box-shadow: var(--card-shadow); }
+  .px-scope small { align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8A8F8B;
+                    border: 1px solid #DADCD7; border-radius: 6px; padding: 3px 8px; }
+  .px-scope b { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; color: var(--black); margin-top: 6px; }
+  .px-scope p { font-size: 15px; line-height: 1.6; color: #4A504C; text-wrap: pretty; }
+  @media (max-width: 1000px) { .px-scope { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .px-scope { grid-template-columns: 1fr; } }
+  /* price ladder: three equal tiles, from the most expensive option to ours */
+  .px-ladder { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .px-ladder > div { display: flex; flex-direction: column; gap: 6px; background: #fff; border-radius: 22px; padding: 28px 26px; box-shadow: var(--card-shadow); }
+  .px-ladder small { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6B706C; }
+  .px-ladder b { font-size: clamp(26px, 2.6vw, 34px); font-weight: 700; letter-spacing: -0.03em; color: var(--black); line-height: 1.1; margin-top: 6px; }
+  .px-ladder p { margin-top: 6px; font-size: 15.5px; line-height: 1.6; color: #4A504C; text-wrap: pretty; }
+  .px-ladder > div.px-us { background: var(--forest); }
+  .px-ladder > div.px-us small { color: var(--lime); }
+  .px-ladder > div.px-us b { color: #fff; }
+  .px-ladder > div.px-us p { color: rgba(255,255,255,.8); }
+  .px-note { margin: 22px auto 0; max-width: 62ch; text-align: center; font-size: 15.5px; line-height: 1.6; color: #4A504C; }
+  @media (max-width: 800px) { .px-ladder { grid-template-columns: 1fr; } }
+</style>
 
 <section id="plans" class="offer-section">
   <div class="wrap">
     <div class="offer-head reveal">
       <span class="eyebrow">Was du bekommst</span>
       <h2>Ein Tarif. Alles&nbsp;drin.</h2>
-      <p>Keine Credits, kein Add-on-Dschungel. Du zahlst pro Website und bekommst das ganze&nbsp;System.</p>
+      <p>Du zahlst pro Website und bekommst das ganze System. Weitere Nutzer und Freigaben kosten nichts&nbsp;extra.</p>
     </div>
     <div class="offer-grid reveal">
       <div class="offer-card main">
@@ -259,13 +299,13 @@
   </div>
 </section>
 
-<section class="lp-sec lp-split"><div class="wrap lp-split-grid"><div class="lp-split-head reveal"><span class="lp-k">Software</span><h2>Was im Tarif für 249 € drin&nbsp;ist</h2></div><div class="lp-split-body reveal"><ul class="lp-checks"><li><strong>Ein Sichtbarkeits-Check</strong> deiner Website mit echten Suchdaten: Verluste, Anteil der Markensuchen, technische Fehler und die Nachfrage, die du nicht&nbsp;erreichst</li><li><strong>Ein Maßnahmenplan</strong>: technische Fixes, neue Seiten und Beiträge, jeweils mit den Suchen, die sie bringen können, und einer&nbsp;Priorität</li><li><strong>Technische Fixes</strong> über dein CMS: Weiterleitungen, Kategorieseiten, Titles, Meta-Beschreibungen,&nbsp;Dubletten</li><li><strong>Neue Seiten und Ratgeber</strong>, für dich geschrieben und nach deiner Freigabe in deinem Shop oder CMS&nbsp;veröffentlicht</li><li><strong>Inhalte für KI-Antworten</strong> (GEO) und LinkedIn-Entwürfe für die Geschäftsführung</li><li><strong>Ein Alarm</strong>, sobald deine Sichtbarkeit sinkt, und ein <strong>Monatsbericht</strong>: was live ging, was rankt, welche Anfragen&nbsp;kamen</li><li><strong>Dein Teil:</strong> freigeben. Du schreibst nichts&nbsp;selbst</li></ul></div></div></section>
+<section class="lp-sec lp-split"><div class="wrap lp-split-grid"><div class="lp-split-head reveal"><span class="lp-k">Software</span><h2>Was im Tarif für 249&nbsp;€ drin&nbsp;ist</h2></div><div class="lp-split-body reveal"><ul class="lp-checks"><li><strong>Ein Sichtbarkeits-Check</strong> deiner Website mit echten Suchdaten: Verluste, Anteil der Markensuchen, technische Fehler und die Nachfrage, die du nicht&nbsp;erreichst</li><li><strong>Ein Maßnahmenplan</strong>: technische Fixes, neue Seiten und Beiträge, jeweils mit den Suchen, die sie bringen können, und einer&nbsp;Priorität</li><li><strong>Technische Fixes</strong> über dein CMS: Weiterleitungen, Kategorieseiten, Titles, Meta-Beschreibungen,&nbsp;Dubletten</li><li><strong>Neue Seiten und Ratgeber</strong>, für dich geschrieben und nach deiner Freigabe in deinem Shop oder CMS&nbsp;veröffentlicht</li><li><strong>Inhalte für KI-Antworten</strong> (GEO) und LinkedIn-Entwürfe für die Geschäftsführung</li><li><strong>Ein Alarm</strong>, sobald deine Sichtbarkeit sinkt, und ein <strong>Monatsbericht</strong>: was live ging, was rankt, welche Anfragen&nbsp;kamen</li><li><strong>Dein Teil:</strong> freigeben. Du schreibst nichts&nbsp;selbst</li></ul></div></div></section>
 
-<section class="lp-sec lp-cmp"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">Vergleich</span><h2>GetMarketing oder&nbsp;Enterprise?</h2></div><div class="lp-table reveal"><table><thead><tr><th></th><th>GetMarketing</th><th class="gm">Enterprise</th></tr></thead><tbody><tr><td>Preis</td><td>249 € im Monat pro Domain, oder 2.490 € im Jahr</td><td class="gm">Sprint ab 990 €, danach ab 750 € im Monat pro&nbsp;Domain</td></tr><tr><td>Wer macht die Arbeit</td><td>Das System. Du gibst frei</td><td class="gm">Das System plus eine feste Person, die für das Ergebnis verantwortlich&nbsp;ist</td></tr><tr><td>Wer prüft die Texte</td><td>Automatische Prüfungen auf Fakten, Marke, SEO und Compliance, dazu Stichproben</td><td class="gm">Ein Mensch prüft jeden Text, bevor du&nbsp;freigibst</td></tr><tr><td>Änderungen an der Website</td><td>Inhalte und SEO-Einstellungen über dein CMS</td><td class="gm">Auch Theme-Code, Ladezeit und robots.txt</td></tr><tr><td>Werbung</td><td>Nein</td><td class="gm">Google Ads und Shopping als&nbsp;Add-on</td></tr><tr><td>Vertrag</td><td>Monatlich kündbar</td><td class="gm">3 Monate Mindestlaufzeit, danach&nbsp;monatlich</td></tr></tbody></table></div><div class="lp-after reveal"><p>Unsicher? Schick uns deine Website. Die kostenlose Analyse zeigt, was von beidem für dich Sinn&nbsp;ergibt.</p></div></div></section>
+<section class="lp-sec"><div class="wrap"><div class="px-ent reveal"><div><span class="lp-k">Enterprise</span><h2>Oder wir bauen es für&nbsp;euch</h2><p>Enterprise ist Marketing, gebaut für euer Unternehmen. Wir schauen uns an, wie ihr arbeitet, und richten die Marketing-Automatisierung um eure eigenen Abläufe ein, vom Content bis zur Werbung. Eine feste Person betreut alles und ist für das Ergebnis&nbsp;verantwortlich.</p></div><ul><li><b>Gebaut um eure Abläufe</b>Eure Freigaben, eure Tools, eure Marken und&nbsp;Märkte.</li><li><b>Technik inklusive</b>Theme-Code, Ladezeit und robots.txt, dazu Google Ads und Shopping als&nbsp;Add-on.</li><li><b>Ein Mensch prüft jeden Text</b>Eure Ansprechperson prüft jeden Text, bevor er bei euch&nbsp;ankommt.</li></ul><div class="px-ent-foot"><p>Beginnt mit einer kostenlosen Diagnose. Sprint ab 990 €, danach ab 750 € im Monat pro&nbsp;Domain.</p><a class="btn-hero" href="/de/enterprise/">Angebot anfordern&nbsp;→</a></div></div></div></section>
 
-<section class="lp-sec lp-split lp-flip"><div class="wrap lp-split-grid"><div class="lp-split-head reveal"><span class="lp-k">Ehrlicher Umfang</span><h2>Was GetMarketing bewusst nicht&nbsp;macht</h2></div><div class="lp-split-body reveal"><ul class="lp-checks"><li><strong>Alles.</strong> Wir machen die wichtigsten 20 %: Google, KI-Antworten und LinkedIn. Mehr Kanäle hießen mehr Entscheidungen für&nbsp;dich</li><li><strong>Video.</strong> Kein Kunde hat danach gefragt, und es wirkt viel kürzer als eine Seite, die&nbsp;rankt</li><li><strong>Werbung in der Software.</strong> Dafür braucht es dein Werbebudget und deine Konten. Bei Enterprise gibt es das als&nbsp;Add-on</li><li><strong>Theme-Code.</strong> Du bekommst eine fertige Anleitung für deinen Entwickler, oder wir setzen es bei Enterprise&nbsp;um</li><li><strong>Für dich auf LinkedIn posten.</strong> Du kopierst den Post und veröffentlichst ihn selbst, so gibt es kein&nbsp;Bot-Risiko</li></ul></div></div></section>
+<section class="lp-sec"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">Fokus</span><h2>Was wir bewusst&nbsp;weglassen</h2><p class="sec-sub">GetMarketing deckt Google, KI-Antworten und LinkedIn ab. In unseren Projekten kamen über diese Kanäle die meisten Anfragen, das Pareto-Prinzip in der Praxis: rund 20 % der möglichen Kanäle für rund 80 % des Ergebnisses. Der Rest bleibt draußen, damit du weniger entscheiden&nbsp;musst.</p></div><div class="px-scope reveal"><div><small>Nicht enthalten</small><b>Video</b><p>Kein Kunde hat danach gefragt, und ein Video wirkt viel kürzer als eine Seite, die&nbsp;rankt.</p></div><div><small>Nicht enthalten</small><b>Werbung</b><p>Werbung braucht dein Budget und Zugriff auf deine Konten. Bei Enterprise gibt es sie als&nbsp;Add-on.</p></div><div><small>Nicht enthalten</small><b>Theme-Code</b><p>Du bekommst eine fertige Anleitung für deinen Entwickler, oder wir setzen es bei Enterprise&nbsp;um.</p></div><div><small>Nicht enthalten</small><b>Posten für dich</b><p>Du kopierst jeden LinkedIn-Post und veröffentlichst ihn selbst, so gibt es kein&nbsp;Bot-Risiko.</p></div></div></div></section>
 
-<section class="lp-sec"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">Einordnung</span><h2>Was der Preis im Vergleich&nbsp;bedeutet</h2></div><div class="lp-body reveal"><div class="lpc-cards"><div class="lpc-card"><span class="lp-num">249 €</span><h3>Weniger als ein&nbsp;Minijob</h3><p>Ein Minijob darf 2026 bis zu 603 € im Monat kosten, und auch dann musst du jede Woche entscheiden, was zu tun&nbsp;ist.</p></div><div class="lpc-card"><span class="lp-num">2.000–7.000 €</span><h3>Was eine Agentur im Monat&nbsp;kostet</h3><p>Agenturen geben die Arbeit oft an Junioren ab, und die Ergebnisse sind schwer nachzuvollziehen. Enterprise beginnt bei 750 € mit einer festen&nbsp;Person.</p></div><div class="lpc-card"><span class="lp-num">0 €</span><h3>Keine Credits, keine Preise pro&nbsp;Nutzer</h3><p>Du zahlst pro Website. Mehr Nutzer oder mehr Freigaben kosten nichts&nbsp;extra.</p></div></div></div></div></section>
+<section class="lp-sec"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">Einordnung</span><h2>Was 249 € im Monat&nbsp;ersetzen</h2><p class="sec-sub">Drei Wege, dieselbe Arbeit erledigt zu bekommen, vom teuersten bis zu&nbsp;unserem.</p></div><div class="px-ladder reveal"><div><small>Agentur</small><b>2.000–7.000&nbsp;€<br>im Monat</b><p>Oft machen Junioren die Arbeit, und was sie gebracht hat, ist schwer&nbsp;nachzuvollziehen.</p></div><div><small>Enterprise</small><b>ab 750&nbsp;€<br>im Monat</b><p>Gebaut für euer Unternehmen, mit einer festen Person, die für das Ergebnis&nbsp;geradesteht.</p></div><div class="px-us"><small>GetMarketing</small><b>249&nbsp;€<br>im Monat</b><p>Das ganze System für eine Website. Es macht die Arbeit, du gibst&nbsp;frei.</p></div></div><p class="px-note reveal">Du zahlst pro Website. Es gibt keine Credits und keine Preise pro Nutzer, weitere Nutzer und Freigaben kosten also nichts&nbsp;extra.</p></div></section>
 
 <section class="lp-sec lp-faq" id="preise-faq"><div class="wrap lp-faq-grid"><div class="lp-faq-head reveal"><span class="lp-k">FAQ</span><h2>Die häufigsten&nbsp;Fragen</h2></div><div class="lp-faq-list"><details open><summary>Ich habe mehrere Shops oder Marken. Was zahle&nbsp;ich?</summary><p>Ein Tarif pro Domain, alles in einem Cockpit. Drei Shops kosten 3 × 249 € im Monat. Einen eigenen Tarif für mehrere Marken gibt es&nbsp;nicht.</p></details><details><summary>Gibt es eine Einrichtungsgebühr?</summary><p>Nein. Das Onboarding ist im ersten Monat&nbsp;enthalten.</p></details><details><summary>Was kostet Enterprise&nbsp;genau?</summary><p>Es beginnt mit einer kostenlosen Diagnose. Ein Fundament-Sprint kostet einmalig ab 990 €, die laufende Umsetzung ab 750 € im Monat pro Domain, mit 3 Monaten Mindestlaufzeit und danach monatlich kündbar. Nach der Diagnose bekommst du ein festes Angebot. <a href="/de/enterprise/">Mehr zu Enterprise</a>.</p></details><details><summary>Schaltet ihr auch&nbsp;Werbung?</summary><p>Nicht in der Software, denn das hieße Verantwortung für dein Werbebudget und Zugriff auf deine Werbekonten. Bei <a href="/de/enterprise/">Enterprise</a> gibt es Google Ads und Google Shopping als&nbsp;Add-on.</p></details><details><summary>Kann ich kündigen, und was passiert mit meinen&nbsp;Inhalten?</summary><p>Du kannst monatlich kündigen. Alles, was veröffentlicht wurde, gehört dir und bleibt&nbsp;online.</p></details><details><summary>Wann sehe ich&nbsp;Ergebnisse?</summary><p>Die Analyse und die ersten Fixes kommen sofort. Mehr Traffic und Anfragen über neue Seiten dauern meist 3 bis 6 Monate, weil Google neuen Seiten erst vertrauen muss. Es geht auch schneller: In unserem letzten Projekt lagen die Nicht-Marken-Klicks nach zwei Monaten 105 % höher (<a href="/de/referenzen/ki-software-startup/">zum Case</a>). Der Monatsbericht zeigt, was live ist, was rankt und welche Anfragen kamen, so siehst du früh, was&nbsp;wirkt.</p></details></div></div></section>
 
@@ -274,7 +314,7 @@
   <div class="wrap lead-panel">
     <div class="lead-copy reveal">
       <span class="eyebrow">Kostenlose Website-Analyse</span>
-      <h2>Sieh, was 249 € im Monat auf deiner Website <em>beheben&nbsp;würden.</em></h2>
+      <h2>Sieh, was 249&nbsp;€ im Monat auf deiner Website <em>beheben&nbsp;würden.</em></h2>
       <p class="intro">Schick uns deine Website. Du bekommst deine Sichtbarkeits-Analyse mit echten Suchdaten und ein konkretes Angebot für dein&nbsp;Unternehmen.</p>
       <ul class="lead-gets"><li><b>Sichtbarkeits-Check</b> mit echten Google-Suchdaten</li><li><b>Deine größten Lecks</b> sortiert danach, wie viele Anfragen sie&nbsp;kosten</li><li><b>Ein konkretes Angebot</b> mit den Seiten, die dir Anfragen&nbsp;bringen</li></ul>
       <div class="lead-who"><img src="/img/darya-128.webp" alt="Darya Kablash" width="52" height="52" /><p><b>Darya Kablash</b>, Gründerin<br>Deine Anfrage landet direkt bei&nbsp;mir.</p></div>
