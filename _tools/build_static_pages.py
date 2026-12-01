@@ -123,7 +123,7 @@ def page(lang, key, title, desc, h1, sub, action, dare, body, ld, alt_lang_url, 
 <meta property="og:url" content="{url}" />
 <meta property="og:title" content="{t}" />
 <meta property="og:description" content="{d}" />
-<meta property="og:image" content="{SITE}/og-home.jpg" />
+<meta property="og:image" content="{SITE}/logo.jpg" />
 <meta property="og:site_name" content="GetMarketing" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/logo.jpg" />
@@ -133,8 +133,8 @@ def page(lang, key, title, desc, h1, sub, action, dare, body, ld, alt_lang_url, 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/home.css?v=1" />
-<link rel="stylesheet" href="/home-hero.css?v=16" />
-<link rel="stylesheet" href="/theme.css?v=30" />
+<link rel="stylesheet" href="/home-hero.css?v=17" />
+<link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/landing.css?v=4" />
 {EXTRA_CSS}
 <script defer src="/site.js?v=6"></script>

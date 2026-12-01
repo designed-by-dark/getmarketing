@@ -539,7 +539,7 @@ li, summary, .ft-col a, .sp-rel-grid b { text-wrap: balance; }
   .lead-copy { padding: 0 6px; }
   .lead-section .lf-grid { grid-template-columns: 1fr; }
 }
-@media (min-width: 901px) { .ft-grid { grid-template-columns: 2fr 1fr 1fr 1.2fr; gap: 40px; } }
+@media (min-width: 901px) { .ft-grid { grid-template-columns: 1.6fr 1fr 1.2fr 1fr 1.2fr; gap: 32px; } }
 .lead-section .lf-grid > .lf-field:nth-child(n+4) { grid-column: 1 / -1; }
 
 /* hero pull-quote: one line on desktop, site font */

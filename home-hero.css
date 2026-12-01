@@ -264,7 +264,7 @@ nav .nav-cta:hover { background: #222; border-color: #222; color: #fff; }
 
 /* ---- Footer ---- */
 .ft { background: #FAFAF8; border-top: 1px solid #ECECE8; padding: 64px 0 28px; font-size: 14px; color: var(--gray); }
-.ft-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.2fr; gap: 40px; }
+.ft-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.15fr 1fr 1.2fr; gap: 32px; }
 .ft-logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
 .ft-logo img { width: 36px; height: 36px; border-radius: 8px; display: block; }
 .ft-logo span { font-size: 19px; font-weight: 900; letter-spacing: -0.04em; color: var(--black); }
