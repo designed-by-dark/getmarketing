@@ -1,5 +1,5 @@
-TITLE: KI-Marketing-Automatisierung, die Anfragen bringt statt nur Workflows | GetMarketing
-DESCRIPTION: KI-Marketing-Automatisierung, die mit einer Diagnose beginnt: GetMarketing findet, was deine Website Sichtbarkeit kostet, behebt es und baut die Seiten, die Anfragen bringen. Du gibst frei. 249 € im Monat.
+TITLE: KI-Marketing-Automatisierung, die Anfragen bringt
+DESCRIPTION: KI-Marketing-Automatisierung, die mit einer Diagnose beginnt: GetMarketing findet, was deine Website Sichtbarkeit kostet, und baut die passenden Seiten.
 
 # KI-Marketing-Automatisierung, die Anfragen bringt, nicht nur Workflows
 

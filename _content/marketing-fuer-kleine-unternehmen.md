@@ -1,7 +1,7 @@
-TITLE: Marketing für kleine Unternehmen: der Leitfaden für mehr Kunden | GetMarketing
-DESCRIPTION: Marketing für kleine Unternehmen: Zielgruppe, Positionierung, Website, SEO, Social Media, E-Mail, kleines Budget und Erfolgsmessung. Plus: wie du ohne Marketingteam gefunden wirst.
+TITLE: Marketing für kleine Unternehmen: der Leitfaden
+DESCRIPTION: Marketing für kleine Unternehmen: Zielgruppe, Positionierung, Website, SEO, Social Media, E-Mail, kleines Budget und Erfolgsmessung im Überblick.
 
-# Marketing für kleine Unternehmen: Strategien, Kanäle und Budget im Überblick
+# Marketing für kleine Unternehmen: Strategien, Kanäle, Budget
 
 Marketing für kleine Unternehmen entscheidet darüber, ob dich potenzielle Kunden finden oder bei der Konkurrenz landen. Viele kleine Unternehmen glauben, gutes Marketing sei teuer und kompliziert. Das stimmt nicht: Marketing muss nicht teuer sein, wenn du weißt, welche Kanäle zu deiner Zielgruppe passen. Dieser Leitfaden zeigt Schritt für Schritt, wie du als Kleinunternehmer eine wirksame Strategie aufbaust, mit oder ohne großes Budget.
 

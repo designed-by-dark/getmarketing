@@ -6,7 +6,7 @@
 - Every markdown file becomes /<slug>/index.html (slug = file name).
 - marketing-plan-generator.md and marketingplan-erstellen.md are tool pages that already exist:
   their text goes into the page's SEO section, and title/description are updated.
-- Also writes sitemap.xml and robots.txt.
+- Also rewrites sitemap.xml and robots.txt (build_sitemap.py).
 Markdown format: first lines "TITLE: ..." and "DESCRIPTION: ...", then "# H1", intro, "[ Button ]" lines.
 """
 import sys as _sys, pathlib as _pl
@@ -21,7 +21,7 @@ SRC = ROOT / "_content"
 SITE = "https://getmarketing.team"
 TOOL_PAGES = {"marketing-plan-generator", "marketingplan-erstellen"}
 # legal pages, built by _tools/build_agb.py
-SKIP = {"agb", "terms", "avv"}
+SKIP = {"agb", "terms", "avv", "dpa"}
 # German slug -> English slug. Every topic exists in both languages.
 PAIRS = {"ki-marketing-agentur": "ai-marketing-agency", "ki-marketing-manager": "ai-marketing-manager", "ki-seo-tool": "ai-seo-tool",
          "marketing-automatisierung": "marketing-automation", "marketing-ki": "ai-in-marketing", "b2b-leadgenerierung": "b2b-lead-generation",
@@ -37,6 +37,9 @@ SHORT = {"ai-blog-writing": "AI Blog Writing", "ai-marketing-automation": "AI Ma
          "b2b-lead-generation-strategies": "B2B Lead Generation Strategies", "virtual-cmo": "Virtual CMO",
          "b2b-leadgenerierung-strategien": "B2B-Leadgenerierung: Strategien", "ki-blogartikel-schreiben": "KI-Blogartikel",
          "ki-marketing-automatisierung": "KI-Marketing-Automatisierung", "ki-marketingteam": "KI-Marketingteam", "virtueller-cmo": "Virtueller CMO",
+         "ai-marketing-agency": "AI Marketing Agency", "ai-marketing-manager": "AI Marketing Manager", "b2b-linkedin-lead-generation": "B2B LinkedIn Lead Generation",
+         "done-for-you-marketing": "Done-for-You Marketing", "ki-marketing-agentur": "KI-Marketing-Agentur", "ki-marketing-manager": "KI-Marketing-Manager",
+         "marketing-auslagern": "Marketing auslagern",
          "bestraft-google-ki-content": "Bestraft Google KI-Content?", "does-google-penalize-ai-content": "Does Google Penalise AI Content?"}
 
 ALT = {**PAIRS, **{en: de for de, en in PAIRS.items()}}
@@ -444,8 +447,8 @@ def build_page(p, pages):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/home.css?v=1" />
-<link rel="stylesheet" href="/home-hero.css?v=16" />
-<link rel="stylesheet" href="/theme.css?v=30" />
+<link rel="stylesheet" href="/home-hero.css?v=17" />
+<link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/landing.css?v=4" />
 {ld_html}
 <script defer src="/content-calendar.js?v=9"></script>
@@ -618,8 +621,8 @@ def build_blog(p):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/home.css?v=1" />
-<link rel="stylesheet" href="/home-hero.css?v=16" />
-<link rel="stylesheet" href="/theme.css?v=30" />
+<link rel="stylesheet" href="/home-hero.css?v=17" />
+<link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/blog.css?v=1" />
 {ld_html}
 <script defer src="/site.js?v=6"></script>
@@ -667,11 +670,7 @@ def main():
         html_out = build_page(p, pages)
         if p["slug"] in TOOL_PAGES: html_out = html_out.replace(f'href="{T[p["lang"]]["plan"]}" class="btn-lime"', f'href="{LP[p["lang"]]["app"]}" class="btn-lime"')
         out = ROOT / p["slug"] / "index.html"; out.parent.mkdir(exist_ok=True); out.write_text(no_orphans(html_out)); print("page", p["slug"])
-    urls = ["/", "/de/", "/pricing/", "/de/preise/", "/enterprise/", "/de/enterprise/", "/partners/", "/press/", "/de/presse/", "/de/partners/", "/support/", "/de/support/"] + [f'/{p["slug"]}/' for p in pages] + ["/case-studies/", "/de/referenzen/"] + [f'/case-studies/{c["slug"]["en"]}/' for c in CASES] + [f'/de/referenzen/{c["slug"]["de"]}/' for c in CASES]
-    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-        "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
-    print(len(urls), "urls in sitemap")
+    import build_sitemap; build_sitemap.run()
 
 if __name__ == "__main__":
     main()

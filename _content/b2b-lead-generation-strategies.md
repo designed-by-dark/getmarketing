@@ -1,5 +1,5 @@
-TITLE: B2B Lead Generation Strategies That Build Pipeline | GetMarketing
-DESCRIPTION: The B2B lead generation strategies that work: inbound vs outbound, 10 proven strategies, lead scoring and measurement, and how to get leads from Google and AI search without a marketing team.
+TITLE: B2B Lead Generation Strategies That Build Pipeline
+DESCRIPTION: Inbound vs outbound, 10 proven B2B lead generation strategies, lead scoring and measurement, and how to win leads from Google and AI search.
 
 # B2B Lead Generation Strategies That Actually Build Pipeline
 

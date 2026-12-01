@@ -1,5 +1,5 @@
-TITLE: AI Marketing Manager: Marketing You No Longer Have to Worry About | GetMarketing
-DESCRIPTION: The AI marketing manager for companies without a marketing team: it checks your website, fixes what costs you visibility and builds pages that bring enquiries. You approve. €249 per month.
+TITLE: AI Marketing Manager for Small Companies | GetMarketing
+DESCRIPTION: The AI marketing manager for companies without a marketing team: it checks your website, fixes what costs visibility and builds pages that bring enquiries.
 
 # The AI marketing manager that takes care of your marketing
 

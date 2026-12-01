@@ -1,5 +1,5 @@
-TITLE: KI-Marketing-Manager: Marketing, um das du dich nicht mehr kümmern musst | GetMarketing
-DESCRIPTION: Der KI-Marketing-Manager für Unternehmen ohne Marketingteam: Er prüft deine Website, behebt, was Sichtbarkeit kostet, und baut Seiten, die Anfragen bringen. Du gibst frei. 249 € im Monat.
+TITLE: KI-Marketing-Manager für kleine Firmen | GetMarketing
+DESCRIPTION: Der KI-Marketing-Manager für Unternehmen ohne Marketingteam: Er prüft deine Website, behebt, was Sichtbarkeit kostet, und baut Seiten für Anfragen.
 
 # Der KI-Marketing-Manager, der sich um dein Marketing kümmert
 

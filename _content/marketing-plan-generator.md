@@ -1,5 +1,5 @@
-TITLE: Free AI Marketing Plan Generator, Built on Real Search Data | GetMarketing
-DESCRIPTION: Generate a free marketing plan from your website: channel priorities, keyword roadmap, competitor gaps and a content calendar from real search data. Then let GetMarketing carry it out.
+TITLE: Free AI Marketing Plan Generator | GetMarketing
+DESCRIPTION: Generate a free marketing plan from your website: channel priorities, keyword roadmap, competitor gaps and a content calendar from real search data.
 
 # Free AI marketing plan generator
 

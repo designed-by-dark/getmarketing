@@ -1,5 +1,5 @@
-TITLE: Marketing Automation: What It Can Do and Where It Should Start | GetMarketing
-DESCRIPTION: Marketing automation explained: how it works, examples, KPIs and how to get started. And why GetMarketing starts earlier, with visibility: diagnosis, fixes and pages that bring enquiries.
+TITLE: Marketing Automation: How It Works, Examples, KPIs
+DESCRIPTION: Marketing automation explained: how it works, examples, KPIs and how to start, and why GetMarketing begins earlier, with visibility on Google.
 
 # Marketing automation that starts where enquiries begin
 

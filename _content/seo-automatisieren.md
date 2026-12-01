@@ -1,5 +1,5 @@
-TITLE: SEO automatisieren: von der Diagnose bis zur Live-Seite, du gibst nur frei | GetMarketing
-DESCRIPTION: SEO richtig automatisieren: GetMarketing findet, was deine Website Rankings kostet, behebt es, baut die Seiten, die ranken, und warnt bei Sichtbarkeitsverlust. 249 € im Monat pro Domain.
+TITLE: SEO automatisieren: von der Diagnose zur Live-Seite
+DESCRIPTION: SEO richtig automatisieren: GetMarketing findet, was deine Website Rankings kostet, behebt es, baut rankende Seiten und warnt bei Sichtbarkeitsverlust.
 
 # SEO automatisieren, von der Diagnose bis zur Live-Seite
 

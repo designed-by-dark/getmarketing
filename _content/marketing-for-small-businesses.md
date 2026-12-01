@@ -1,7 +1,7 @@
-TITLE: Marketing for Small Businesses: The Guide to More Customers | GetMarketing
-DESCRIPTION: Marketing for small businesses: target audience, positioning, website, SEO, social media, email, small budgets and measuring success. Plus: how to get found without a marketing team.
+TITLE: Marketing for Small Businesses: Guide to More Customers
+DESCRIPTION: Marketing for small businesses: audience, positioning, website, SEO, social media, email, small budgets and measuring success, without a marketing team.
 
-# Marketing for small businesses: strategies, channels and budget at a glance
+# Marketing for small businesses: strategies, channels, budget
 
 Marketing for small businesses decides whether potential customers find you or end up with your competitors. Many small business owners believe good marketing is expensive and complicated. It isn't: marketing doesn't have to be expensive if you know which channels fit your audience. This guide shows step by step how to build an effective strategy as a small business, with or without a big budget.
 

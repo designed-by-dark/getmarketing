@@ -1,5 +1,5 @@
-TITLE: AI in Marketing: Marketing AI That Brings You Enquiries | GetMarketing
-DESCRIPTION: Using AI in marketing the right way: what marketing AI can do, where it fails and how GetMarketing checks your website, fixes errors and builds pages that bring enquiries. €249 per month.
+TITLE: AI in Marketing: What Works and What Fails | GetMarketing
+DESCRIPTION: What marketing AI can do, where it fails and how GetMarketing uses it to check your website, fix errors and build pages that bring enquiries.
 
 # AI in marketing that brings you enquiries, not just copy
 

@@ -1,5 +1,5 @@
-TITLE: KI-SEO-Tool: von der Diagnose zur fertigen Seite | GetMarketing
-DESCRIPTION: Das KI-SEO-Tool, das zuerst findet, was dich Rankings kostet: GetMarketing diagnostiziert, behebt, baut rankende Seiten und warnt bei Sichtbarkeitsverlust. Du gibst frei. 249 € im Monat.
+TITLE: KI-SEO-Tool: von der Diagnose zur fertigen Seite
+DESCRIPTION: Das KI-SEO-Tool findet zuerst, was dich Rankings kostet, behebt es, baut rankende Seiten und warnt bei Sichtbarkeitsverlust. 249 € im Monat.
 
 # KI-SEO-Tool: erst die Diagnose, dann die Seiten, die ranken
 

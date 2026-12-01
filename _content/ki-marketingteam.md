@@ -1,7 +1,7 @@
-TITLE: KI-Marketingteam, mit dem du gefunden wirst, ohne einzustellen | GetMarketing
-DESCRIPTION: Ein KI-Marketingteam für Unternehmen ohne eigenes: GetMarketing analysiert deine Website, behebt, was Sichtbarkeit kostet, und baut Seiten und Beiträge, die Anfragen bringen. Du gibst frei. 249 € im Monat.
+TITLE: KI-Marketingteam: gefunden werden ohne Einstellung
+DESCRIPTION: Ein KI-Marketingteam für Unternehmen ohne eigenes: GetMarketing analysiert deine Website, behebt, was Sichtbarkeit kostet, und baut Seiten und Posts.
 
-# Ein KI-Marketingteam, mit dem du gefunden wirst, ohne eines einzustellen
+# Ein KI-Marketingteam, mit dem du gefunden wirst
 
 Du hast kein Marketingteam, und Marketing rutscht immer wieder auf nächste Woche. GetMarketing erledigt die Arbeit, die ein kleines Team machen würde: Es analysiert deine Website, behebt, was dich Sichtbarkeit kostet, und baut laufend die Seiten und Beiträge, die Anfragen über Google, KI-Antworten und LinkedIn bringen. Deine Aufgabe ist die Freigabe.
 

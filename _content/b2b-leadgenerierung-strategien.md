@@ -1,5 +1,5 @@
-TITLE: B2B-Leadgenerierung: Strategien, die Pipeline aufbauen | GetMarketing
-DESCRIPTION: Die Strategien für B2B-Leadgenerierung, die funktionieren: Inbound gegen Outbound, 10 bewährte Strategien, Lead Scoring und Messung, und wie du Leads über Google und KI-Suche gewinnst, ohne Marketingteam.
+TITLE: Strategien für B2B-Leadgenerierung mit Pipeline
+DESCRIPTION: Inbound gegen Outbound, 10 bewährte Strategien für B2B-Leadgenerierung, Lead Scoring und Messung, und wie du Leads über Google und KI-Suche gewinnst.
 
 # Strategien für B2B-Leadgenerierung, die wirklich Pipeline aufbauen
 

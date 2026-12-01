@@ -1,5 +1,5 @@
-TITLE: AI CMO: Get Found on Google and in AI Answers, Without a Marketing Team | GetMarketing
-DESCRIPTION: GetMarketing is an AI CMO for companies without a marketing team. It checks your website, fixes what costs you visibility and builds the pages that bring enquiries. You just approve. €249/month.
+TITLE: AI CMO: Marketing Lead Without the Salary | GetMarketing
+DESCRIPTION: GetMarketing is an AI CMO for companies without a marketing team: it checks your website, fixes what costs visibility and builds pages for enquiries.
 
 # AI CMO: the marketing lead you never had to hire
 

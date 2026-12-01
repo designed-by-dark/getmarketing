@@ -223,7 +223,7 @@
   function show(i, fromUser) {
     var v = VIEWS[i];
     // Keep the box from jumping when leaving the calendar (desktop only, the mobile calendar is a long list)
-    if (cur === 1 && i !== 1 && cal.offsetHeight && window.innerWidth > 900) main.style.minHeight = main.offsetHeight + 'px';
+    if (fromUser && cur === 1 && i !== 1 && window.innerWidth > 900 && cal.offsetHeight) main.style.minHeight = main.offsetHeight + 'px';
     if (!panes[v.id]) {
       var p = document.createElement('div');
       p.className = 'dv';
@@ -232,7 +232,9 @@
       panes[v.id] = p;
     }
     Object.keys(panes).forEach(function (k) { panes[k].hidden = k !== v.id; });
-    panes[v.id].classList.remove('dv-in'); void panes[v.id].offsetWidth; panes[v.id].classList.add('dv-in');
+    /* restart the fade-in on the next frame instead of forcing a synchronous reflow */
+    var pane = panes[v.id]; pane.classList.remove('dv-in');
+    requestAnimationFrame(function () { requestAnimationFrame(function () { pane.classList.add('dv-in'); }); });
     items.forEach(function (li, j) { li.classList.toggle('on', j === i); if (j === i) li.setAttribute('aria-current', 'page'); else li.removeAttribute('aria-current'); });
     cur = i;
     if (fromUser) touched = true;

@@ -1,7 +1,7 @@
-TITLE: KI-Marketing-Agentur: mehr Anfragen über Google und KI-Suche | GetMarketing
-DESCRIPTION: KI-Marketing-Agentur für Unternehmen ohne Marketingteam: Wir prüfen deine Website, beheben, was Sichtbarkeit kostet, und bauen Seiten, die Anfragen bringen. Ab 249 € im Monat oder als Enterprise.
+TITLE: KI-Marketing-Agentur für Firmen ohne Marketingteam
+DESCRIPTION: KI-Marketing-Agentur für Unternehmen ohne Marketingteam: Wir prüfen deine Website, beheben, was Sichtbarkeit kostet, und bauen Seiten für Anfragen.
 
-# KI-Marketing-Agentur: Wir finden das Problem, beheben es und bauen, was Anfragen bringt
+# KI-Marketing-Agentur: Wir finden, was dich Anfragen kostet
 
 Du brauchst keine weitere Agentur, die monatlich Tausende kostet und zwei Artikel liefert. GetMarketing prüft deine Website mit echten Suchdaten, behebt, was dich Sichtbarkeit kostet, und baut laufend die Seiten und Beiträge, über die du bei Google, in KI-Antworten und auf LinkedIn gefunden wirst. Du gibst nur frei.
 

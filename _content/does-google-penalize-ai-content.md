@@ -1,8 +1,8 @@
-TITLE: Does Google Penalise AI Content? What Google Says and What the Data Shows | GetMarketing
+TITLE: Does Google Penalise AI Content? What the Data Shows
 TYPE: blog
 DATE: 2026-11-30
 EYEBROW: Guide · AI and SEO
-DESCRIPTION: Does Google penalise content written with AI? Google's official guidance, an analysis of 600,000 pages and our client projects show when AI content ranks and when it drops.
+DESCRIPTION: Google's official guidance, an analysis of 600,000 pages and our client projects show when AI content ranks on Google and when it drops.
 
 # Does Google penalise **AI content**?
 

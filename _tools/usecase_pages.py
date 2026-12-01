@@ -5,8 +5,8 @@
 
 Copy lives in _tools/usecase_content.py. Nav, footer and lead form come from the homepage
 (via build_static_pages), the layout CSS from enterprise_page. Writes
-use-cases/[...]/index.html and de/loesungen/[...]/index.html, adds the URLs to sitemap.xml
-and puts the mega menu into every page (nav_usecases.py).
+use-cases/[...]/index.html and de/loesungen/[...]/index.html, rewrites sitemap.xml
+and sets menu and footer on every page (site_nav.py).
 """
 import datetime, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -122,8 +122,9 @@ def sitemap():
 
 
 if __name__ == "__main__":
-    nav_usecases.apply(ROOT / "index.html")
-    nav_usecases.apply(ROOT / "de" / "index.html")
+    import site_nav
+    site_nav.apply(ROOT / "index.html")
+    site_nav.apply(ROOT / "de" / "index.html")
     for key in ["hub"] + ORDER:
         S.PATHS[key] = {"en": url(key, "en"), "de": url(key, "de")}
     for lang in ("en", "de"):
@@ -131,7 +132,6 @@ if __name__ == "__main__":
         for key in ORDER:
             usecase(key, lang)
     sync_assets()
-    sitemap()
-    for p in sorted(ROOT.rglob("*.html")):
-        if "angebot" not in p.parts:
-            nav_usecases.apply(p)
+    import site_nav, build_sitemap
+    site_nav.run()
+    build_sitemap.run()

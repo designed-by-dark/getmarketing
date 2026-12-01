@@ -1,5 +1,5 @@
-TITLE: Marketing-Automatisierung: Was sie kann und wo sie anfangen sollte | GetMarketing
-DESCRIPTION: Marketing-Automatisierung erklärt: Funktionsweise, Beispiele, KPIs und Einstieg. Und warum GetMarketing schon bei der Sichtbarkeit anfängt, mit Diagnose, Fixes und Seiten, die Anfragen bringen.
+TITLE: Marketing-Automatisierung: Beispiele, KPIs, Einstieg
+DESCRIPTION: Marketing-Automatisierung erklärt: Funktionsweise, Beispiele, KPIs und Einstieg, und warum GetMarketing schon bei der Sichtbarkeit bei Google anfängt.
 
 # Marketing-Automatisierung, die dort anfängt, wo Anfragen entstehen
 

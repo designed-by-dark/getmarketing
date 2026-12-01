@@ -1,5 +1,5 @@
-TITLE: SaaS-Marketing: von Käufern gefunden werden, nicht nur von Besuchern | GetMarketing
-DESCRIPTION: Marketing für B2B-SaaS ohne Marketingteam: GetMarketing analysiert deine Website, behebt, was Sichtbarkeit kostet, und baut Seiten für Kaufsuchen und KI-Antworten. 249 € im Monat pro Domain.
+TITLE: SaaS-Marketing: von Käufern gefunden werden
+DESCRIPTION: Marketing für B2B-SaaS ohne Marketingteam: GetMarketing analysiert deine Website, behebt, was Sichtbarkeit kostet, und baut Seiten für Kaufsuchen.
 
 # SaaS-Marketing, mit dem dich Käufer finden, nicht nur Besucher
 
