@@ -8,9 +8,12 @@
 - Images: large JPG/PNG files are delivered as WebP (files made once with Pillow, see IMG),
   every <img> gets width/height so nothing jumps while loading, portraits get an alt text.
 - Pages without any JSON-LD get a WebPage block with a breadcrumb.
+- The four template stylesheets (home, home-hero, theme, landing) are served as one minified
+  file, site.bundle.css, so the browser waits for one request instead of four before painting.
+  Edit the four source files, this step rebuilds the bundle and its ?v= hash.
 Idempotent. Offer pages (angebot/) and intern/ are left alone. build_all.py runs it after the builders.
 """
-import html, json, pathlib, re, sys
+import hashlib, html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from seo_meta import META
 
@@ -30,6 +33,26 @@ for slug, (w, h) in {"special-machinery": (730, 500), "b2b-software": (970, 314)
     IMG[f"/case-studies/img/{slug}.jpg"] = (f"/case-studies/img/{slug}.webp", w, h)
 ALT_DARYA = {"en": "Darya Kablash, founder of GetMarketing", "de": "Darya Kablash, Gründerin von GetMarketing"}
 ALT_PODCAST = {"en": "Darya Kablash on the Creatives Takeover podcast", "de": "Darya Kablash beim Podcast Creatives Takeover"}
+
+
+BUNDLE = ["home.css", "home-hero.css", "theme.css", "landing.css"]
+BUNDLE_OUT = "site.bundle.css"
+CSS_LINK = re.compile(r'(?:<link rel="stylesheet" href="/(?:%s)\?v=[^"]*" />\n?)+' % "|".join(re.escape(b) for b in BUNDLE))
+
+
+def minify_css(css):
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"\s+", " ", css)
+    css = re.sub(r"\s*([{};,>])\s*", r"\1", css)
+    return css.replace(";}", "}").strip()
+
+
+def build_bundle():
+    css = "\n".join(f"/* {name} */\n" + minify_css((ROOT / name).read_text(encoding="utf-8")) for name in BUNDLE) + "\n"
+    out = ROOT / BUNDLE_OUT
+    if not out.exists() or out.read_text(encoding="utf-8") != css:
+        out.write_text(css, encoding="utf-8")
+    return hashlib.sha1(css.encode()).hexdigest()[:8]
 
 
 def url_of(p):
@@ -119,7 +142,7 @@ def add_ld(s, url, lang, title, desc):
     return s.replace("</head>", f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>\n</head>', 1)
 
 
-def apply(path):
+def apply(path, css_hash):
     s = path.read_text(encoding="utf-8")
     head = s.split("</head>", 1)[0]
     if re.search(r'<meta name="robots" content="[^"]*noindex', head):
@@ -137,6 +160,8 @@ def apply(path):
         desc = html.unescape(m.group(1)) if m else ""
     s = add_ld(s, url, lang, title, desc)
     s = re.sub(r"<img\b[^>]*>", lambda m: fix_img(m.group(0), lang), s)
+    s = CSS_LINK.sub(lambda m: f'<link rel="stylesheet" href="/{BUNDLE_OUT}?v={css_hash}" />\n', s, count=1)
+    s = re.sub(r"/%s\?v=\w+" % re.escape(BUNDLE_OUT), f"/{BUNDLE_OUT}?v={css_hash}", s)
     if s != orig:
         path.write_text(s, encoding="utf-8")
         return True
@@ -145,7 +170,8 @@ def apply(path):
 
 def run():
     files = [p for p in sorted(ROOT.rglob("*.html")) if not set(p.relative_to(ROOT).parts) & SKIP]
-    print(sum(apply(p) for p in files), "pages finalized")
+    css_hash = build_bundle()
+    print(sum(apply(p, css_hash) for p in files), "pages finalized")
     missing = [u for u in META if not any(url_of(p) == u for p in files)]
     if missing:
         print("seo_meta.py lists pages that do not exist:", missing)

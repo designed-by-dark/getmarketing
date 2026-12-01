@@ -26,7 +26,8 @@
       sumPub.textContent = tot.pub + '/4';
       sumClicks.textContent = fmt.format(tot.clicks);
       sumLeads.textContent = tot.leads;
-      [sumPub, sumClicks, sumLeads].forEach(function (el) { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); });
+      [sumPub, sumClicks, sumLeads].forEach(function (el) { el.classList.remove('bump'); });
+      requestAnimationFrame(function () { requestAnimationFrame(function () { [sumPub, sumClicks, sumLeads].forEach(function (el) { el.classList.add('bump'); }); }); });
     }
 
     function place(el, col) { el.style.transform = 'translateX(' + (col * 100) + '%)'; }
