@@ -66,12 +66,25 @@ def usecase(key, lang):
     tl = "".join(f'<div class="tl-step"><i>{n}</i><h3>{t}</h3><p class="tl-p">{p}</p>{S.ul(li, "")}</div>' for n, t, p, li in c["tl"])
     tl_h = "So läuft es ab dem ersten&nbsp;Tag" if lang == "de" else "How it runs from day&nbsp;one"
     steps = f'<section class="ent-sec" id="stages"><div class="wrap">{E.head(tl_h)}<div class="tl reveal">{tl}</div><p class="tl-note">{c["tl_note"]}</p></div></section>'
+    if c.get("btn_href"):
+        btn_link = f'<a href="{c["btn_href"]}" class="btn-hero">{c["btn"]}</a>'
+    else:
+        btn_link = f'<a href="#start" class="btn-hero" data-interest="{c["interest"]}">{c["btn"]}</a>'
     cta = (f'<section class="ent-sec"><div class="wrap"><div class="ent-cta reveal"><div><h2>{c["cta_h"]}</h2><p>{c["cta_p"]}</p></div>'
-           f'<a href="#start" class="btn-hero" data-interest="{c["interest"]}">{c["btn"]}</a></div></div></section>')
+           f'{btn_link}</div></div></section>')
     cmp = S.table(c["cmp_h"], c["cmp_head"], c["cmp"], k=c["cmp_k"])
     body = "\n\n".join([E.ENT_CSS, UC_CSS, find, workflows, proof(c, lang), steps, cta, cmp,
-                        S.faq_section(lang, c["faq"], sec_id="faq"), "{LEAD}", interest_script(c["interest"])])
-    action = (f'<a href="#start" class="btn-hero" data-interest="partner">{c["btn"]}</a>' if c["interest"] == "partner" else S.form(lang, c["btn"], c.get("facts")))
+                        S.faq_section(lang, c["faq"], sec_id="faq"), "{LEAD_UC}", interest_script(c["interest"])])
+    lead = S.home_parts(lang)[3]
+    if c.get("lead_alt"):
+        lead = re.sub(r'<p class="lead-alt">.*?</p>', f'<p class="lead-alt">{c["lead_alt"]}</p>', lead, count=1, flags=re.S)
+    body = body.replace("{LEAD_UC}", lead)
+    if c.get("btn_href"):
+        action = btn_link + (f'<p class="hero-facts">{c["facts"]}</p>' if c.get("facts") else "")
+    elif c["interest"] == "partner":
+        action = btn_link
+    else:
+        action = S.form(lang, c["btn"], c.get("facts"))
     S.page(lang, key, c["title"], c["desc"], c["h1"], c["sub"], action, c["dare"], body,
            [S.offer_ld(lang), S.faq_ld(lang, c["faq"])], url(key, OTHER[lang]), hero_extra=E.hero_widgets(c))
 
