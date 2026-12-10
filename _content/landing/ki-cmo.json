@@ -1,0 +1,200 @@
+{
+ "title": "KI-CMO: Marketingstrategie aus deinen Daten | GetMarketing",
+ "description": "Ein KI-CMO plant dein Marketing aus deinen eigenen Daten, steuert die KI-Agenten und prüft jede Woche die Zahlen. 249 € im Monat pro Domain.",
+ "hero": {
+  "eyebrow": "Marketingleitung als Software",
+  "h1": "Ein KI-CMO, der dein Marketing führt",
+  "highlight": "dein Marketing führt",
+  "sub": "Er legt die Strategie aus deinen Daten fest und plant die nächsten vier Wochen. Er steuert die Agenten, liest jede Woche die Zahlen und passt den Plan mit deiner Freigabe an.",
+  "cta": "Website kostenlos prüfen",
+  "note": "249 € im Monat pro Domain, monatlich kündbar"
+ },
+ "stats": [
+  {
+   "value": "55+",
+   "label": "Projekte in SEO, LinkedIn und KI-Automatisierung"
+  },
+  {
+   "value": "6 Mio.+",
+   "label": "organische Besucher über alle Kundenprojekte"
+  },
+  {
+   "value": "+96 %",
+   "label": "Sichtbarkeit für einen Sondermaschinenbauer"
+  },
+  {
+   "value": "249 €",
+   "label": "im Monat pro Domain"
+  }
+ ],
+ "features": {
+  "eyebrow": "Die Aufgaben einer Marketingleitung",
+  "h2": "Was dein KI-CMO für dich erledigt",
+  "sub": "Fünf Teile der Arbeit einer Marketingleitung, jeder davon sichtbar in deinem Dashboard.",
+  "items": [
+   {
+    "tab": "Strategie und Plan",
+    "title": "Ein Vierwochenplan aus deinen eigenen Daten",
+    "text": "Er wählt die Kanäle und die Reihenfolge und gibt jeder Woche ein Thema und ein Ziel. Nach jeder Woche prüft der Strategy Agent, was funktioniert hat, und plant die nächste neu.",
+    "points": [
+     "Ein Thema und ein Ziel pro Woche",
+     "Kanäle nach echter Suchnachfrage",
+     "Jede Woche neu geplant"
+    ],
+    "shot": "plan"
+   },
+   {
+    "tab": "Marktrecherche",
+    "title": "Er lernt deinen Markt und deine Käufer kennen",
+    "text": "Er analysiert deine Wettbewerber, die Fragen deiner Käufer und Themen, die in deiner Branche wachsen. Aus jedem Fund wird geplante Arbeit mit einer Begründung.",
+    "points": [
+     "Wettbewerber, die deine Suchen gewinnen",
+     "Fragen, die Käufer vor der Anfrage stellen",
+     "Wachsende Themen als geplante Beiträge"
+    ],
+    "shot": "research"
+   },
+   {
+    "tab": "Agententeam",
+    "title": "Er verteilt die Arbeit an die Agenten",
+    "text": "Aus dem Plan werden Aufgaben für den SEO Agent, den Content Agent, die Qualitätsprüfung, die Veröffentlichung und das Reporting. In einem Feed siehst du, was jeder diese Woche erledigt hat.",
+    "points": [
+     "Keyword-Analysen durch den SEO Agent",
+     "Entwürfe vom Content Agent",
+     "Veröffentlichung in WordPress nach Freigabe"
+    ],
+    "shot": "home"
+   },
+   {
+    "tab": "Deine Freigabe",
+    "title": "Ohne dein Okay geht nichts live",
+    "text": "Jeder Entwurf durchläuft eine Qualitätsprüfung und wartet dann auf dich. Du gibst ihn frei, bearbeitest ihn oder forderst Änderungen an. Für Titel, Weiterleitungen und neue Seiten gilt dasselbe.",
+    "points": [
+     "Qualitätsprüfung vor deiner Freigabe",
+     "Freigeben oder Änderungen anfordern",
+     "Website-Änderungen lassen sich zurücknehmen"
+    ],
+    "shot": "review"
+   },
+   {
+    "tab": "Zahlen jede Woche",
+    "title": "Er sagt, was wirkt und was wegfällt",
+    "text": "Jede Woche liest er GA4 und die Search Console, vom ersten Besuch bis zur Anfrage. Er zeigt die größte Lücke in deinem Funnel und was der nächste Plan dagegen tut.",
+    "points": [
+     "GA4 und Search Console jede Woche",
+     "Größter Absprung im Funnel benannt",
+     "Arbeit ohne Anfragen wird gestoppt"
+    ],
+    "shot": "funnel"
+   }
+  ]
+ },
+ "steps": {
+  "h2": "In drei Schritten zum ersten Plan",
+  "items": [
+   {
+    "title": "Website verbinden",
+    "text": "Du trägst deine Domain ein und verbindest Google Search Console und GA4. So beginnt jede Entscheidung bei deinen echten Daten."
+   },
+   {
+    "title": "Diagnose lesen",
+    "text": "Du siehst verlorene Rankings, den Anteil der Besuche über deinen Markennamen und Suchen mit Kaufabsicht, die nur deine Wettbewerber gewinnen."
+   },
+   {
+    "title": "Plan freigeben",
+    "text": "Du liest den Vierwochenplan, änderst, was du besser weißt, und gibst ihn frei. Danach legen die Agenten los."
+   }
+  ]
+ },
+ "compare": {
+  "h2": "Software, Fractional CMO oder Agentur",
+  "sub": "Jede Variante passt zu einer anderen Firma, und einiges kann ein Mensch besser.",
+  "cols": [
+   "",
+   "KI-CMO (GetMarketing)",
+   "Fractional CMO",
+   "Agentur"
+  ],
+  "rows": [
+   [
+    "Kosten im Monat",
+    "249 € pro Domain",
+    "Oft ab 3.000 €",
+    "2.000 bis 4.500 € Retainer"
+   ],
+   [
+    "Grundlage der Strategie",
+    "Search Console und GA4, wöchentlich",
+    "Erfahrung und deine Berichte",
+    "Je nach Agentur"
+   ],
+   [
+    "Wer umsetzt",
+    "KI-Agenten, nach deiner Freigabe",
+    "Dein Team oder Freelancer",
+    "Das Team der Agentur"
+   ],
+   [
+    "Plan überprüft",
+    "Jede Woche",
+    "Einige Tage im Monat",
+    "Meist monatlich"
+   ],
+   [
+    "Beirat, Personal, Preise",
+    "Nicht abgedeckt",
+    "Klare Stärke",
+    "Selten abgedeckt"
+   ],
+   [
+    "Kündigung",
+    "Monatlich",
+    "Je nach Vertrag",
+    "Oft mit Mindestlaufzeit"
+   ]
+  ]
+ },
+ "cases": {
+  "h2": "Ergebnisse aus Kundenprojekten",
+  "items": [
+   "special-machinery",
+   "ai-software-startup",
+   "agency-lead-generation"
+  ]
+ },
+ "explainer": {
+  "h2": "Was ist ein KI-CMO?",
+  "paras": [
+   "Ein KI-CMO ist Software, die den strategischen Teil der Arbeit eines Chief Marketing Officers übernimmt. Er entscheidet, wohin die Kraft im Marketing fließt, welcher Kanal zuerst kommt und was wegfällt. Grundlage sind deine eigenen Daten, und hinterher prüft er, ob sich die Entscheidung gelohnt hat.",
+   "Bei GetMarketing plant er vier Wochen im Voraus, gibt den Fach-Agenten ihre Aufgaben und wertet jede Woche GA4 und die Search Console aus. Du gibst jeden Schritt frei. Wie die Agenten die Arbeit Woche für Woche erledigen, beschreibt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/). Falls du Software gegen einen Menschen abwägst, vergleicht die Seite zum [virtuellen CMO](/virtueller-cmo/) Kosten und die ersten 90 Tage.",
+   "Das passt zu Gründern und Geschäftsführern kleiner und mittlerer Firmen, die keine Marketingleitung haben und diese Entscheidungen selbst treffen. Ergebnisse brauchen meist drei bis sechs Monate. Wenn du eine feste Ansprechperson auf demselben System willst, schau dir [Enterprise](/de/enterprise/) an."
+  ]
+ },
+ "faq": [
+  {
+   "q": "Trifft ein KI-CMO echte strategische Entscheidungen?",
+   "a": "Ja. Er wählt die Kanäle, ihre Reihenfolge und das Thema jeder Woche und benennt, was wegfallen soll. Zu jeder Entscheidung siehst du die Daten dahinter. Du gibst den Plan frei, änderst ihn oder lehnst ihn ab, bevor die Agenten anfangen."
+  },
+  {
+   "q": "Woher kennt er meinen Markt?",
+   "a": "Er arbeitet mit deinen Daten aus Search Console und GA4 und recherchiert deine Wettbewerber, die Fragen deiner Käufer und wachsende Themen. Im Onboarding ergänzt du, was die Daten nicht zeigen, zum Beispiel welche Angebote du stärker verkaufen willst."
+  },
+  {
+   "q": "Wer trägt die Verantwortung für das, was veröffentlicht wird?",
+   "a": "Du, denn ohne deine Freigabe geht nichts live. Jeder Entwurf durchläuft vorher eine Qualitätsprüfung. Änderungen an der Website wie Titel und Weiterleitungen stehen auf Live, Rückgängig oder Wartet auf dich, du kannst sie also zurücknehmen. Wer eine Person mit Ergebnisverantwortung möchte, bekommt sie mit [Enterprise](/de/enterprise/)."
+  },
+  {
+   "q": "Was kostet das im Vergleich zu einem Fractional CMO?",
+   "a": "GetMarketing kostet 249 € im Monat pro Domain oder 2.490 € im Jahr mit zwei Gratismonaten. Das Onboarding ist im ersten Monat enthalten, und du kannst monatlich kündigen. Ein Fractional CMO bringt persönliche Erfahrung und ein Netzwerk mit, zu einem deutlich höheren Honorar. Mehr dazu auf der Seite [Preise](/de/preise/)."
+  },
+  {
+   "q": "Wie schnell sehe ich Ergebnisse?",
+   "a": "Erste Korrekturen und neue Seiten gehen in den ersten Wochen live. Rankings und Anfragen brauchen meist drei bis sechs Monate. In einem [Softwareprojekt](/de/referenzen/ki-software-startup/) stiegen die Klicks ohne Markennamen in zwei Monaten um 105 %, was schneller ist als üblich."
+  }
+ ],
+ "close": {
+  "h2": "Starte mit einem kostenlosen Website-Check",
+  "text": "Du siehst, an welchen Stellen Käufer dich heute nicht finden und was der Plan zuerst angehen würde.",
+  "cta": "Website kostenlos prüfen"
+ }
+}

@@ -20,7 +20,6 @@ ROOT = B.ROOT
 SRC = ROOT / "_content" / "landing"
 SITE = B.SITE
 CASE = {c["slug"]["en"]: c for c in CASES}
-CASE_IMG = {"ai-software-startup": "lovelaice"}
 CASE_BASE = {"en": "/case-studies/", "de": "/de/referenzen/"}
 
 L = {
@@ -93,10 +92,10 @@ def cases_html(cs, lang):
         c = CASE[en]
         n, lab = c["stats"][lang][0]
         sector = re.sub(r"<[^>]+>", "", c["tag"][lang]).split("·")[0].strip()
-        img = CASE_IMG.get(en, en)
+        bars = "".join(f'<i style="height:{h}%"></i>' for h in (28, 34, 31, 45, 52, 61, 74, 92))
         cards.append(f'''<a class="lx-case" href="{CASE_BASE[lang]}{c["slug"][lang]}/">
-  <img src="/case-studies/img/{img}.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
-  <div><small>{esc(sector)}</small><b>{esc(n)}</b><span>{esc(re.sub(r"<[^>]+>", "", lab))}</span><p>{c["card"][lang]}</p><em>{L[lang]["case_more"]}&nbsp;→</em></div>
+  <div class="lx-case-top"><small>{esc(sector)}</small><b>{esc(n)}</b><span>{esc(re.sub(r"<[^>]+>", "", lab))}</span><div class="lx-bars" aria-hidden="true">{bars}</div></div>
+  <div class="lx-case-body"><p>{c["card"][lang]}</p><em>{L[lang]["case_more"]}&nbsp;→</em></div>
 </a>''')
     return f'<section class="lp-sec lx-cases"><div class="wrap"><div class="sec-head reveal"><h2>{esc(cs["h2"])}</h2></div><div class="lx-case-grid reveal">{"".join(cards)}</div></div></section>'
 
@@ -117,7 +116,7 @@ def build(slug, d):
     alt_slug = B.ALT[slug]
     de_s, en_s = (slug, alt_slug) if lang == "de" else (alt_slug, slug)
     url = f"{SITE}/{slug}/"
-    short = B.SHORT.get(slug) or d["hero"]["highlight"]
+    short = d.get("keyword") or B.SHORT.get(slug) or re.split(r"[:|]", d["title"])[0].strip()
     hero = d["hero"]
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": d["title"], "description": d["description"], "url": url, "inLanguage": lang,
            "dateModified": git_lastmod(SRC / f"{slug}.json", B.TODAY), "publisher": {"@type": "Organization", "name": "GetMarketing", "url": SITE, "logo": SITE + "/logo.jpg"}},
@@ -125,7 +124,6 @@ def build(slug, d):
               {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": B.plain(q["a"])}} for q in d["faq"]]}]
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     H = B.home_parts(lang)
-    close = d["close"]
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -151,7 +149,7 @@ def build(slug, d):
 <link rel="stylesheet" href="/home-hero.css?v=17" />
 <link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/landing.css?v=4" />
-<link rel="stylesheet" href="/lx.css?v=1" />
+<link rel="stylesheet" href="/lx.css?v=2" />
 {ld_html}
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>
@@ -186,8 +184,6 @@ def build(slug, d):
 {explainer_html(d["explainer"])}
 
 {faq_html(d["faq"], lang, short)}
-
-<section class="lp-close"><div class="wrap reveal"><h2>{esc(close["h2"])}</h2><p>{esc(close["text"])}</p>{form(lang, close["cta"])}</div></section>
 
 {B.topic_links.for_topic(slug, lang)}
 

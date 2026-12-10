@@ -1,0 +1,200 @@
+{
+ "title": "AI CMO: Marketing Strategy From Your Own Data | GetMarketing",
+ "description": "Hire an AI CMO for €249 a month. It sets your marketing strategy from your own data, plans four weeks ahead and reviews the numbers with you every week.",
+ "hero": {
+  "eyebrow": "For founders without a CMO",
+  "h1": "Hire an AI CMO that runs your marketing",
+  "highlight": "runs your marketing",
+  "sub": "It sets the strategy from your own data and plans the next four weeks. It directs the agents, reads the numbers weekly and adjusts the plan with your approval.",
+  "cta": "Check my website for free",
+  "note": "€249 per month per domain, cancel monthly"
+ },
+ "stats": [
+  {
+   "value": "55+",
+   "label": "projects in SEO, LinkedIn and AI automation"
+  },
+  {
+   "value": "6M+",
+   "label": "organic visitors across client projects"
+  },
+  {
+   "value": "+96%",
+   "label": "visibility for a special-machinery maker"
+  },
+  {
+   "value": "€249",
+   "label": "per month per domain"
+  }
+ ],
+ "features": {
+  "eyebrow": "The job, done in software",
+  "h2": "What your AI CMO does for you",
+  "sub": "Five parts of a marketing lead's job, each one visible in your dashboard.",
+  "items": [
+   {
+    "tab": "Strategy and plan",
+    "title": "A four-week plan built from your data",
+    "text": "It picks the channels and the order, then gives each week one theme and one goal. After every week the Strategy Agent looks at what worked and plans the next one again.",
+    "points": [
+     "One theme and one goal per week",
+     "Channels chosen by real search demand",
+     "Re-planned every week from results"
+    ],
+    "shot": "plan"
+   },
+   {
+    "tab": "Market research",
+    "title": "It learns your market and your buyers",
+    "text": "It studies your competitors, the questions your buyers ask and the topics growing in your field. Each finding turns into planned work with the reason attached.",
+    "points": [
+     "Competitors who win your searches",
+     "Questions buyers ask before enquiring",
+     "Growing topics turned into planned pieces"
+    ],
+    "shot": "research"
+   },
+   {
+    "tab": "Agent team",
+    "title": "It keeps the specialist agents busy",
+    "text": "The plan becomes tasks for the SEO Agent, the Content Agent, quality check, publishing and reporting. One feed shows what each of them did this week.",
+    "points": [
+     "Keyword research by the SEO Agent",
+     "Drafts written by the Content Agent",
+     "Publishing to WordPress after approval"
+    ],
+    "shot": "home"
+   },
+   {
+    "tab": "Your approval",
+    "title": "Nothing goes live without your yes",
+    "text": "Every draft passes a quality check and then waits for you. You approve it, edit it or request changes. Titles, redirects and new pages follow the same rule.",
+    "points": [
+     "Quality check before you see it",
+     "Approve or request changes",
+     "Website changes can be undone"
+    ],
+    "shot": "review"
+   },
+   {
+    "tab": "Weekly numbers",
+    "title": "It says what works and what to stop",
+    "text": "Every week it reads GA4 and Search Console from first visit to enquiry. It shows the biggest drop in your funnel and what the next plan does about it.",
+    "points": [
+     "GA4 and Search Console read weekly",
+     "Biggest funnel drop named",
+     "Work without enquiries gets stopped"
+    ],
+    "shot": "funnel"
+   }
+  ]
+ },
+ "steps": {
+  "h2": "Your first plan in three steps",
+  "items": [
+   {
+    "title": "Connect your website",
+    "text": "Add your domain and connect Google Search Console and GA4, so every decision starts from your real data."
+   },
+   {
+    "title": "Read the diagnosis",
+    "text": "You see lost rankings, your share of brand-name traffic and the buying searches that only your competitors win."
+   },
+   {
+    "title": "Approve the plan",
+    "text": "Read the four-week plan, change what you know better and approve it. Then the agents start the work."
+   }
+  ]
+ },
+ "compare": {
+  "h2": "Software, a fractional CMO or an agency",
+  "sub": "Each option suits a different company, and a person still does some parts of the job better.",
+  "cols": [
+   "",
+   "AI CMO (GetMarketing)",
+   "Fractional CMO",
+   "Agency"
+  ],
+  "rows": [
+   [
+    "Monthly cost",
+    "€249 per domain",
+    "Often from €3,000",
+    "€2,000 to €4,500 retainer"
+   ],
+   [
+    "Basis for strategy",
+    "Search Console and GA4, weekly",
+    "Experience and your reports",
+    "Depends on the agency"
+   ],
+   [
+    "Who does the work",
+    "AI agents, after your approval",
+    "Your team or freelancers",
+    "Agency staff"
+   ],
+   [
+    "Plan reviewed",
+    "Every week",
+    "A few days a month",
+    "Usually monthly"
+   ],
+   [
+    "Board, hiring, pricing",
+    "Not covered",
+    "A clear strength",
+    "Rarely covered"
+   ],
+   [
+    "Notice period",
+    "Cancel monthly",
+    "Depends on contract",
+    "Often a minimum term"
+   ]
+  ]
+ },
+ "cases": {
+  "h2": "Results from client projects",
+  "items": [
+   "special-machinery",
+   "ai-software-startup",
+   "agency-lead-generation"
+  ]
+ },
+ "explainer": {
+  "h2": "What is an AI CMO?",
+  "paras": [
+   "An AI CMO is software that takes over the strategic part of a chief marketing officer's job. It decides where effort goes, which channel comes first and what to stop. It bases those decisions on your own data and checks afterwards whether they paid off.",
+   "At GetMarketing it plans four weeks ahead, briefs the specialist agents and reviews GA4 and Search Console every week. You approve each step. How the agents carry out the work from week to week is described on the [AI marketing manager](/ai-marketing-manager/) page. If you are weighing software against a person, the [virtual CMO](/virtual-cmo/) page compares cost and the first 90 days.",
+   "It suits founders of small and mid-sized companies who have no marketing lead and make these calls themselves. Results usually take three to six months. If you want a dedicated person working on the same system, look at [Enterprise](/enterprise/)."
+  ]
+ },
+ "faq": [
+  {
+   "q": "Does an AI CMO make real strategic decisions?",
+   "a": "Yes. It chooses the channels, their order and the theme of each week, and it names what to stop. Every decision comes with the data behind it. You approve, change or reject the plan before the agents start."
+  },
+  {
+   "q": "How does it know my market?",
+   "a": "It works from your Search Console and GA4 data and researches your competitors, your buyers' questions and growing topics. During onboarding you add what the data cannot show, such as the offers you want to sell more of."
+  },
+  {
+   "q": "Who is accountable for what gets published?",
+   "a": "You are, because nothing goes live without your approval. Each draft passes a quality check first. Website changes such as titles and redirects are marked Live, Undo or Waiting for you, so you can reverse them. If you want a person who owns the result, [Enterprise](/enterprise/) adds one."
+  },
+  {
+   "q": "How does the cost compare with a fractional CMO?",
+   "a": "GetMarketing costs €249 per month per domain, or €2,490 a year with two months free. Onboarding is part of the first month and you can cancel monthly. A fractional CMO brings personal judgement and a network for a far higher fee. Details are on the [pricing](/pricing/) page."
+  },
+  {
+   "q": "How fast will I see results?",
+   "a": "The first fixes and new pages go live in the first weeks. Rankings and enquiries usually take three to six months. In one [software project](/case-studies/ai-software-startup/) non-brand clicks rose by 105% within two months, which is faster than usual."
+  }
+ ],
+ "close": {
+  "h2": "Start with a free check of your website",
+  "text": "You see where buyers miss you today and what the plan would fix first.",
+  "cta": "Check my website for free"
+ }
+}
