@@ -1,66 +1,83 @@
-TITLE: Virtueller CMO mit KI: Strategie und Umsetzung
-DESCRIPTION: Ein virtueller CMO, der über Beratung hinausgeht: GetMarketing analysiert deine Sichtbarkeit, setzt Prioritäten, behebt Fehler und baut passende Seiten.
+TITLE: Virtueller CMO: Modelle, Kosten, erste 90 Tage | GetMarketing
+DESCRIPTION: Virtueller CMO, Fractional CMO, Interim-Marketingleiter, Agentur oder KI: was jedes Modell kostet, was es in 90 Tagen liefert und zu welcher Phase es passt.
 
-# Dein virtueller CMO mit KI, der auch die Arbeit macht
+# Virtueller CMO: fünf Wege zur Marketingleitung in Teilzeit
 
-Die meisten virtuellen CMOs geben dir eine Roadmap und gehen wieder. GetMarketing vereint das Urteil eines CMO und die Umsetzung eines Teams in einem System. Es analysiert deine Website, entscheidet, was wichtig ist, behebt es und baut die Seiten und Beiträge, über die du bei Google, in KI-Antworten und auf LinkedIn gefunden wirst. Du gibst frei.
+Ein virtueller CMO verschafft deinem Unternehmen erfahrene Marketingleitung, ohne dass eine Führungskraft fest angestellt wird. Hinter dem Begriff stehen allerdings sehr unterschiedliche Modelle: virtuelle und Fractional CMOs, Interim-Marketingleiter, Agenturen und KI-basierte virtuelle CMOs. Hier siehst du, was jedes Modell kostet, was es in den ersten 90 Tagen liefert und zu welcher Phase deines Unternehmens es passt.
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
-## Was ist ein virtueller CMO?
+## Was ein virtueller CMO ist und wie sich die Begriffe überschneiden
 
-Ein virtueller CMO (vCMO) ist eine erfahrene Marketingleitung, die remote für dich arbeitet statt als festangestellte Führungskraft. Meist legt er Strategie und Richtung fest und verlässt sich für die Umsetzung auf dein Team oder auf Agenturen.
+Ein virtueller CMO ist eine erfahrene Marketingleitung, die remote und in Teilzeit für dich arbeitet. In der Praxis überschneidet sich der Begriff mit mehreren anderen, und Anbieter verwenden sie recht frei.
 
-Genau an diesem letzten Schritt bleiben die meisten kleinen Unternehmen hängen. Es gibt kein Team. Die Roadmap liegt in einem Ordner, und nichts passiert. GetMarketing schließt diese Lücke. Strategie und Umsetzung leben im selben System, und aus dem Plan werden veröffentlichte Seiten statt Folien.
+- **Virtueller CMO.** Der Schwerpunkt liegt auf der Arbeit aus der Ferne. Eine erfahrene Person legt die Strategie fest und steuert dein Team oder deine Dienstleister, oft für mehrere Kunden gleichzeitig.
+- **Fractional CMO.** Hier geht es um einen festen Zeitanteil, etwa zwei Tage pro Woche. Meist gehören Führung und ein Teil der praktischen Arbeit dazu.
+- **Interim-Marketingleiter.** Eine erfahrene Person arbeitet für eine begrenzte Zeit in Vollzeit, typischerweise um eine Vakanz zu überbrücken, einen Relaunch zu führen oder einen neuen Markt zu erschließen.
+- **CMO as a Service.** Ein Paket von Beratungen, oft mit einem Team hinter der namentlich genannten Leitung und festen Leistungen.
+- **KI-basierter virtueller CMO.** Software, die strategische Entscheidungen aus deinen Daten trifft und die Arbeit über KI-Agenten erledigt, wobei ein Mensch jeden Schritt freigibt.
 
-## Virtueller CMO, Fractional CMO oder festangestellter CMO
+Streng genommen gehört eine Agentur nicht zu den CMO-Modellen. Viele kleine Firmen beauftragen trotzdem eine Agentur in der Hoffnung, dass sie auch die Richtung vorgibt, und deshalb gehört sie in diesen Vergleich.
 
-| | Festangestellter CMO | Fractional / virtueller CMO | GetMarketing |
-|---|---|---|---|
-| Strategie | Ja | Ja, ein paar Stunden pro Woche | Ja, aus deinen echten Daten |
-| Umsetzung | Über ein Team | Du brauchst ein Team oder eine Agentur | Enthalten |
-| Technische SEO-Fixes | Delegiert | Delegiert | Enthalten |
-| Kosten | Sechsstelliges Gehalt | Oft ab 3.000 € im Monat | 249 € im Monat pro Domain |
-| Berichte über Ergebnisse | Ja | Meistens | Monatlich: Seiten live, Rankings, Anfragen |
+## Was die Modelle kosten und leisten
 
-## Was dein virtueller CMO macht
+| Modell | Typische Kosten | Strategie | Umsetzung | Passt zu |
+|---|---|---|---|---|
+| Virtueller oder Fractional CMO | Oft ab 3.000 € im Monat | Ja, einige Tage im Monat | Braucht dein Team oder Dienstleister | Firmen mit Marketingpersonal ohne Leitung |
+| Interim-Marketingleiter | Tagessätze auf Führungsniveau, Vollzeit über Monate | Ja, intensiv | Führt ein bestehendes Team | Vakanz, Relaunch, Umbau |
+| CMO as a Service | Paketpreis, sehr unterschiedlich | Ja, oft nach Schema | Teilweise enthalten | Firmen, die einen festen Umfang wollen |
+| Agentur | Retainer von 2.000 bis 4.500 € im Monat | Begrenzt auf eigene Leistungen | Ja, im Rahmen des Vertrags | Klare Aufgaben wie Anzeigen oder Website |
+| KI-basierter virtueller CMO (GetMarketing) | 249 € im Monat pro Domain | Ja, aus Suchdaten | Ja, im selben System | 5 bis 50 Mitarbeitende ohne Marketingteam |
 
-- **Diagnose:** Sichtbarkeit im Zeitverlauf, Verluste nach Relaunches, wie viel deines Traffics nur über die Marke kommt und welche Kaufsuchen deine Wettbewerber gewinnen.
-- **Prioritäten:** ein klarer Maßnahmenplan. Zuerst Fixes, dann neue Seiten, jeweils mit erwarteter Suchnachfrage.
-- **Fixes:** Weiterleitungen, Kategorieseiten, Titles, Dubletten, interne Links.
-- **Inhalte, die gefunden werden:** Kategorieseiten, Ratgeber und Seiten für KI-Antworten, nach Freigabe in deinem Shop oder CMS veröffentlicht.
-- **LinkedIn für die Geschäftsführung:** Entwürfe in deiner Stimme. Du postest sie selbst.
-- **Monitoring:** ein Alarm, wenn die Sichtbarkeit fällt, plus ein Monatsbericht in verständlicher Sprache.
+Die Kostenspalte erzählt nur die halbe Geschichte. Ein externer Marketingleiter zum Fractional-Satz aus der Tabelle kostet in zwölf Monaten 36.000 €, bevor eine einzige Seite geschrieben oder eine Weiterleitung korrigiert ist. Für ein Unternehmen ohne Marketingteam kauft dieses Budget einen Plan, und die Umsetzung bleibt offen.
 
-## Warum die KI wichtig ist, und wo nicht
+## Die ersten 90 Tage im Vergleich
 
-Die KI macht den Preis möglich: Arbeit, für die man früher einen Strategen, einen SEO-Spezialisten und einen Texter brauchte, läuft in einem System. Vertrauen solltest du aber aus einem anderen Grund, nämlich wegen der Methode: ein Ansatz, der mit der Diagnose beginnt und in über 55 Projekten verfeinert wurde, von Industrieunternehmen bis zu Onlineshops.
+Am schnellsten vergleichst du die Modelle, wenn du fragst, was nach drei Monaten tatsächlich existiert.
 
-Damit nichts generisch wird, startet jeder Beitrag mit deinen Onboarding-Antworten, deinen eigenen Unterlagen und echten Suchdaten. Du siehst alles, bevor es live geht, und kannst es freigeben, ändern oder ablehnen.
+**1. Virtueller oder Fractional CMO.** Der erste Monat geht in Gespräche, eine Marktanalyse und die Prüfung der bestehenden Kanäle. Im zweiten Monat entstehen Strategiepapier und Kanalplan. Im dritten Monat beginnt die Steuerung der Umsetzung. Das klappt gut, wenn es ein Team gibt, und gerät ins Stocken, wenn keines da ist.
 
-## Wer braucht einen virtuellen CMO?
+**2. Interim-Marketingleiter.** Weil die Person Vollzeit arbeitet, ist das Tempo hoch. Nach 90 Tagen gibt es meist ein neu aufgestelltes Team, einen Budgetplan und erste Kampagnen. Das Wissen geht mit der Person, wenn der Vertrag endet, und deshalb muss die Übergabe vom ersten Tag an mitgedacht werden.
 
-- Unternehmen mit 5 bis 50 Mitarbeitenden, in denen niemand fürs Marketing zuständig ist
-- Gründer, die Marketing immer auf „wenn es ruhiger wird“ verschieben
-- Firmen, die Agenturen oder Freelancer beauftragt haben und nicht sagen konnten, was es gebracht hat
-- Shops und B2B-Nischenunternehmen mit echtem Fachwissen und zu wenig Sichtbarkeit
+**3. Agentur.** Die Agentur startet mit ihrem Onboarding und ihrer Standardanalyse und liefert dann die vereinbarten Leistungen. Nach 90 Tagen hast du je nach Vertrag Anzeigen, Texte oder ein neues Design. Ob das die richtigen Prioritäten für dein Geschäft waren, beantwortet die Agentur selten von sich aus.
 
-Du willst eine Person, die das Ergebnis von Anfang bis Ende verantwortet? Unser Enterprise-Team arbeitet wie eine Boutique-Agentur auf demselben System und beginnt mit einer kostenlosen Diagnose.
+**4. KI-basierter virtueller CMO.** In der ersten Woche verbindet sich GetMarketing mit deiner Website und der Google Search Console und erstellt eine Diagnose mit echten Suchdaten: verlorene Rankings, Anteil der Besuche über den Markennamen und Suchanfragen mit Kaufabsicht, bei denen nur Wettbewerber auftauchen. Daraus folgt ein priorisierter Plan. Technische Fixes wie Weiterleitungen, Titles, Dubletten und interne Links gehen in den ersten Wochen live, danach neue Seiten und Ratgeber nach deiner Freigabe. Nach 90 Tagen hast du eine reparierte Website, veröffentlichte Seiten, LinkedIn-Entwürfe und die ersten Monatsberichte. Rankings und Anfragen bauen sich meist über drei bis sechs Monate auf.
 
-## Häufige Fragen zum virtuellen CMO
+## Welches Modell zu welcher Unternehmensphase passt
 
-**Was ist ein virtueller CMO?**
-Eine Marketingleitung, die remote statt in Vollzeit für dich arbeitet. Mit GetMarketing kommen Strategie und Umsetzung zusammen.
+**Junges Startup vor dem Product-Market-Fit.** Eine volle Marketingleitung kommt hier zu früh. Gründer profitieren mehr von einer klaren Diagnose, einigen Seiten für die entscheidenden Suchanfragen und einer regelmäßigen Präsenz auf LinkedIn. Wie das aussieht, zeigt die Seite [Lösungen für Startups](/de/loesungen/startups/).
 
-**Was ist der Unterschied zwischen einem virtuellen und einem Fractional CMO?**
-Die Begriffe überschneiden sich. Beide meinen erfahrene Marketingleitung ohne Festanstellung. Der eigentliche Unterschied ist, ob auch jemand die Arbeit macht, und bei GetMarketing ist das enthalten.
+**Kleines Unternehmen mit 5 bis 50 Mitarbeitenden ohne Marketingpersonal.** Eine menschliche Marketingleitung bräuchte ein Team, das es nicht gibt. Hier passt ein KI-basierter virtueller CMO, weil Strategie und Umsetzung aus einer Hand kommen. Die Entscheidungsebene beschreibt die Seite zum [KI-CMO](/ki-cmo/) genauer, die wöchentliche Arbeit dahinter die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/).
 
-**Was kostet ein virtueller CMO?**
-Menschliche Fractional CMOs kosten oft 3.000 € oder mehr im Monat, noch ohne Umsetzung. GetMarketing kostet 249 € im Monat pro Domain, alles inklusive.
+**Unternehmen mit Marketingteam, aber ohne Leitung.** Ein Fractional oder virtueller CMO bringt das fehlende Urteil ein und kann das Team anleiten. Die wiederkehrende Arbeit an der Sichtbarkeit kann trotzdem Software übernehmen.
 
-**Wann lohnt sich ein virtueller CMO?**
-Wenn Marketing Richtung und konsequente Umsetzung braucht, eine Festanstellung sich aber noch nicht rechnet.
+**Unternehmen im Umbruch.** Eine Vakanz, eine Fusion oder ein riskanter Relaunch sind der klassische Fall für einen Interim-Marketingleiter, der für eine feste Zeit in Vollzeit kommt und dann wieder geht.
 
-## Starte mit der Diagnose
+## So wählst du zwischen den Modellen
 
-Sieh in wenigen Minuten, was deine Website Sichtbarkeit kostet. [ Website kostenlos prüfen ]
+Drei Fragen entscheiden die meisten Fälle. Frag zuerst, wer die Arbeit macht, sobald die Strategie steht. Lautet die Antwort niemand, wird ein reines Beratungsmodell wenig verändern. Frag dann, was der Anbieter dir nach 90 Tagen zeigen wird, in Seiten, Fixes und Zahlen. Frag schließlich, was mit der Arbeit passiert, wenn du aufhörst. Bei GetMarketing kündigst du monatlich, und die Inhalte bleiben nach der Kündigung online.
+
+Wenn du grundsätzlich überlegst, dein Marketing an Externe abzugeben, hilft der Leitfaden [Marketing auslagern](/marketing-auslagern/) bei der Frage, was intern bleiben sollte und wie eine Übergabe funktioniert. Wie ein Softwareunternehmen diese Entscheidung umgesetzt hat, zeigt die [Referenz B2B-Software](/de/referenzen/b2b-software/).
+
+GetMarketing kostet 249 € im Monat pro Domain oder 2.490 € im Jahr mit zwei Gratismonaten, das Onboarding ist im ersten Monat enthalten. Wenn du eine feste Person willst, die das Ergebnis verantwortet, arbeitet Enterprise auf demselben System und beginnt mit einer kostenlosen Diagnose.
+
+## Häufige Fragen
+
+**Was unterscheidet einen virtuellen CMO von einem Fractional CMO?**
+Die Begriffe überschneiden sich. Beim virtuellen CMO steht die Arbeit aus der Ferne im Vordergrund, beim Fractional CMO der feste Zeitanteil. Beide bringen erfahrene Führung ohne Festanstellung, und die Umsetzung ist bei beiden meist nicht enthalten.
+
+**Wann ist ein Interim-Marketingleiter die bessere Wahl?**
+Wenn du für eine begrenzte Zeit eine Führung in Vollzeit brauchst, etwa für eine Vakanz oder einen Relaunch mit bestehendem Team. Für laufende Richtung in einem kleinen Unternehmen passt meist ein Teilzeit- oder KI-basiertes Modell besser.
+
+**Funktioniert ein externer Marketingleiter ohne eigenes Marketingteam?**
+Ein menschlicher externer Marketingleiter braucht jemanden, der den Plan umsetzt. Ohne Team kommen also Kosten für Agentur oder Freelancer dazu. Ein KI-basierter virtueller CMO wie GetMarketing erledigt die Umsetzung selbst und braucht nur deine Freigabe.
+
+**Was solltest du nach den ersten 90 Tagen sehen?**
+Mindestens eine Diagnose mit echten Daten, einen priorisierten Plan und sichtbare erste Arbeit. Bei GetMarketing sind das in diesem Zeitraum technische Fixes, veröffentlichte Seiten und die ersten Monatsberichte.
+
+**Ist CMO as a Service dasselbe wie ein virtueller CMO?**
+Meist ist es eine paketierte Form davon. Prüfe, ob die genannte Person selbst arbeitet oder ein Team dahinter, und welche Leistungen der Preis abdeckt.
+
+## Vergleich es mit deinen eigenen Daten
+
+[ Website kostenlos prüfen ]

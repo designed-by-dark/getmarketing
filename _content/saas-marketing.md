@@ -1,7 +1,7 @@
 TITLE: SaaS-Marketing: Seiten, Funnel und Kennzahlen | GetMarketing
 DESCRIPTION: SaaS-Marketing erklärt: Anwendungsfall-, Vergleichs- und Integrationsseiten, Trial- und Demo-Funnel, CAC und Payback und wie dein SaaS in KI-Antworten landet.
 
-# SaaS-Marketing: Seiten, Funnel und Kennzahlen, die zahlende Nutzer bringen
+# SaaS-Marketing: Seiten, Funnel und Kennzahlen für zahlende Nutzer
 
 SaaS-Marketing folgt eigenen Regeln, weil Käufer Tools selbst vergleichen und oft erst eine KI nach einer Shortlist fragen. Dieser Leitfaden richtet sich an Gründer und kleine Teams in B2B-Softwarefirmen. Du erfährst, welche Seiten eine SaaS-Website braucht, wie sie mit Trial oder Demo zusammenhängen, welche Kennzahlen zählen und wie dein Produkt in KI-Antworten genannt wird.
 

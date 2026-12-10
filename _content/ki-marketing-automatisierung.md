@@ -1,7 +1,7 @@
 TITLE: KI-Marketing-Automatisierung: Agenten-Workflows mit Freigabe
 DESCRIPTION: KI-Marketing-Automatisierung mit Agenten: Monitoring, Content-Produktion, interne Links, Berichte und Alarme laufen selbst. Live geht nur, was du freigibst.
 
-# KI-Marketing-Automatisierung: Workflows, die Agenten erledigen und du freigibst
+# KI-Marketing-Automatisierung: Agenten erledigen, du gibst frei
 
 Bei der KI-Marketing-Automatisierung übernehmen KI-Agenten die wiederkehrende Arbeit hinter deiner Sichtbarkeit bei Google, in KI-Antworten und auf LinkedIn. Die Seite richtet sich an Unternehmen ohne eigene Marketingabteilung, die diese Arbeit trotzdem jede Woche erledigt haben wollen. Du erfährst, welche Workflows selbstständig laufen, wie die Freigabe funktioniert und wie GetMarketing das umsetzt.
 

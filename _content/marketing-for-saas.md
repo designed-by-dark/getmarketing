@@ -1,7 +1,7 @@
 TITLE: Marketing for SaaS: Pages, Funnel and Metrics | GetMarketing
 DESCRIPTION: Marketing for SaaS explained: use-case, comparison and integration pages, the trial and demo funnel, CAC and payback, and how to get cited in AI answers.
 
-# Marketing for SaaS: the pages, funnel and metrics that bring paying users
+# Marketing for SaaS: pages, funnel and metrics for paying users
 
 Marketing for SaaS follows its own rules, because buyers compare tools on their own and often ask an AI assistant for a shortlist before they visit any website. This guide is for founders and small teams at B2B software companies. It explains which pages a SaaS site needs, how the trial or demo funnel connects to them, which numbers to watch and how to get your product named in AI answers.
 

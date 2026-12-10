@@ -1,66 +1,83 @@
-TITLE: Virtual CMO Powered by AI: Strategy and Execution
-DESCRIPTION: A virtual CMO that goes beyond advice: GetMarketing diagnoses your visibility, sets priorities, fixes what's broken and builds pages that bring enquiries.
+TITLE: Virtual CMO: Models, Costs, First 90 Days | GetMarketing
+DESCRIPTION: Virtual CMO, fractional CMO, interim CMO, agency or AI: what each model costs, what it delivers in the first 90 days and which company stage it suits.
 
-# Your virtual CMO, powered by AI, who also does the work
+# Virtual CMO: five ways to get marketing leadership part-time
 
-Most virtual CMOs hand you a roadmap and leave. GetMarketing gives you the CMO's judgement and the team's execution in one system. It diagnoses your website, decides what matters, fixes it and builds the pages and posts that get you found on Google, in AI answers and on LinkedIn. You approve.
+A virtual CMO gives a company senior marketing leadership without a permanent executive on the payroll. The term covers several models that work very differently: virtual and fractional CMOs, interim CMOs, agencies and AI-based virtual CMOs. This page compares what each costs, what it delivers in the first 90 days and which company stage it fits.
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 
-## What is a virtual CMO?
+## What a virtual CMO is, and how the terms overlap
 
-A virtual CMO (vCMO) is a senior marketing leader who works for you remotely instead of as a full-time executive. Typically they set strategy and direction, then rely on your team, or on agencies, to execute.
+A virtual CMO is an experienced marketing leader who works for you remotely and part of the time. In practice the label overlaps with several others, and providers use them loosely.
 
-That last step is where most small companies get stuck. There is no team. The roadmap sits in a folder, and nothing happens. GetMarketing closes that gap. Strategy and execution live in the same system, so the plan turns into published pages instead of slides.
+- **Virtual CMO.** The emphasis is on remote work. One senior person sets strategy and steers your team or your suppliers, often across several clients at once.
+- **Fractional CMO.** The emphasis is on a fixed share of time, such as two days a week. The scope is usually leadership plus some hands-on work.
+- **Interim CMO.** A senior person who works full-time for a limited period, typically to bridge a vacancy, lead a relaunch or enter a new market.
+- **CMO as a service.** A package sold by consultancies, often with a team behind the named lead and a fixed set of deliverables.
+- **AI-based virtual CMO.** Software that makes the strategic decisions from your data and carries out the work through AI agents, with a human approving each step.
 
-## Virtual CMO vs fractional CMO vs full-time CMO
+Strictly speaking, an agency falls outside the CMO models. Many small companies still hire one in the hope that it will also set direction, so it belongs in this comparison.
 
-| | Full-time CMO | Fractional / virtual CMO | GetMarketing |
-|---|---|---|---|
-| Strategy | Yes | Yes, a few hours a week | Yes, from your real data |
-| Execution | Through a team | You need a team or an agency | Included |
-| Technical SEO fixes | Delegated | Delegated | Included |
-| Cost | Six-figure salary | Often €3,000+/month | €249/month per domain |
-| Reporting on results | Yes | Usually | Monthly: live pages, rankings, enquiries |
+## What each model costs and delivers
 
-## What your virtual CMO does
+| Model | Typical cost | Strategy | Execution | Best fit |
+|---|---|---|---|---|
+| Virtual or fractional CMO | Often from €3,000 a month | Yes, a few days a month | Needs your team or suppliers | Companies with some marketing staff who lack a leader |
+| Interim CMO | Senior day rates, full-time for months | Yes, intensive | Leads an existing team | Vacancy, relaunch, restructuring |
+| CMO as a service | Package price, varies widely | Yes, often template-based | Partly included | Companies that want a fixed scope |
+| Agency | Retainers of €2,000 to €4,500 a month | Limited to its own services | Yes, within the contract | Clear tasks such as ads or a website |
+| AI-based virtual CMO (GetMarketing) | €249 per month per domain | Yes, from search data | Yes, in the same system | 5 to 50 employees without a marketing team |
 
-- **Diagnosis:** visibility over time, losses after relaunches, how much of your traffic is only your brand, and which buying searches your competitors win.
-- **Priorities:** a clear action plan. Fixes first, then new pages, each with expected search demand.
-- **Fixes:** redirects, category pages, titles, duplicates, internal links.
-- **Content that gets found:** category pages, guides and pages built for AI answers, published in your shop or CMS after approval.
-- **LinkedIn for management:** drafts in your voice. You post them yourself.
-- **Monitoring:** an alert when visibility drops, plus a monthly report in business language.
+The cost column only tells half the story. A human virtual CMO at the fractional rate above costs €36,000 over twelve months before anyone writes a page or fixes a redirect. For a company without a marketing team, that budget buys a plan and leaves the execution open.
 
-## Why the AI part matters, and where it doesn't
+## The first 90 days in each model
 
-AI makes the price possible: work that used to need a strategist, an SEO specialist and a writer runs in one system. It is not why you would trust it. The method is: a diagnosis-first approach refined over more than 55 projects, from industrial companies to online shops.
+The quickest way to compare CMO models is to ask what exists after three months.
 
-To keep output from turning generic, every piece starts from your onboarding answers, your own materials and real search data. You see everything before it goes live and can approve, edit or reject it.
+**1. Virtual or fractional CMO.** The first month goes into interviews, a market review and an audit of existing channels. Month two produces a strategy document and a channel plan. In month three the CMO starts steering execution, which works well if there is a team to steer and stalls if there is none.
 
-## Who needs a virtual CMO?
+**2. Interim CMO.** Because the person works full-time, the pace is high. After 90 days you usually have a reorganised team, a budget plan and the first campaigns. The knowledge leaves with the person when the contract ends, so the handover needs planning from day one.
 
-- Companies with 5 to 50 employees and no one responsible for marketing
-- Founders who keep pushing marketing to "when things calm down"
-- Businesses that hired agencies or freelancers and couldn't tell what it brought
-- Shops and B2B niche companies with real expertise and too little visibility
+**3. Agency.** The agency starts with onboarding and its standard audit, then delivers the services in the contract. After 90 days you have ads, content or a new design, depending on the scope. Whether these were the right priorities for your business is a question the agency rarely answers on its own.
 
-Want a person who owns the result end to end? Our Enterprise team works like a boutique agency on the same system and starts with a free diagnosis.
+**4. AI-based virtual CMO.** In week one GetMarketing connects to your website and Google Search Console and produces a diagnosis with real search data: lost rankings, the share of brand-name traffic and buying-intent searches that only competitors win. A prioritised plan follows. Technical fixes such as redirects, titles, duplicates and internal links go live in the first weeks, followed by new pages and guides you approve. After 90 days you have a repaired site, published pages, LinkedIn drafts and the first monthly reports. Rankings and enquiries usually build over three to six months.
 
-## Virtual CMO FAQs
+## Which model fits which company stage
 
-**What is a virtual CMO?**
-A marketing leader who works for you remotely instead of full-time. With GetMarketing, strategy and execution come together.
+**Early startup before product-market fit.** A full CMO is premature at this stage. Founders gain more from a clear diagnosis, a handful of pages for the searches that matter and steady LinkedIn presence. The [startup use case](/use-cases/startups/) shows how that looks in practice.
 
-**What is the difference between a virtual and a fractional CMO?**
-The terms overlap. Both mean senior marketing leadership without a full-time hire. The real difference is whether someone also does the work, and with GetMarketing that is included.
+**Small company with 5 to 50 employees and no marketing staff.** A human leader would need a team that does not exist. An AI-based virtual CMO fits here, because strategy and execution come from one source. The decision layer is explained in more depth on the [AI CMO](/ai-cmo/) page, and the weekly work behind it on the [AI marketing manager](/ai-marketing-manager/) page.
 
-**How much does a virtual CMO cost?**
-Human fractional CMOs often cost €3,000 or more a month before execution. GetMarketing costs €249 per month per domain, everything included.
+**Company with a marketing team but no leader.** A fractional or virtual CMO adds the missing judgement and can coach the team. Software can still take over the repetitive visibility work.
 
-**When does a virtual CMO make sense?**
-When marketing needs direction and consistent execution, but a full-time hire isn't justified yet.
+**Company in transition.** A vacancy, a merger or a relaunch with real risk is the classic case for an interim CMO who works full-time and leaves after a defined period.
 
-## Start with the diagnosis
+## How to choose between the models
 
-See in minutes what is costing your website visibility. [ Check my website for free ]
+Three questions decide most cases. First, ask who will do the work once the strategy exists. If the answer is nobody, a pure advisory model will not change much. Second, ask what the provider will show you after 90 days, in pages, fixes and numbers. Third, ask what happens to the work when you stop. With GetMarketing you can cancel monthly and the content stays online after cancelling.
+
+If you are also deciding whether to hand marketing to an outside provider at all, the guide to [done-for-you marketing](/done-for-you-marketing/) covers what to keep in-house and how a handover works. For a software company that went through this decision, see the [B2B software case study](/case-studies/b2b-software/).
+
+GetMarketing costs €249 per month per domain or €2,490 a year with two months free, with onboarding included in the first month. If you want a dedicated person who owns the result, Enterprise works on the same system and starts with a free diagnosis.
+
+## Frequently asked questions
+
+**What is the difference between a virtual CMO and a fractional CMO?**
+The terms overlap. A virtual CMO stresses remote work, a fractional CMO stresses a fixed share of time. Both give you senior leadership without a full-time contract, and neither usually includes the execution.
+
+**When is an interim CMO the better choice than a virtual CMO?**
+When you need full-time leadership for a limited period, for example to fill a vacancy or steer a relaunch with an existing team. For ongoing direction in a small company, a part-time or AI-based model is usually the better fit.
+
+**Does a remote CMO need an in-house marketing team?**
+A human in this role needs someone to carry out the plan, so without a team you add agency or freelancer costs. An AI-based virtual CMO such as GetMarketing includes the execution and needs only your approval.
+
+**What should you expect to see after the first 90 days?**
+At minimum a diagnosis based on real data, a prioritised plan and visible first work. With GetMarketing that means technical fixes, published pages and the first monthly reports within that period.
+
+**Is CMO as a service the same as a virtual CMO?**
+Mostly it is a packaged version of it. Check whether the named lead does the work or a team behind them, and which deliverables the price covers.
+
+## Compare it with your own data
+
+[ Check my website for free ]

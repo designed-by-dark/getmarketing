@@ -1,7 +1,7 @@
 TITLE: Marketing auslagern: was abgeben, was behalten | GetMarketing
 DESCRIPTION: Marketing auslagern mit Plan: welche Aufgaben du abgibst, was im Haus bleibt, wie die Übergabe läuft und wie du Risiken begrenzt. Mit Checkliste zum Vertrag.
 
-# Marketing auslagern: was du abgibst, was du behältst und wie die Übergabe gelingt
+# Marketing auslagern: was du abgibst und wie die Übergabe gelingt
 
 Marketing auslagern heißt, dass ein externer Partner die Arbeit macht und du die Entscheidungen behältst. Dieser Leitfaden richtet sich an Geschäftsführer und Inhaber, die ihr Marketing zum ersten Mal extern vergeben wollen. Du erfährst, welche Aufgaben sich eignen, wie die Übergabe abläuft, welche Risiken es gibt und was du vor der Unterschrift prüfen solltest.
 

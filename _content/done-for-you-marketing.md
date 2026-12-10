@@ -1,7 +1,7 @@
 TITLE: Done-for-You Marketing: What to Outsource | GetMarketing
 DESCRIPTION: Done-for-you marketing explained: which tasks to outsource, what to keep in-house, how the handover works and how to limit the risks. Checklist included.
 
-# Done-for-you marketing: what to outsource, what to keep and how to hand over
+# Done-for-you marketing: what to outsource and how to hand over
 
 Done-for-you marketing means another party runs your marketing work while you keep the decisions. This guide is for owners and managing directors who are about to outsource marketing for the first time. It covers which tasks to hand over, how the handover works, which risks come with it and what to check before you sign.
 

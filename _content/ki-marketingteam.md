@@ -1,7 +1,7 @@
 TITLE: KI-Marketingteam: sechs Agenten, eine Freigabe | GetMarketing
 DESCRIPTION: So ist ein KI-Marketingteam aufgebaut: sechs spezialisierte Agenten geben Arbeit weiter, du gibst frei, bevor etwas live geht. Rollen, Übergaben, Kosten.
 
-# KI-Marketingteam: sechs spezialisierte Agenten und du als letzte Instanz
+# KI-Marketingteam: sechs Fach-Agenten und du als letzte Instanz
 
 Ein KI-Marketingteam gibt kleinen und mittleren Unternehmen die Rollen einer Marketingabteilung, ohne dass du jede Stelle besetzen musst. Hier siehst du, wie das Team aufgebaut ist, wie eine Aufgabe von Agent zu Agent wandert und an welchen Stellen du entscheidest. Am Ende steht der Vergleich mit einem Team aus eigenen Leuten.
 

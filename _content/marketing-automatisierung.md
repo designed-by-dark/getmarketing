@@ -1,7 +1,7 @@
 TITLE: Marketing-Automatisierung: Funktionsweise, Beispiele, KPIs
 DESCRIPTION: Marketing-Automatisierung erklärt: Trigger, Segmente, Workflows, Lead Scoring und E-Mail, dazu Beispiele, KPIs, Tool-Arten und wann es für dich zu früh ist.
 
-# Marketing-Automatisierung: Funktionsweise, Beispiele und der richtige Zeitpunkt
+# Marketing-Automatisierung: Funktionsweise, Beispiele, Zeitpunkt
 
 Marketing-Automatisierung ist Software, die automatisch eine passende Nachricht verschickt oder eine Aufgabe anlegt, sobald ein Kontakt etwas Bestimmtes tut. Dieser Ratgeber richtet sich an kleine und mittlere Unternehmen, die die Bausteine verstehen, Beispiele sehen, die richtigen KPIs wählen und entscheiden wollen, ob sich der Aufbau schon lohnt.
 
