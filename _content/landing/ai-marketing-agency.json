@@ -1,0 +1,246 @@
+{
+ "keyword": "AI marketing agency",
+ "title": "AI Marketing Agency: Finished Work You Approve | GetMarketing",
+ "description": "An AI marketing agency on subscription: software researches and writes your web pages and LinkedIn posts and publishes pages once you approve. Cancel monthly.",
+ "hero": {
+  "eyebrow": "Agency work on subscription",
+  "h1": "The AI marketing agency that delivers finished work",
+  "highlight": "delivers finished work",
+  "sub": "Software researches your market, writes pages for your website and posts for LinkedIn, and publishes the pages once you approve them. You review every piece in one dashboard, whenever it suits you.",
+  "cta": "Check my website for free",
+  "note": "The agency method from more than 55 client projects, run in software.",
+  "shot": "home"
+ },
+ "features": {
+  "eyebrow": "An agency's work, done in software",
+  "h2": "What your AI marketing agency delivers each month",
+  "sub": "Five things you would expect from a good agency, each one visible in your dashboard.",
+  "items": [
+   {
+    "tab": "What you get monthly",
+    "title": "A content plan you can see in advance",
+    "text": "The calendar lists every page and post planned for the month. Each piece is tied to a real search term and its monthly searches, with an estimate of the clicks and enquiries it can bring.",
+    "points": [
+     "Pages and posts planned for the month",
+     "Each piece tied to a real keyword",
+     "Estimated clicks and enquiries per piece"
+    ],
+    "shot": "calendar"
+   },
+   {
+    "tab": "Approve without calls",
+    "title": "You approve drafts in the dashboard",
+    "text": "Drafts reach you in your language after a quality check. You add what only you know, such as prices and processes, then approve the draft or ask for changes.",
+    "points": [
+     "Quality check before you see a draft",
+     "Approve, edit or request changes",
+     "Nothing goes live without your yes"
+    ],
+    "shot": "review"
+   },
+   {
+    "tab": "Fixes on your website",
+    "title": "Problems on your site get fixed first",
+    "text": "Before any new topics, the agents fix what costs you visibility today. That means missing pages, thin content, weak titles and broken redirects after a relaunch. Every change shows its status and can be undone.",
+    "points": [
+     "Titles, meta descriptions and redirects",
+     "New pages for services without one",
+     "Each change live, waiting or undone"
+    ],
+    "shot": "changes"
+   },
+   {
+    "tab": "What it brought",
+    "title": "See which pages bring enquiries",
+    "text": "The analytics view shows organic visitors, enquiries, average position and the pages that rank. A weekly report tells you what went live and what moved. If visibility drops, you get an alert.",
+    "points": [
+     "Visitors, enquiries and rankings together",
+     "Top pages with their enquiries",
+     "Alert when visibility drops"
+    ],
+    "shot": "analytics"
+   },
+   {
+    "tab": "Your plan, your call",
+    "title": "You stay in control of the plan",
+    "text": "A four-week plan gives each week one theme and one goal. After every week the Strategy Agent plans again from what worked. You can change the order or drop a topic before work starts.",
+    "points": [
+     "One theme and one goal per week",
+     "Re-planned every week from results",
+     "Change or reject before work starts"
+    ],
+    "shot": "plan"
+   }
+  ]
+ },
+ "fit": {
+  "h2": "When an AI marketing agency fits and when it doesn't",
+  "sub": "It works best when your customers look for companies like yours on Google, in an AI assistant or on LinkedIn.",
+  "yes_h": "It fits if",
+  "yes": [
+   "You need steady content and enquiries but can justify neither a full-time hire nor a large retainer.",
+   "You run a consultancy, a B2B service or a local professional service that buyers research before they get in touch.",
+   "You can spare a regular slot each week to review drafts. Check this honestly before you sign."
+  ],
+  "no_h": "It does not fit if",
+  "no": [
+   "You sell mainly through Instagram or marketplaces. Your own website then plays a small part in the sale.",
+   "Most of your revenue comes from paid ads. The subscription focuses on search, AI answers and LinkedIn.",
+   "You already employ a marketer. That person can use AI tools directly and keep the work in house."
+  ]
+ },
+ "steps": {
+  "h2": "Free analysis first, the subscription if it fits",
+  "items": [
+   {
+    "title": "Get the free analysis",
+    "text": "It shows missing pages, thin content and technical errors before you spend money. You can stop there and fix them yourself or with your web developer."
+   },
+   {
+    "title": "Set your baseline",
+    "text": "If you continue, connect Google Search Console and note last month's enquiries and impressions. Then approve the first plan."
+   },
+   {
+    "title": "Review drafts weekly",
+    "text": "Clear new drafts in your weekly slot. After three and six months, compare enquiries and impressions with your baseline."
+   }
+  ]
+ },
+ "checklist": {
+  "h2": "Three things to get in writing from any agency",
+  "sub": "Ask every AI marketing agency these questions before you sign, including us. The answers show quickly how much work stays with you.",
+  "items": [
+   {
+    "title": "What exactly does the fee include?",
+    "text": "Ask for a list of what you receive each month: plans, pages, posts, website fixes and reports. With GetMarketing all of these are part of the subscription, and onboarding is included in the first month."
+   },
+   {
+    "title": "Does content go live without extra work from you?",
+    "text": "Some providers send documents that you still have to format and upload. Ask who publishes and where. GetMarketing publishes approved pages to your website and prepares LinkedIn posts as drafts for you to post."
+   },
+   {
+    "title": "Who owns the pages if you stop paying?",
+    "text": "Pages, accounts and data should stay in your name. Ask in writing what happens after you cancel. With GetMarketing published content stays online and belongs to you."
+   }
+  ]
+ },
+ "compare": {
+  "h2": "AI agency, classic agency, marketing hire or AI tools yourself",
+  "sub": "Doing it yourself costs least in money, and a hire fits once there is full-time marketing work. Between those two, a subscription keeps the work going every month.",
+  "cols": [
+   "",
+   "AI agency on subscription (GetMarketing)",
+   "Classic agency",
+   "Marketing hire",
+   "AI tools yourself"
+  ],
+  "rows": [
+   [
+    "Cost",
+    "€249 per month per domain",
+    "Retainer, often €2,000 to €4,500 a month",
+    "Around €60,000 a year plus costs",
+    "About $20 a month for ChatGPT Plus, plus your hours"
+   ],
+   [
+    "Who creates the content",
+    "Software drafts, you approve",
+    "Agency staff",
+    "Your employee",
+    "You, with prompts and editing"
+   ],
+   [
+    "Your effort",
+    "A weekly slot for approvals",
+    "Briefings, calls and feedback rounds",
+    "Hiring and managing a person",
+    "Every hour of prompting and editing"
+   ],
+   [
+    "Published on your site",
+    "Yes, after your approval",
+    "Usually, by the agency",
+    "Yes, by your employee",
+    "Only if you do it yourself"
+   ],
+   [
+    "Commitment",
+    "Cancel monthly",
+    "Often a minimum term",
+    "Employment contract",
+    "Cancel any time"
+   ],
+   [
+    "Fits",
+    "Small companies that need steady content and enquiries",
+    "Larger budgets, campaigns and brand work",
+    "Companies with full-time marketing work",
+    "Owners with spare hours and writing skills"
+   ]
+  ]
+ },
+ "trend": {
+  "h2": "How marketing services are changing",
+  "text": "Most agencies still sell their time through monthly retainers, while many small companies try AI tools on their own. Buyers meanwhile get more of their answers from Google's AI summaries, ChatGPT and Perplexity before they visit a website. The work that pays off is steady: useful pages that answer what your buyers ask, published every month and measured by enquiries.",
+  "items": [
+   {
+    "value": "49%",
+    "text": "of agencies, the largest group in the survey, report an average monthly retainer of $1,000 to $5,000. 85% prefer to work on retainer.",
+    "source": "SparkToro, State of Digital Agencies 2025",
+    "source_url": "https://sparktoro.com/blog/where-agency-revenue-is-heading-fewer-big-retainers-more-mid-market-retainers-and-longer-engagements/"
+   },
+   {
+    "value": "8% vs 15%",
+    "text": "In browsing data from 900 US adults, people clicked a regular search result in 8% of visits when Google showed an AI summary and in 15% of visits without one.",
+    "source": "Pew Research Center, 2025",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+   }
+  ]
+ },
+ "cases": {
+  "h2": "Results from client projects built on the same method",
+  "items": [
+   "jewelry-online-shop",
+   "agency-lead-generation",
+   "special-machinery"
+  ]
+ },
+ "explainer": {
+  "h2": "What is an AI marketing agency?",
+  "paras": [
+   "An AI marketing agency has the same goal as any agency: the right people find you and get in touch. Software does most of the research and writing that staff used to do by hand, and a person decides what goes live.",
+   "A classic agency bills hours through a monthly retainer. You brief the team, sit in calls and wait for drafts. An AI agency on subscription delivers finished work that software creates and you approve. That changes the cost and how much of your week goes into managing the work.",
+   "GetMarketing works this way for Google, AI answers and LinkedIn. The [AI CMO](/ai-cmo/) page explains how the strategy is set, and the [AI marketing manager](/ai-marketing-manager/) page shows the weekly work. If you are still deciding what to hand over at all, read the guide to [done-for-you marketing](/done-for-you-marketing/)."
+  ]
+ },
+ "faq": [
+  {
+   "q": "How is this different from a classic agency?",
+   "a": "A classic agency bills hours, and you spend time on briefings, calls and feedback rounds. Here software does the research, the drafts and the publishing. You review each piece in the dashboard whenever it suits you and pay a fixed monthly subscription."
+  },
+  {
+   "q": "What does an AI marketing agency cost?",
+   "a": "GetMarketing costs €249 per month per domain, or €2,490 a year with two months free. Onboarding is part of the first month and you can cancel monthly. The table above shows what a classic retainer usually costs. Details are on the [pricing](/pricing/) page."
+  },
+  {
+   "q": "Who owns the content if I cancel?",
+   "a": "You do. Pages are published on your own domain and stay online after you cancel. Your website and your Search Console account remain in your name the whole time."
+  },
+  {
+   "q": "Is AI content generic, and does Google penalise it?",
+   "a": "AI content reads as generic when a model writes without data about your market and nobody reviews it. Here every draft starts from real search data, and you add details only you know. Before you choose any provider, ask for sample pages and check whether they contain details specific to that company. Google rewards helpful content whoever wrote it. More in [does Google penalise AI content](/does-google-penalize-ai-content/)."
+  },
+  {
+   "q": "Is a real person involved?",
+   "a": "Yes, at two points. You approve every piece before it goes live, and with [Enterprise](/enterprise/) a dedicated person works for you on the same system. Enterprise starts with a free diagnosis of your website."
+  },
+  {
+   "q": "We are an agency. Can we use it for our clients?",
+   "a": "Yes. Agencies and consultants use GetMarketing white-label and run it for their clients under their own name. The [partner programme](/partners/) explains how it works."
+  },
+  {
+   "q": "How soon will I see results?",
+   "a": "Rankings and enquiries usually take three to six months. Before you start, note your monthly enquiries and Search Console impressions, and ask new customers how they found you. Compare after three and six months. A provider who promises results within a few weeks is guessing."
+  }
+ ]
+}
