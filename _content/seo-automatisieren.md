@@ -1,71 +1,97 @@
-TITLE: SEO automatisieren: von der Diagnose zur Live-Seite
-DESCRIPTION: SEO richtig automatisieren: GetMarketing findet, was deine Website Rankings kostet, behebt es, baut rankende Seiten und warnt bei Sichtbarkeitsverlust.
+TITLE: SEO automatisieren: Aufgaben, Grenzen und Stufenplan
+DESCRIPTION: SEO automatisieren, Aufgabe für Aufgabe: was sicher allein läuft, was du selbst entscheiden musst, welche Risiken drohen und ein Plan in sieben Schritten.
 
-# SEO automatisieren, von der Diagnose bis zur Live-Seite
+# SEO automatisieren: welche Aufgaben Software übernehmen kann
 
-SEO-Automatisierung heißt meistens, mehr Content zu produzieren. Die meisten Websites verlieren Rankings aber nicht wegen zu wenig Content. Sie verlieren sie wegen Weiterleitungen, die beim Relaunch kaputtgegangen sind, Filter-URLs statt Kategorieseiten oder Titles, die nicht sagen, was das Produkt ist. GetMarketing automatisiert SEO in der Reihenfolge, die funktioniert: diagnostizieren, beheben, dann bauen. Du gibst frei.
+Wer SEO automatisieren will, muss vor allem wissen, welche Aufgaben ohne Risiko für die Rankings allein laufen dürfen. Dieser Ratgeber geht die Arbeit Aufgabe für Aufgabe durch, zeigt die Grenzen der Automatisierung und endet mit einem Stufenplan für den Einstieg. Er ist für kleine Teams geschrieben, die SEO neben dem Tagesgeschäft machen.
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
-## Was es heißt, SEO zu automatisieren
+## Was SEO-Automatisierung bedeutet
 
-SEO zu automatisieren heißt, die wiederholbaren Teile der Suchmaschinenoptimierung einer Software zu überlassen: Daten sammeln, Probleme finden, priorisieren, Seiten produzieren und berichten. Du triffst die Entscheidungen, für die es dein Wissen über das Geschäft braucht.
+Bei der SEO-Automatisierung erledigt Software eine wiederkehrende Aufgabe nach Zeitplan oder Auslöser und liefert ein festgelegtes Ergebnis. Dabei gibt es drei Stufen. Auf der ersten Stufe beobachtet die Software und meldet sich bei Auffälligkeiten. Auf der zweiten bereitet sie Arbeit vor, etwa eine Liste von Weiterleitungen oder ein Briefing, und wartet auf deine Freigabe. Auf der dritten setzt sie die Änderung selbst auf der Website um.
 
-Gute SEO-Automatisierung veröffentlicht nicht Hunderte dünne Seiten. Google wertet massenhaft erzeugten Content als Spam („Scaled Content Abuse“), und das schadet der ganzen Domain. Automatisierung soll dich bei den richtigen Dingen schneller machen, nicht lauter.
+Die meisten Pannen entstehen, wenn eine Aufgabe auf der falschen Stufe läuft. Ein Ranking-Alarm darf vollständig automatisch laufen. Das Löschen von Seiten gehört höchstens auf die zweite Stufe. Lege deshalb für jede Aufgabe die Stufe fest, bevor du Tools auswählst.
 
-## Wie GetMarketing SEO automatisiert
+## Diese SEO-Aufgaben kannst du sicher automatisieren
 
-**1. Wir holen die Daten.** Deine Search Console plus Suchvolumen und Rankings aus SISTRIX, Semrush und DataForSEO.
+Gut geeignet sind Aufgaben, die oft anfallen, festen Regeln folgen und sich leicht prüfen lassen.
 
-**2. Wir diagnostizieren.** Wo und wann die Sichtbarkeit gefallen ist. Wie viel Traffic nur über deine Marke kommt. Welche Seiten miteinander konkurrieren und welche Kaufsuchen auf deiner Website niemand beantwortet.
+- **Monitoring.** Rankings, Klicks und indexierte Seiten werden täglich geprüft. Fällt ein Wert unter eine Schwelle, die du festlegst, kommt ein Alarm.
+- **Technische Prüfung.** Ein wöchentlicher Crawl findet kaputte Links, Weiterleitungsketten, fehlende Titles, Dubletten und langsame Vorlagen. Welche Funde zuerst behoben werden, entscheidet ein Mensch.
+- **Weiterleitungen.** Nach einem Relaunch ordnet Software alte und neue URLs anhand von Pfad und Inhalt einander zu. Geprüft werden nur die unsicheren Fälle.
+- **Interne Links.** Software findet Seiten, die ein Thema erwähnen und nicht auf die passende Seite verlinken. Sie schlägt Links mit Ankertext vor, die du gesammelt freigibst.
+- **Briefings.** Aus Suchdaten und den Seiten, die heute ranken, entsteht ein Briefing mit Zielbegriff, Fragen und Gliederung. Fachwissen aus deinem Unternehmen ergänzt eine Person.
+- **Reporting.** Der Monatsbericht zeigt Änderungen, Rankings und Anfragen. Ihn von Hand zu bauen kostet Stunden, die du besser in Entscheidungen steckst.
 
-**3. Wir beheben die Struktur.** Weiterleitungen, Kategorieseiten statt Filter-URLs, Titles und H1 mit Produktart, Dubletten und interne Links.
+## Vorher und nachher: ein unbemerktes Noindex
 
-**4. Wir priorisieren.** Jede neue Seite bekommt einen Zielbegriff, erwartete Suchen und eine Priorität, sortiert nach Wirkung statt nach Suchvolumen.
+Ein Beispiel zeigt, warum Monitoring der beste Einstieg ist. Ein Onlineshop spielt ein Update seines Shopsystems ein. Dabei setzt eine geänderte Vorlage alle Kategorieseiten auf „noindex“. Im Frontend sieht alles normal aus.
 
-**5. Wir bauen die Seiten.** Kategorieseiten, Ratgeber und Seiten, die in KI-Antworten zitiert werden, verglichen mit den Seiten, die aktuell ranken.
+Ohne Automatisierung fällt der Fehler erst im nächsten Monatsrückblick auf. Bis dahin sind fünf Wochen vergangen, und Google hat die Kategorieseiten aus dem Index genommen. Bis sie wieder ranken, dauert es oft weitere Wochen.
 
-**6. Du gibst frei, es geht live.** Freigegebene Seiten werden in deinem Shop oder CMS veröffentlicht.
+Mit automatischem Monitoring meldet sich der Alarm nach zwei Tagen, weil die Zahl der indexierten Seiten sinkt. Die Vorlage wird am selben Tag korrigiert, und der Schaden bleibt klein. Dafür reichte die erste Stufe der Automatisierung: beobachten und melden.
 
-**7. Wir behalten es im Blick.** Fällt deine Sichtbarkeit, bekommst du einen Alarm. Jeden Monat siehst du, was live ging, was rankt und welche Anfragen kamen.
+## Wo menschliches Urteil gefragt ist
 
-## Was du automatisieren kannst, und was nicht
+Manche Entscheidungen brauchen Wissen, das in keinem Datensatz steckt.
 
-| Automatisieren | Beim Menschen lassen |
+| Aufgabe | Warum ein Mensch entscheidet |
 |---|---|
-| Keyword-Recherche und Clustering | Welche Angebote du pushen willst |
-| Technische Prüfung und Fix-Vorschläge | Freigabe von Änderungen an deiner Website |
-| Entwürfe für Seiten und Ratgeber | Fakten, die nur du kennst (Preise, Referenzen) |
-| Veröffentlichung und Indexierung | Backlinks und PR (lassen sich nicht gut automatisieren) |
-| Monitoring und Reporting | Die letzte Freigabe |
+| Welche Angebote du in den Vordergrund stellst | Hängt an Marge, Kapazität und Strategie |
+| Fakten, Preise und Referenzen | Nur dein Unternehmen kennt sie sicher |
+| Fachmeinung und Tonalität | Leser und Google honorieren echte Erfahrung |
+| Seiten löschen oder zusammenlegen | Fehler kosten Rankings, die Jahre gebraucht haben |
+| Backlinks und Presse | Sie entstehen über Beziehungen zu Menschen |
+| Letzte Freigabe vor der Veröffentlichung | Dein Name steht auf jeder Seite |
 
-## Du behältst die Kontrolle
+Vorbereiten kann Software all das. Sie kann Kandidaten für eine Zusammenlegung auflisten oder Fragen für ein Experteninterview entwerfen. Die Entscheidung selbst triffst du.
 
-Jede Seite entsteht aus echten Suchdaten, deinen Onboarding-Antworten und deinen eigenen Unterlagen. Bevor etwas veröffentlicht wird, siehst du es und entscheidest: freigeben, ändern oder ablehnen. Nichts geht ohne dich live.
+## Die Risiken zu viel Automatisierung
 
-## Echte Ergebnisse aus der Methode
+Das größte Risiko ist Masse. Seiten, die vor allem für Rankings in großer Zahl erzeugt werden, stuft Google als „Scaled Content Abuse“ ein. Das kann die ganze Domain treffen. Wie Google die Grenze zieht, erklärt unser Beitrag dazu, ob [Google KI-Content bestraft](/bestraft-google-ki-content/).
 
-- Ein Schmuck-Onlineshop: 54.376 rankende Keywords und 383.000 organische Besucher im Monat, ohne Werbebudget
-- Sondermaschinenbau: +96 % Sichtbarkeit laut SISTRIX und das wichtigste Produkt-Keyword auf Platz 1, durch technische SEO und überarbeitete Produktseiten
-- B2B-Software: mehrere Zielbegriffe auf Platz 1 in einer technischen Nische, mit 360.000 Impressionen
+Auch kleinere Fehler summieren sich. Automatische interne Links machen aus jedem Absatz ein Linknest. Automatische Weiterleitungen schicken hunderte URLs auf die Startseite, und Google wertet das oft als Soft-404. Zu viele Alarme sorgen dafür, dass das Team keinen mehr ernst nimmt. Berichte, die nur Keywords zählen, verdecken sinkende Anfragen. All diese Fehler haben eine gemeinsame Ursache: Eine Aufgabe läuft eine Stufe höher, als sie sollte.
+
+## Stufenplan: SEO-Automatisierung in sieben Schritten
+
+**1. Ausgangslage festhalten.** Verbinde die Google Search Console und notiere Klicks, Impressionen, den Anteil der Markensuchen und deine stärksten Seiten.
+
+**2. Mit Monitoring beginnen.** Richte Alarme für sinkende Klicks, Rankings und indexierte Seiten ein. Diese Stufe birgt kein Risiko und sichert alles Weitere ab.
+
+**3. Den technischen Crawl planen.** Lass ihn wöchentlich laufen und bearbeite jedes Mal die fünf wichtigsten Funde.
+
+**4. Den Bericht automatisieren.** Änderungen, Rankings und Anfragen gehören jeden Monat in einen Bericht.
+
+**5. Vorbereitete Arbeit mit Freigabe ergänzen.** Weiterleitungen, Linkvorschläge und Briefings erstellt die Software, du gibst sie gesammelt frei.
+
+**6. Entwürfe zuletzt hinzunehmen.** Neue Seiten lässt du erst entwerfen, wenn die Stufen davor sauber laufen. Jede Angabe wird vor der Veröffentlichung geprüft.
+
+**7. Die Automatisierung monatlich prüfen.** Sieh dir die Fehler der Software an und verschiebe Aufgaben eine Stufe nach oben oder unten.
+
+## So automatisiert GetMarketing SEO für dich
+
+GetMarketing setzt diesen Plan als Dienst um. Die Agenten verbinden sich mit deiner Website und der Search Console. Sie analysieren verlorene Rankings, den Anteil der Markensuchen und die Kaufsuchen, die bisher nur Wettbewerber gewinnen. Dann beheben sie technische Fehler, bereiten neue Seiten und Inhalte für KI-Antworten vor und veröffentlichen nach deiner Freigabe in Shop oder CMS. Alarme und ein Monatsbericht gehören dazu. Wie Agenten auch andere wiederkehrende Abläufe übernehmen, beschreibt die Seite zur [KI-Marketing-Automatisierung](/ki-marketing-automatisierung/). Wenn du noch Software vergleichst, hilft dir der Ratgeber zum [KI-SEO-Tool](/ki-seo-tool/) bei der Auswahl.
+
+Der Preis liegt bei 249 € im Monat pro Domain, das Onboarding ist enthalten und du kannst monatlich kündigen. Eine eigene Marketingstelle für diese Arbeit kostet rund 60.000 € im Jahr. Mehr dazu auf der [Preisseite](/de/preise/). Ergebnisse brauchen meist drei bis sechs Monate. Was die Methode im Handel leisten kann, zeigt die [Referenz Schmuck-Onlineshop](/de/referenzen/schmuck-onlineshop/) mit 383.000 organischen Besuchern im Monat. Die Lösung für [Onlineshops](/de/loesungen/onlineshops/) beschreibt den typischen Ablauf.
 
 ## Häufige Fragen
 
-**Was ist SEO-Automatisierung?**
-Software übernimmt die wiederholbaren Teile von SEO (Daten, Diagnose, Priorisierung, Seitenproduktion, Monitoring), die Entscheidungen bleiben bei dir.
+**Womit sollte ich beim Automatisieren von SEO anfangen?**
+Mit Monitoring und Alarmen, danach mit dem wöchentlichen Crawl und dem Monatsbericht. Diese Aufgaben bergen kaum Risiko und schaffen Zeit für die Arbeit, die dich braucht.
 
-**Lässt sich SEO wirklich automatisieren?**
-Der Großteil der Arbeit ja. Backlinks und strategische Entscheidungen über dein Angebot brauchen weiterhin Menschen.
+**Welche SEO-Automatisierung ist für Onlineshops besonders wichtig?**
+Die Überwachung der indexierten Seiten und die Weiterleitungen nach Änderungen im Sortiment. Wenn Produkte auslaufen oder Kategorien umziehen, gehen dort am schnellsten Rankings verloren.
 
-**Rankt automatisch erstellter Content überhaupt?**
-Hilfreiche, spezifische Seiten ranken, egal wie sie geschrieben wurden. Massenhaft erzeugte, generische Seiten nicht. Deshalb beruht jede Seite auf echten Suchdaten und geht nur mit deiner Freigabe live.
+**Kann automatisierte Verlinkung schaden?**
+Ja, wenn Links ohne Prüfung und ohne Obergrenze pro Seite gesetzt werden. Mit gesammelter Freigabe und festen Regeln für Ankertexte bleibt sie sicher.
 
-**Was kostet es?**
-249 € im Monat pro Domain, alles inklusive.
+**Brauche ich Entwickler, um SEO zu automatisieren?**
+Für Monitoring, Crawls und Berichte nicht. Weiterleitungen und Änderungen an Vorlagen brauchen Zugriff auf CMS oder Shop. Das kann ein gemanagter Dienst mit deiner Freigabe übernehmen.
 
-**Wie lange dauert es?**
-Fixes können verlorene Sichtbarkeit innerhalb von Wochen zurückholen. Neue Rankings bauen sich meist über 3 bis 6 Monate auf.
+**Wann zeigt SEO-Automatisierung Wirkung?**
+Monitoring und technische Fixes wirken oft innerhalb weniger Wochen. Neue Rankings durch neue Seiten bauen sich meist über drei bis sechs Monate auf.
 
-## Starte mit dem, was dich Rankings kostet
+## Finde heraus, welche SEO-Aufgaben bei dir allein laufen können
 
 [ Website kostenlos prüfen ]
