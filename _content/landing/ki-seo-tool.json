@@ -206,11 +206,22 @@
   ]
  },
  "explainer": {
-  "h2": "Was ein KI-SEO-Tool macht",
-  "paras": [
-   "Ein KI-SEO-Tool nutzt Sprachmodelle und Suchdaten für Arbeit, die eine SEO-Fachkraft früher Stunden gekostet hat. Es gruppiert Keywords nach Suchabsicht, durchsucht eine Website nach Fehlern, entwirft Seiten und misst Rankings. Die meisten Produkte decken ein oder zwei dieser Aufgaben ab und geben dir die Ergebnisse. Bei SEO mit KI entscheiden die Daten hinter dem Modell über den größten Teil der Qualität. Ein Tool mit Zugriff auf deine Search Console sieht deine verlorenen Rankings und die Suchen, bei denen du knapp vor Seite eins stehst.",
-   "KI-SEO umfasst inzwischen auch KI-Antworten. Inhalte so aufzubereiten, dass ChatGPT, Perplexity und die Google AI Overviews sie zitieren, heißt GEO (Generative Engine Optimization) oder AEO (Answer Engine Optimization). Praktisch bedeutet das klare Seiten, die die Fragen deiner Kunden mit konkreten Fakten beantworten.",
-   "GetMarketing erledigt den ganzen Ablauf: Analyse, Prioritäten, Fixes, neue Seiten, Veröffentlichung nach deiner Freigabe und einen Bericht über Anfragen. Welche Schritte zuverlässig automatisch laufen können, erklärt der Ratgeber [SEO automatisieren](/seo-automatisieren/). Wie gute Texte mit KI entstehen, zeigt [KI-Blogartikel schreiben](/ki-blogartikel-schreiben/). Wenn du dein gesamtes Marketing abgeben willst, lies mehr über die [KI-Marketing-Agentur](/ki-marketing-agentur/)."
+  "h2": "Was ein KI-SEO-Tool macht, und was davon bei dir landet",
+  "em": "was davon bei dir landet",
+  "lead": "Ein KI-SEO-Tool nutzt Sprachmodelle und deine Suchdaten für Arbeit, die eine SEO-Fachkraft früher Stunden gekostet hat. Die meisten Produkte decken ein oder zwei Aufgaben ab und geben dir die Ergebnisse als Liste. GetMarketing erledigt den ganzen Ablauf bis zur veröffentlichten Seite.",
+  "items": [
+   {
+    "title": "Daten vor Modell",
+    "text": "Bei SEO mit KI entscheiden die Daten hinter dem Modell über die Qualität. Mit Zugriff auf deine Search Console sieht das Tool verlorene Rankings und Suchen knapp vor Seite eins."
+   },
+   {
+    "title": "GEO und AEO",
+    "text": "KI-SEO umfasst auch KI-Antworten. Seiten so aufzubereiten, dass ChatGPT, Perplexity und Google AI Overviews sie zitieren, heißt GEO oder AEO: klare Antworten mit konkreten Fakten."
+   },
+   {
+    "title": "Vom Befund zur fertigen Seite",
+    "text": "Analyse, Prioritäten, Fixes, neue Seiten und ein Bericht über Anfragen. Was davon automatisch laufen kann, erklärt der Ratgeber [SEO automatisieren](/seo-automatisieren/)."
+   }
   ]
  },
  "faq": [

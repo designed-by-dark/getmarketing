@@ -130,3 +130,7 @@
 .lx-trend .lx-trend-stat a { font-size: 13px; font-weight: 500; color: rgba(255,255,255,.7); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 900px) { .lx-trend-card { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .lx-trend-stats { grid-template-columns: 1fr; } }
+
+/* Explainer in the homepage quality-section layout (v8) */
+.lx-expl2 a { color: var(--accent-ink, #1B4332); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.lx-expl2 a:hover { color: var(--forest, #1B4332); }
