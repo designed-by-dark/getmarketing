@@ -13,6 +13,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import build_static_pages as S
 import enterprise_page as E
 import nav_usecases
+import topic_links
 from usecase_content import ORDER, SLUG, BASE, MENU, HUB, UC
 
 ROOT = S.ROOT
@@ -70,7 +71,7 @@ def usecase(key, lang):
            f'<a href="#start" class="btn-hero" data-interest="{c["interest"]}">{c["btn"]}</a></div></div></section>')
     cmp = S.table(c["cmp_h"], c["cmp_head"], c["cmp"], k=c["cmp_k"])
     body = "\n\n".join([E.ENT_CSS, UC_CSS, find, workflows, proof(c, lang), steps, cta, cmp,
-                        S.faq_section(lang, c["faq"], sec_id="faq"), "{LEAD}", interest_script(c["interest"])])
+                        S.faq_section(lang, c["faq"], sec_id="faq"), topic_links.for_usecase(key, lang), "{LEAD}", interest_script(c["interest"])])
     action = S.form(lang, c["btn"], c.get("facts"))
     if c.get("ph"):
         action = re.sub(r'placeholder="[^"]*"', f'placeholder="{c["ph"]}"', action, count=1)
