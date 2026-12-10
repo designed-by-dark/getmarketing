@@ -1,0 +1,248 @@
+{
+ "keyword": "use of AI in marketing",
+ "title": "AI in Marketing: What Works, Task by Task | GetMarketing",
+ "description": "AI in marketing task by task: what it does well in research, content, SEO, ads, email and reporting, where it still fails and what a person should check.",
+ "explainer_first": true,
+ "hero": {
+  "eyebrow": "A practical guide for owners",
+  "h1": "AI in marketing that does the work for you",
+  "highlight": "does the work",
+  "sub": "AI can research your market, draft pages and LinkedIn posts and fix your website, working from your own search data. You add what only you know and approve every draft before it goes live.",
+  "cta": "Check my website for free",
+  "note": "The method behind more than 6 million organic visitors across client projects.",
+  "shot": "research"
+ },
+ "features": {
+  "eyebrow": "The setup, done for you",
+  "h2": "How GetMarketing puts AI to work in your marketing",
+  "sub": "Five jobs the software does from your own data, each one visible in your dashboard.",
+  "items": [
+   {
+    "tab": "Plan from your data",
+    "title": "A plan built on what your buyers search",
+    "text": "The Strategy Agent starts from your Search Console, GA4 and keyword research. It gives each of the coming weeks one theme and one goal and plans again every week from what worked.",
+    "points": [
+     "Topics chosen by real search demand",
+     "One theme and one goal per week",
+     "Re-planned every week from results"
+    ],
+    "shot": "plan"
+   },
+   {
+    "tab": "Drafts you approve",
+    "title": "Drafts wait for your approval",
+    "text": "Pages and LinkedIn posts reach you after a quality check. You add what only you know, such as prices, processes and real customer situations, then approve the draft or ask for changes.",
+    "points": [
+     "Quality check before you see a draft",
+     "Room for facts only you know",
+     "LinkedIn drafts you post yourself"
+    ],
+    "shot": "review"
+   },
+   {
+    "tab": "Fixes on your site",
+    "title": "Website problems fixed after your yes",
+    "text": "The agents find weak titles, missing meta descriptions, broken redirects after a relaunch and services that have no page of their own. Each change shows whether it is live or waiting for you, and you can undo it.",
+    "points": [
+     "Titles, meta descriptions and redirects",
+     "New pages for services without one",
+     "Every change can be undone"
+    ],
+    "shot": "changes"
+   },
+   {
+    "tab": "Google and AI answers",
+    "title": "Visibility on Google and in AI answers",
+    "text": "The SEO view lists your keywords with monthly searches, position and change and marks the quick wins. Content is also prepared for the answers buyers get in ChatGPT, Perplexity and Google AI Overviews.",
+    "points": [
+     "Keywords with searches and position",
+     "Quick wins marked for you",
+     "Content prepared for AI answers"
+    ],
+    "shot": "seo"
+   },
+   {
+    "tab": "What it brought",
+    "title": "See what each page brought in",
+    "text": "Analytics shows organic visitors, enquiries, average position and the pages that rank. A weekly report lists what went live and what moved, and you get an alert when visibility drops.",
+    "points": [
+     "Visitors, enquiries and rankings together",
+     "Top pages with their enquiries",
+     "Alert when visibility drops"
+    ],
+    "shot": "analytics"
+   }
+  ]
+ },
+ "fit": {
+  "h2": "When GetMarketing fits and when it doesn't",
+  "sub": "It suits companies whose buyers search on Google, ask AI assistants or read LinkedIn before they get in touch.",
+  "yes_h": "It fits if",
+  "yes": [
+   "You want AI to take on marketing work but have nobody to set up and run the tools.",
+   "Your customers research online before they contact a supplier.",
+   "You can set aside a fixed slot each week to approve plans and drafts."
+  ],
+  "no_h": "It does not fit if",
+  "no": [
+   "Most of your revenue comes from paid ads. The subscription focuses on search, AI answers and LinkedIn.",
+   "You already employ a marketer who uses AI tools well. That person can keep the work in house.",
+   "You need new enquiries within a few weeks. Rankings and enquiries usually take three to six months."
+  ]
+ },
+ "steps": {
+  "h2": "How to start with AI in marketing",
+  "items": [
+   {
+    "title": "Pick one repeated task",
+    "text": "Choose work that comes back every week or month, such as a ranking check or a monthly report. Note how long it takes today."
+   },
+   {
+    "title": "Add data and a reviewer",
+    "text": "Connect real sources such as Search Console. Decide who checks facts, tone and claims before anything is published or sent."
+   },
+   {
+    "title": "Get the free analysis",
+    "text": "Enter your website. The analysis shows missing pages, thin content and technical errors, and you decide what to hand over."
+   }
+  ]
+ },
+ "checklist": {
+  "h2": "Three checks before you publish AI content",
+  "sub": "Run them on every draft, whether it comes from GetMarketing, from ChatGPT or from a freelancer.",
+  "items": [
+   {
+    "title": "Are the facts and numbers right?",
+    "text": "A draft can contain a convincing figure with no source behind it. Check every price, date, technical value and statistic against a document you trust and delete whatever you cannot verify."
+   },
+   {
+    "title": "Could a competitor have written it?",
+    "text": "Look for details only your company knows, such as a delivery time, a tolerance or a typical customer objection and how you answer it. A draft without them reads like every other page on the topic and gives buyers no reason to pick you."
+   },
+   {
+    "title": "Do the tone and the claims fit you?",
+    "text": "Read the draft aloud and remove phrases you would never say. Cut every promise you cannot prove, such as \"fastest delivery\", and decide in advance which statements need sign-off before they go out."
+   }
+  ]
+ },
+ "compare": {
+  "h2": "AI in marketing, task by task",
+  "sub": "What AI handles well today, where it still fails and what a person should check before anything goes out.",
+  "plain": true,
+  "cols": [
+   "",
+   "What AI does well",
+   "Where it fails",
+   "What you check"
+  ],
+  "rows": [
+   [
+    "Market and keyword research",
+    "Groups hundreds of search queries by intent and summarises competitor pages",
+    "Invents market sizes and sources that sound convincing",
+    "Every number and every source"
+   ],
+   [
+    "Pages and articles",
+    "Writes outlines and first drafts from a clear brief and your own material",
+    "Misses expert detail, current facts and real customer objections",
+    "Facts, tone and claims"
+   ],
+   [
+    "SEO and technical fixes",
+    "Spots duplicate titles, broken links and missing internal links in crawl data and drafts the fixes",
+    "Cannot tell which pages earn you money",
+    "Which fixes come first"
+   ],
+   [
+    "LinkedIn",
+    "Turns a page or a rough idea into post drafts",
+    "Has no personal experience and no opinion of its own",
+    "Whether the post sounds like you"
+   ],
+   [
+    "Ads",
+    "Writes headline variants and spots search terms that waste budget",
+    "Knows nothing of your margins or the legal limits on claims",
+    "Claims and budget rules"
+   ],
+   [
+    "Email",
+    "Writes subject line variants and summarises segments",
+    "Guesses at personal details when the data is thin",
+    "Personal data and consent"
+   ],
+   [
+    "Reporting",
+    "Turns raw numbers into a readable summary",
+    "Misses causes outside the data, such as a price change",
+    "Whether the conclusions hold"
+   ]
+  ]
+ },
+ "trend": {
+  "h2": "How AI is changing where buyers look",
+  "text": "Small companies already use AI tools at work, and buyers get more of their answers from AI summaries before they visit a website. For your marketing this means two things. Your pages need to be the source those answers draw on, and the AI you use needs your own data behind it.",
+  "items": [
+   {
+    "value": "46%",
+    "text": "of US small employer firms said they or their employees use AI tools.",
+    "source": "Federal Reserve Small Business Credit Survey 2025, via Liberty Street Economics",
+    "source_url": "https://libertystreeteconomics.newyorkfed.org/2026/10/ai-adoption-and-employment-expectations-evidence-from-a-survey-of-small-business-owners/"
+   },
+   {
+    "value": "8% vs 15%",
+    "text": "In browsing data from 900 US adults, people clicked a regular search result in 8% of visits when Google showed an AI summary and in 15% of visits without one.",
+    "source": "Pew Research Center, 2025",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+   }
+  ]
+ },
+ "cases": {
+  "h2": "What the same method did for client projects",
+  "items": [
+   "ai-software-startup",
+   "jewelry-online-shop",
+   "special-machinery"
+  ]
+ },
+ "explainer": {
+  "h2": "What AI in marketing means in practice",
+  "paras": [
+   "Most people meet AI as a chat window that writes text. In daily work, AI in marketing covers three kinds of jobs. It reads large amounts of data and finds patterns, for example by sorting hundreds of search queries by what the searcher wants. It writes first drafts of pages, posts, ad text and emails. And it repeats steps on a schedule, such as a weekly ranking check or a monthly report.",
+   "The quality of the output depends on three inputs. The first is real data about your market, such as the search queries in Google Search Console. The second is context about your company: products, prices, customers and the terms your industry uses. The third is a person who checks the result. Many owners have tried ChatGPT and got generic text. That happens when a model writes without data about your buyers and nobody adds the details only your company knows.",
+   "Language models predict likely text and look facts up only when you give them a source, so every number, date and technical value needs a check. The table further down goes through the common marketing tasks one by one. When several tasks run in a row by themselves, that is [AI marketing automation](/ai-marketing-automation/). Rule-based email flows are covered on the [marketing automation](/marketing-automation/) page.",
+   "GetMarketing applies AI in marketing for visibility on Google, in AI answers and on LinkedIn. It starts from your Search Console, GA4 and keyword research, plans the topics, drafts pages and LinkedIn posts, fixes website issues, publishes pages after you approve and reports what happened. The [AI marketing manager](/ai-marketing-manager/) page shows what that looks like in a normal week."
+  ]
+ },
+ "faq": [
+  {
+   "q": "Will AI replace marketers?",
+   "a": "It takes over much of the repetitive work: research, first drafts, technical checks and reports. Strategy, judgement, the facts only your company knows and the final approval stay with people. In a small company without a marketer, AI often does work that nobody had time for before."
+  },
+  {
+   "q": "Which AI is best for marketing?",
+   "a": "It depends on the task. ChatGPT is fine for drafts if you give it your own material, and search visibility needs software connected to your Search Console data. In both cases the result is only as good as the data behind it and the person who checks it."
+  },
+  {
+   "q": "Does Google penalise AI content?",
+   "a": "Google judges content by how useful it is to the searcher and accepts text written with AI help. Thin pages produced in bulk without review do badly, whoever wrote them. Add your own facts and examples and check every claim. More in [does Google penalise AI content](/does-google-penalize-ai-content/)."
+  },
+  {
+   "q": "How do I use AI in marketing without a marketing team?",
+   "a": "Pick one repeated task and one number to measure, such as published pages or enquiries. Block a weekly slot for reviewing drafts. If you want the setup done for you, GetMarketing connects to your data, plans the work and publishes pages after your approval. The guide to [marketing for small businesses](/marketing-for-small-businesses/) covers the wider picture."
+  },
+  {
+   "q": "What does AI marketing cost?",
+   "a": "ChatGPT Plus costs about $20 a month, plus your own hours for prompting and editing. GetMarketing costs €249 per month per domain and you can cancel monthly. A marketing hire costs around €60,000 a year, and an agency retainer is often €2,000 to €4,500 a month. Details are on the [pricing](/pricing/) page."
+  },
+  {
+   "q": "What access does GetMarketing need?",
+   "a": "It works from your Google Search Console and GA4 data, which you connect at the start. Pages go live on your website only after you approve them. Your website and your Search Console account stay in your name the whole time, and published content stays online if you cancel."
+  },
+  {
+   "q": "How soon will I see results?",
+   "a": "Rankings and enquiries usually take three to six months. Note your monthly enquiries and Search Console impressions before you start and compare them after three and six months. The [software project](/case-studies/ai-software-startup/) case shows how a client project developed."
+  }
+ ]
+}
