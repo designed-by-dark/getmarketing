@@ -9,7 +9,7 @@ the same menu and footer everywhere, build_sitemap.py lists what is indexable, s
 import pathlib, subprocess, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-STEPS = ["site_nav.py", "build_seo_pages.py", "build_static_pages.py", "build_case_pages.py", "usecase_pages.py",
+STEPS = ["site_nav.py", "build_seo_pages.py", "build_landing.py", "build_static_pages.py", "build_case_pages.py", "usecase_pages.py",
          "build_agb.py", "build_guides.py", "site_nav.py", "seo_finalize.py", "build_sitemap.py", "seo_audit.py"]
 
 for step in STEPS:

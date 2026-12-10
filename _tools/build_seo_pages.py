@@ -668,6 +668,7 @@ def main():
     pages = []
     for f in sorted(SRC.glob("*.md")):
         if f.stem in SKIP: continue
+        if (SRC / "landing" / f"{f.stem}.json").exists(): continue  # built by build_landing.py
         meta, blocks = parse(f.read_text())
         slug = f.stem; lang = "de" if slug in DE_SLUGS else "en"
         h1 = next(v for k, v in blocks if k == "h1")
