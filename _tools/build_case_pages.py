@@ -8,6 +8,7 @@ Writes case-studies/<slug>/index.html, de/referenzen/<slug>/index.html and the t
 import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import build_static_pages as S
+import topic_links
 from case_data import CASES
 
 BASE = {"en": "/case-studies/", "de": "/de/referenzen/"}
@@ -111,6 +112,7 @@ def build():
                 S.split(t["h_did"], S.ul(c["did"][lang]), k=t["k_did"]),
                 S.split(t["h_why"], "".join(f"<p>{p}</p>" for p in c["why"][lang]), k=t["k_why"], flip=True),
                 S.split(t["h_today"], f'<p>{c["today"][lang]}</p>' + t["today_link"], k=t["k_today"]),
+                topic_links.for_case(c["slug"]["en"], lang),
                 more(c, lang),
                 "{LEAD}"])
             plain_h1 = S.re.sub(r"<[^>]+>", "", c["h1"][lang])

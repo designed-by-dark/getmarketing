@@ -15,6 +15,8 @@ from case_data import CASES
 import html, json, re, pathlib, datetime, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from no_orphans import fix as no_orphans
+import topic_links
+from build_sitemap import lastmod as git_lastmod
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "_content"
@@ -180,7 +182,9 @@ def split_page(blocks):
 # ---------- Landing page template: homepage design, homepage sales sections ----------
 HOME_FILE = {"en": ROOT / "index.html", "de": ROOT / "de" / "index.html"}
 # homepage sections every landing page carries after its own content (in this order)
-HOME_SECTIONS = ["offer-section", "lead-section"]
+# offer-section (pricing) is left out on purpose: it repeated 190 identical words on every topic page;
+# the related-pages block from topic_links.py takes its place.
+HOME_SECTIONS = ["lead-section"]
 LP = {
  "en": dict(facts="Free demo and website analysis", ph="yourcompany.com", btn="Check my website for free",
             dare='Prefer to start on your own? <a href="/marketing-plan-generator/">Generate your marketing plan in seconds&nbsp;→</a>',
@@ -411,7 +415,7 @@ def build_page(p, pages):
     hreflang = (f'<link rel="alternate" hreflang="de" href="{SITE}/{de_s}/" />\n<link rel="alternate" hreflang="en" href="{SITE}/{en_s}/" />\n'
                 f'<link rel="alternate" hreflang="x-default" href="{SITE}/{en_s}/" />')
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": p["title"], "description": p["desc"], "url": url, "inLanguage": lang,
-           "dateModified": TODAY, "publisher": {"@type": "Organization", "name": "GetMarketing", "url": SITE, "logo": SITE + "/logo.jpg"}}]
+           "dateModified": git_lastmod(SRC / p["file"], TODAY), "publisher": {"@type": "Organization", "name": "GetMarketing", "url": SITE, "logo": SITE + "/logo.jpg"}}]
     if faq:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(" ".join(a))}} for q, a in faq]})
@@ -478,6 +482,8 @@ def build_page(p, pages):
 {"".join(blocks_html)}
 
 {closing_html}
+
+{topic_links.for_topic(p["slug"], lang)}
 
 {H["sections"]}
 
@@ -650,6 +656,8 @@ def build_blog(p):
   </article>
   {cta_html}
 </main>
+
+{topic_links.for_topic(p["slug"], lang)}
 
 {H["footer"]}
 </body>

@@ -1,84 +1,87 @@
-TITLE: KI-CMO: Marketingleitung ohne Festanstellung | GetMarketing
-DESCRIPTION: GetMarketing ist ein KI-CMO für Unternehmen ohne Marketingteam: Er prüft deine Website, behebt, was Sichtbarkeit kostet, und baut Seiten für Anfragen.
+TITLE: KI-CMO: Marketingstrategie aus deinen Daten | GetMarketing
+DESCRIPTION: Ein KI-CMO entscheidet, welcher Kanal zuerst kommt, was wegfällt und wohin das Budget geht, auf Basis deiner Suchdaten. Marketingleitung für Gründer.
 
-# KI-CMO: die Marketingleitung, die du nie einstellen musstest
+# KI-CMO: die Entscheidungen einer Marketingleitung, aus deinen Daten
 
-GetMarketing arbeitet wie ein Chief Marketing Officer für Unternehmen ohne Marketingteam. Es findet heraus, warum du bei Google nicht gefunden wirst, behebt es und baut laufend die Seiten und Beiträge, die dir Anfragen bringen. Du gibst frei, das System erledigt den Rest.
+Ein KI-CMO übernimmt den strategischen Teil der Arbeit eines Chief Marketing Officers. Er legt fest, wohin die Kraft im Marketing fließt, welcher Kanal zuerst kommt, was wegfällt und wie die Ergebnisse bei der Geschäftsführung ankommen. GetMarketing macht das für kleine und mittlere Unternehmen und stützt jede Entscheidung auf deine eigenen Suchdaten, während das letzte Wort bei dir bleibt.
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
-Über 55 Projekte · 383.000 organische Besucher im Monat für einen Onlineshop · über 6 Mio. organische Besucher über alle Kundenprojekte
+Über 55 Projekte in SEO, LinkedIn und KI-Automatisierung · über 6 Mio. organische Besucher über alle Kundenprojekte · +96 % Sichtbarkeit für einen Sondermaschinenbauer
 
-## Was ist ein KI-CMO?
+## Was eine Marketingleitung eigentlich entscheidet
 
-Ein KI-CMO ist ein System, das die Aufgaben einer Marketingleitung übernimmt: entscheiden, was wichtig ist, es umsetzen und prüfen, ob es gewirkt hat. Ein echter KI-CMO schreibt nicht nur auf Zuruf Texte. Er beginnt mit einer Diagnose deines Geschäfts, setzt Prioritäten und liefert die Arbeit.
+In Firmen mit zwanzig Leuten gibt es meist genug Aktivität im Marketing. Die Website bekommt einen Blog, jemand testet Anzeigen, eine Agentur schlägt einen Relaunch vor, und jeder Schritt wirkt für sich vernünftig. Es fehlt die Person, die entscheidet, was zuerst kommt, und beendet, was nichts bringt. Genau das ist Marketingleitung, und diesen Teil übernimmt ein KI-CMO.
 
-GetMarketing ist um diese Idee gebaut, mit einem bewussten Fokus: gefunden werden. Das heißt Google, KI-Antworten wie ChatGPT und die KI-Übersicht von Google sowie LinkedIn. In diesem Kanal-Mix verlieren kleine und mittlere Unternehmen meist am meisten, und hier zahlt sich die Arbeit mit der Zeit immer stärker aus.
+Im Kern geht es um fünf Entscheidungen:
 
-## Was dein KI-CMO macht, Schritt für Schritt
+- **Wohin die Kraft fließt.** Welche Angebote und welche Kundengruppen zuerst Aufmerksamkeit bekommen, gemessen an echter Nachfrage und an dem, was du mehr verkaufen willst.
+- **Welcher Kanal zuerst kommt.** Google, KI-Antworten, LinkedIn, Anzeigen oder Messen, je nachdem, an welcher Stelle deine Käufer heute schon suchen.
+- **Was wegfällt.** Seiten, Beiträge und Kampagnen, die Zeit kosten und in den Zahlen keine Wirkung zeigen.
+- **Wie das Budget verteilt wird.** Zwischen Reparatur des Bestehenden, neuen Seiten und gekaufter Reichweite.
+- **Was die Geschäftsführung sieht.** Ein kurzer Monatsbericht, der Arbeit und Anfragen verbindet.
 
-**1. Diagnose.** Verbinde deine Website und die Search Console. GetMarketing analysiert deine Sichtbarkeit mit echten Suchdaten. Wo hast du Rankings verloren? Wie viel deines Traffics kommt nur über deinen Markennamen? Bei welchen Suchanfragen mit Kaufabsicht werden nur deine Wettbewerber gefunden?
+## Wie ein KI-CMO aus Suchdaten entscheidet
 
-**2. Prioritäten.** Aus der Diagnose entsteht ein Maßnahmenplan: zuerst technische Fixes, dann neue Seiten und Beiträge, jeweils mit erwarteten Suchen und einer Priorität. Wie ein guter CMO sagt er dir auch, was du lassen kannst.
+Eine angestellte Marketingleitung bildet sich ihr Urteil meist in Gesprächen und Workshops. GetMarketing beginnt mit den Zahlen, die deine Website ohnehin liefert. Es verbindet sich mit deiner Website und der Google Search Console und liest drei Signale, die jeweils etwas anderes über deine Marketingstrategie verraten.
 
-**3. Fixes.** Weiterleitungen nach einem Relaunch, Kategorieseiten statt Filter-URLs, Produkttitel ohne Produktart, Dubletten zwischen Seiten. Diese strukturellen Probleme kosten oft mehr Sichtbarkeit als fehlender Content.
+Das erste Signal sind verlorene Rankings. Sind Seiten nach einem Relaunch oder Domainumzug abgerutscht, kommt die Reparatur vor jeder neuen Seite, denn neue Seiten ranken auf einer beschädigten Website nur langsam. Das zweite ist der Anteil der Besuche über deinen Markennamen. Ist er hoch, finden dich bestehende Kunden, neue Käufer aber kaum. Das dritte ist die Liste der Suchanfragen mit Kaufabsicht, bei denen nur deine Wettbewerber auftauchen. Sie zeigt, an welcher Stelle Nachfrage schon existiert und wer sie gerade abholt.
 
-**4. Seiten und Beiträge.** Das System schreibt Kategorieseiten, Ratgeber, Inhalte für KI-Antworten und LinkedIn-Entwürfe für die Geschäftsführung. Freigegebene Seiten werden in deinem Shop oder CMS veröffentlicht. LinkedIn-Beiträge postest du selbst, damit nichts nach einem Bot aussieht.
+Aus diesen Signalen baut das System einen priorisierten Plan. Jeder Punkt hat eine Begründung, die erwartete Suchnachfrage und einen Rang. Der Plan sagt auch, was vorerst liegen bleibt. Du liest ihn, änderst die Reihenfolge, wenn du etwas weißt, das nicht in den Daten steht, und gibst ihn frei.
 
-**5. Monitoring und Bericht.** Fällt deine Sichtbarkeit, bekommst du einen Alarm. Jeden Monat siehst du, was live ging, was rankt und welche Anfragen kamen.
+## Ein Beispiel: Google Ads, Instagram oder die eigenen Kategorieseiten
 
-## Warum ein KI-CMO und nicht ein angestellter CMO, eine Agentur oder ein Tool?
+Nimm einen Fachhändler mit Onlineshop und zwölf Mitarbeitenden. Bisher fließt das gesamte Marketingbudget in Google Ads, und die Inhaberin überlegt, zusätzlich Instagram aufzubauen. Die Search Console zeigt ein anderes Bild: Die Kategorieseiten ranken für die wichtigsten Produktbegriffe auf Seite zwei, weil Filter-URLs mit ihnen konkurrieren und die Titel den Gattungsbegriff nicht enthalten. Für genau diese Begriffe bezahlt der Shop jeden Klick über Anzeigen.
 
-| | Angestellter CMO | Agentur | KI-Schreibtool | GetMarketing |
-|---|---|---|---|---|
-| Kosten | Gehalt einer Führungskraft | 2.000–4.500 € im Monat | Gering, aber du machst die Arbeit | 249 € im Monat pro Domain |
-| Entscheidet, was zu tun ist | Ja | Manchmal | Nein | Ja, auf Basis deiner Daten |
-| Erledigt die Arbeit | Delegiert sie | Ja, nach eigenem Zeitplan | Du selbst | Ja, laufend |
-| Behebt technische Probleme | Selten selbst | Manchmal | Nein | Ja |
-| Zeigt, was es gebracht hat | Unterschiedlich | Oft unklar | Nein | Monatlich, in Anfragen |
+Die Daten sprechen hier für eine klare Reihenfolge. Zuerst werden die Kategorieseiten bereinigt, die Filter-URLs aus dem Index genommen und die Titel ergänzt. Danach entstehen Ratgeber zu den Fragen, die Kunden vor dem Kauf stellen, mit internen Links auf die Kategorien. Sobald die Seiten organisch nach oben kommen, lässt sich das Anzeigenbudget für diese Begriffe schrittweise senken. Instagram wartet, bis diese Grundlage steht. Wie viel organische Sichtbarkeit ein Shop so aufbauen kann, zeigt die [Referenz Schmuck-Onlineshop](/de/referenzen/schmuck-onlineshop/) mit 383.000 organischen Besuchern im Monat.
 
-Ein angestellter CMO bringt Urteilsvermögen mit, kostet aber das Gehalt einer Führungskraft. Eine Agentur setzt um, oft mit Junioren und nach eigenem Zeitplan. Ein Schreibtool produziert Text, aber du bleibst Redakteur. GetMarketing verbindet Entscheidung und Umsetzung zu Softwarekosten.
+## Was für dich vorbereitet wird und was bei dir bleibt
 
-## Qualität ohne generische KI
+| Entscheidung | Welche Daten zählen | Dein Teil |
+|---|---|---|
+| Welcher Kanal zuerst kommt | Suchnachfrage, Markenanteil, Positionen der Wettbewerber | Reihenfolge bestätigen oder ändern |
+| Was wegfällt | Seiten und Beiträge ohne Besuche oder Anfragen | Zustimmen, bevor etwas entfernt wird |
+| Wie das Budget verteilt wird | Technische Verluste im Vergleich zu ungenutzter Nachfrage | Gesamtsumme festlegen |
+| Welche Seiten entstehen | Suchanfragen mit Kaufabsicht, die Wettbewerber gewinnen | Jede Seite freigeben, ändern oder ablehnen |
+| Was die Geschäftsführung erfährt | Live gegangene Arbeit, Rankings, Anfragen | Monatsbericht weitergeben |
 
-Generischer Output ist die häufigste Kritik an KI-Marketing-Tools. GetMarketing setzt an der Quelle an:
+Ohne deine Freigabe geht nichts live. GetMarketing bereitet die Entscheidung vor und begründet sie, und du triffst sie.
 
-- **Zuerst dein Kontext.** Ein kurzer Onboarding-Fragebogen und deine eigenen Unterlagen (Angebote, Referenzen, Tonalität) fließen in jeden Beitrag ein.
-- **Echte Daten statt Vermutungen.** Themen und Seiten kommen aus Suchdaten und den Lücken deiner Wettbewerber, nicht aus einem Prompt.
-- **Nichts geht ohne dich live.** Du siehst jeden Beitrag vor der Veröffentlichung und kannst ihn ändern oder ablehnen.
+## Von der Strategie zur Umsetzung im selben System
 
-Die Methode dahinter stammt aus über 55 Projekten in SEO, LinkedIn und KI-Automatisierung.
+Eine Strategie nützt nur, wenn Arbeit folgt. GetMarketing setzt den freigegebenen Plan selbst um: technische Fixes wie Weiterleitungen nach einem Relaunch, Titles, Dubletten und interne Links, neue Seiten und Ratgeber, die nach Freigabe in deinem Shop oder CMS erscheinen, Inhalte für KI-Antworten in ChatGPT, Perplexity und der KI-Übersicht von Google sowie LinkedIn-Entwürfe, die du selbst postest. Fällt die Sichtbarkeit, bekommst du einen Alarm.
 
-## Für wen ein KI-CMO gedacht ist
+Wie diese Arbeit Woche für Woche abläuft, beschreibt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/). Welche spezialisierten Agenten dahinter arbeiten, erklärt die Seite zum [KI-Marketingteam](/ki-marketingteam/). Wenn du noch zwischen einer Person und Software abwägst, findest du beim [virtuellen CMO](/virtueller-cmo/) einen Vergleich der Modelle mit Kosten und den ersten 90 Tagen.
 
-- Unternehmen mit etwa 5 bis 50 Mitarbeitenden, die eine Website oder einen Shop haben, aber niemanden fürs Marketing
-- Onlineshops, die nach einem Relaunch oder Domainumzug Sichtbarkeit verloren haben
-- B2B-Nischenunternehmen und Verbände mit viel Fachwissen, die nur über ihren Markennamen gefunden werden
-- Gründer, die Agenturen und Freelancer ausprobiert haben und etwas wollen, das dauerhaft läuft
+## Berichten an Geschäftsführung und Gesellschafter
 
-Wenn du eine Person willst, die das Ganze verantwortet, oder ein individuelles KI-System brauchst, arbeitet unser Enterprise-Team wie eine Boutique-Agentur auf demselben System.
+Zur Marketingleitung gehört auch, Marketing denen zu erklären, die es bezahlen. Jeden Monat berichtet GetMarketing, was live ging, was rankt und welche Anfragen kamen, in verständlicher Sprache. Der Bericht sagt außerdem, was als Nächstes geplant ist und warum. So bleibt der Plan auch für Mitgesellschafter lesbar, die nie in die Search Console schauen.
 
-## Was Kunden sagen
+Ergebnisse brauchen meist drei bis sechs Monate. Deshalb zeigt der Bericht zuerst die frühen Zeichen: behobene Fehler, neu indexierte Seiten, erste Rankings bei Suchanfragen mit Kaufabsicht. Anfragen folgen diesen Zeichen in der Regel, und der Bericht macht den Zusammenhang sichtbar.
 
-„Her work contributed meaningfully to increasing our brand visibility and recognition in a niche B2B market.“ Nicholas Ottersbach, Commercial & BD Leader, Energy & Climate Tech (Original auf Englisch)
+## Für welche Unternehmen das passt
 
-## Häufige Fragen zum KI-CMO
+Ein KI-CMO passt zu Gründern und Geschäftsführern von Unternehmen mit etwa 5 bis 50 Mitarbeitenden, die Marketingentscheidungen bisher selbst treffen, oft abends und ohne Daten. Eine festangestellte Marketingleitung würde mehr kosten als das gesamte Marketingbudget. Viele dieser Firmen sind Shops oder B2B-Spezialisten aus dem Mittelstand, wie auf der Seite [Lösungen für Onlineshops](/de/loesungen/onlineshops/) beschrieben.
 
-**Was ist ein KI-CMO?**
-Ein System, das die Arbeit einer Marketingleitung übernimmt: diagnostizieren, priorisieren, umsetzen und messen. GetMarketing konzentriert sich auf Sichtbarkeit bei Google, in KI-Antworten und auf LinkedIn.
+GetMarketing kostet 249 € im Monat pro Domain oder 2.490 € im Jahr mit zwei Gratismonaten, siehe [Preise](/de/preise/). Das Onboarding ist Teil des ersten Monats, und du kannst monatlich kündigen. Wenn du eine feste Person willst, die das Ergebnis verantwortet, arbeitet Enterprise auf demselben System und beginnt mit einer kostenlosen Diagnose.
 
-**Ersetzt ein KI-CMO einen angestellten CMO?**
-Für die meisten kleinen Unternehmen ersetzt er den CMO, den sie sich nicht leisten konnten. Richtung und Freigabe bleiben bei dir, und wenn du eine Person willst, die das Ergebnis verantwortet, gibt es Enterprise.
+## Häufige Fragen
 
-**Was kostet es?**
-249 € im Monat pro Domain, alles inklusive. Das Onboarding ist Teil des ersten Monats, und du kannst monatlich kündigen.
+**Trifft ein KI-CMO Marketingentscheidungen, ohne mich zu fragen?**
+Nein. Er bereitet jede Entscheidung mit den Daten dahinter und einer Empfehlung vor. Du gibst den Plan und jede Seite frei, änderst sie oder lehnst sie ab, bevor etwas live geht.
 
-**Wie schnell sehe ich Ergebnisse?**
-Diagnose und erste Fixes kommen sofort. Neue Rankings und Anfragen bauen sich meist über 3 bis 6 Monate auf. Rankings kann seriös niemand garantieren.
+**Woran erkennt man, welcher Marketingkanal zuerst dran ist?**
+Er vergleicht, wonach deine Käufer suchen, mit dem, wofür du heute sichtbar bist. Gehen Suchanfragen mit Kaufabsicht an Wettbewerber, kommen meist Google und KI-Antworten zuerst. LinkedIn stützt danach dieselben Themen mit Beiträgen der Geschäftsführung.
 
-**Postet es automatisch auf LinkedIn?**
-Nein. Du bekommst fertige Entwürfe und postest sie selbst. So vermeidest du die Reichweiten- und Sperrprobleme, die automatisches Posten verursachen kann.
+**Kann ein KI-CMO eine Marketingstrategie ohne eigenes Marketingpersonal aufsetzen?**
+Ja, das ist der typische Fall. Die Strategie entsteht aus deinen Website-Daten und deinen Onboarding-Antworten, und die Umsetzung läuft im selben System. Du brauchst also kein Team, damit aus dem Plan Arbeit wird.
 
-## Lern deinen KI-CMO kennen
+**Welche Aktivitäten werden typischerweise gestrichen?**
+Häufig sind es Blogartikel ohne Suchnachfrage, Filter-URLs, die mit den eigenen Kategorieseiten konkurrieren, und Kampagnen, deren Anfragen sich nicht zuordnen lassen. Jede Empfehlung kommt mit Begründung, und du entscheidest.
 
-Verbinde deine Website und sieh in wenigen Minuten, was dich Sichtbarkeit kostet. [ Website kostenlos prüfen ]
+**Wie lange dauert es, bis sich die Strategie in Anfragen zeigt?**
+Meist drei bis sechs Monate. Technische Fixes und neue Seiten gehen in den ersten Wochen live, Rankings und Anfragen bauen darauf auf. Rankings kann seriös niemand garantieren.
+
+## Hol dir deinen ersten strategischen Plan
+
+[ Website kostenlos prüfen ]

@@ -1,79 +1,97 @@
-TITLE: Marketing auslagern ohne Agentur | GetMarketing
-DESCRIPTION: Marketing auslagern ohne eigenes Marketingteam: Wir analysieren deine Website, beheben, was Sichtbarkeit kostet, und bauen Seiten, die Anfragen bringen.
+TITLE: Marketing auslagern: was abgeben, was behalten | GetMarketing
+DESCRIPTION: Marketing auslagern mit Plan: welche Aufgaben du abgibst, was im Haus bleibt, wie die Übergabe läuft und wie du Risiken begrenzt. Mit Checkliste zum Vertrag.
 
-# Marketing auslagern: Wir finden das Problem und beheben es
+# Marketing auslagern: was du abgibst und wie die Übergabe gelingt
 
-Du willst kein weiteres Tool bedienen. Du willst, dass Marketing passiert. GetMarketing prüft deine Website mit echten Daten, behebt, was dich Sichtbarkeit kostet, und baut laufend die Seiten und Beiträge, über die du bei Google, in KI-Antworten und auf LinkedIn gefunden wirst. Du gibst frei, und das ist deine ganze Aufgabe.
+Marketing auslagern heißt, dass ein externer Partner die Arbeit macht und du die Entscheidungen behältst. Dieser Leitfaden richtet sich an Geschäftsführer und Inhaber, die ihr Marketing zum ersten Mal extern vergeben wollen. Du erfährst, welche Aufgaben sich eignen, wie die Übergabe abläuft, welche Risiken es gibt und was du vor der Unterschrift prüfen solltest.
 
 [ Website kostenlos prüfen ] · oder [ Kostenlose Diagnose anfragen ] für Enterprise
 
-## Was Marketing auslagern wirklich heißen sollte
+Monatlich kündbar · Inhalte bleiben nach der Kündigung online · Methode aus über 55 Projekten
 
-Marketing auszulagern (Done-for-you-Marketing) heißt, dass jemand anderes die Arbeit verantwortet: Strategie, Umsetzung und Reporting. In der Praxis entpuppen sich viele dieser Angebote als eines von zwei Dingen. Entweder eine Agentur, die Tausende im Monat abrechnet und zwei Artikel liefert, oder ein Tool, das es „für dich erledigt“, bis du merkst, dass du der Redakteur bist.
+## Was beim Auslagern von Marketing passiert
 
-Echtes Auslagern beginnt mit einer Diagnose, nicht mit einem Redaktionsplan. Es behebt strukturelle Probleme, bevor mehr Content entsteht, und berichtet in Anfragen, nicht in veröffentlichten Beiträgen.
+Wer Marketing outsourct, gibt die Umsetzung ab: Analyse, technische Fixes, Texte, Veröffentlichung, Monitoring und Reporting. Die Richtung und die Freigabe bleiben bei dir. Anbieter reichen vom Freelancer über die Agentur bis zur Software, die KI-Agenten mit deinen Daten arbeiten lässt.
 
-## Zwei Wege, dein Marketing auszulagern
+Gut funktioniert das bei klaren Aufgaben, die sich jeden Monat wiederholen. Schwierig wird es, wenn im Unternehmen niemand mehr weiß, was der Dienstleister tut und warum. Die erste Entscheidung lautet deshalb, welche Aufgaben du überhaupt abgibst.
 
-**GetMarketing, die Software: 249 € im Monat pro Domain**
-Für Unternehmen, die es erledigt haben wollen, zu Softwarepreisen:
-- Sichtbarkeits-Diagnose aus echten Suchdaten
-- Technische Fixes: Weiterleitungen, Kategorieseiten, Titles, Dubletten
-- Neue Seiten und Ratgeber, nach Freigabe in deinem Shop oder CMS veröffentlicht
-- Inhalte für KI-Antworten und LinkedIn-Entwürfe für die Geschäftsführung
-- Alarm bei Sichtbarkeitsverlust plus ein Monatsbericht zu den Anfragen
-- Onboarding im ersten Monat, monatlich kündbar, die Inhalte bleiben deine
+## Welche Aufgaben du abgibst und welche im Haus bleiben
 
-**Enterprise, die Boutique-Agentur: auf Anfrage**
-Für Unternehmen, die eine feste Person wollen, die das Ergebnis verantwortet:
-1. **Kostenlose Diagnose** deiner Website und deines Markts
-2. **Fundament-Sprint** (ab 990 €, vier Wochen): Technik aufräumen, Tracking, Strategie, Seitenplan
-3. **Laufende Umsetzung:** Seiten live im Shop, LinkedIn, Monatsbericht, eine feste Ansprechperson
-4. **Individuelle KI-Systeme,** wenn du mehr als Marketing brauchst, von uns betrieben und gepflegt
+Eine einfache Faustregel hilft. Gib Arbeit ab, die einer Methode folgt und sich an Daten messen lässt. Behalte Arbeit, für die man Wissen braucht, das nur dein Unternehmen hat.
 
-## Marketing auslagern oder klassische Agentur
+| Aufgabe | Auslagern | Im Haus | Grund |
+|---|---|---|---|
+| Rankings und Sichtbarkeit beobachten | Ja | | Reine Datenarbeit, jede Woche |
+| Technische SEO-Fixes | Ja | | Braucht Methode mehr als Firmenwissen |
+| Seiten und Ratgeber entwerfen | Ja | Prüfen | Du lieferst die Fakten und kontrollierst sie |
+| Angebot, Preise und Positionierung | | Ja | Diese Entscheidungen prägen alles andere |
+| Kundengespräche und Vertrieb | | Ja | Vertrauen entsteht über deine Leute |
+| LinkedIn-Beiträge | Entwürfe | Posten | Beiträge tragen deinen Namen |
+| Monatsbericht | Ja | Lesen | Du musst sehen, was die Arbeit bringt |
 
-| | Klassische Agentur | GetMarketing |
-|---|---|---|
-| Beginnt mit | Pitch und Retainer | Kostenloser Diagnose mit echten Zahlen |
-| Typische Kosten | 2.000–7.000 € im Monat | 249 € im Monat oder Enterprise auf Anfrage |
-| Laufzeit | Oft 6 bis 12 Monate | Monatlich kündbar (Enterprise: 3 Monate Mindestlaufzeit) |
-| Wer arbeitet | Oft Junioren | Ein System, bei Enterprise eine feste Person |
-| Was du bekommst | Textdateien und Reports | Live-Seiten und Fixes in deinem Shop |
-| Deine Inhalte nach dem Ende | Unterschiedlich | Bleiben online und gehören dir |
+Brauchst du jemanden, der die Richtung selbst vorgibt, geht es um eine Führungsrolle. Die Seite zum [virtuellen CMO](/virtueller-cmo/) vergleicht die Modelle für diese Ebene.
 
-## Für wen es gedacht ist
+## So läuft die Übergabe ab
 
-- Unternehmer, die Agenturen und Freelancer ausprobiert haben und nicht sagen konnten, was es gebracht hat
-- Onlineshops mit verlorener oder ungenutzter Sichtbarkeit bei Google
-- B2B-Nischenunternehmen und Verbände, die nur über ihren Markennamen gefunden werden
-- Agenturen, die die Umsetzung für ihre eigenen Kunden im Hintergrund wollen (Partner)
+Eine saubere Übergabe dauert ein paar Wochen und erspart dir später monatelange Reibung. Diese Schritte gelten für jeden Anbieter.
 
-## Ergebnisse aus der Methode
+**1. Briefing.** Halte fest, was du verkaufst, an wen, in welchen Regionen und was dich unterscheidet. Leg vorhandenes Material dazu: Broschüren, Datenblätter, Angebote und häufige Kundenfragen. GetMarketing sammelt das über einen Onboarding-Fragebogen.
 
-- 383.000 organische Besucher im Monat für einen Schmuck-Onlineshop
-- +96 % Sichtbarkeit für einen Sondermaschinenbauer
-- Rund 200 verkaufte Kurse im Monat über Google für eine Erste-Hilfe-Schule in Berlin
+**2. Zugänge.** Richte dem Dienstleister eigene Benutzerkonten ein, mit Redakteursrechten im CMS und Zugriff auf die Google Search Console. Gib keine persönlichen Passwörter weiter. So entziehst du den Zugang später mit einem Klick.
 
-„What I particularly appreciated was the combination of speed, professionalism, and good value for money.“ Katya de Fredericksz, Startup-Mentorin bei Techstars und Google for Startups (Original auf Englisch)
+**3. Freigaberegeln.** Lege fest, wer was freigibt und in welcher Frist. Eine feste Person auf deiner Seite hält die Arbeit in Bewegung.
 
-## Häufige Fragen zum Auslagern von Marketing
+**4. Erster Plan.** Am Anfang sollten eine Diagnose und ein priorisierter Plan stehen. Wer am ersten Tag schon Texte schreibt, hat deine Daten noch nicht angesehen.
 
-**Was heißt Marketing auslagern?**
-Jemand anderes führt dein Marketing von Anfang bis Ende. Bei GetMarketing beginnt das mit einer Diagnose deiner Website und endet mit Live-Seiten und einem Monatsbericht.
+**5. Rückblick nach dem ersten Monat.** Prüfe nach dem ersten Bericht, ob die Arbeit zum Plan passt. Passe das Briefing an, wenn Entwürfe Ton oder Fakten verfehlt haben.
 
-**Was ist enthalten?**
-Software: Diagnose, Fixes, Seiten, Inhalte für KI-Antworten, LinkedIn-Entwürfe, Monitoring und Berichte. Enterprise ergänzt eine feste Person, Setups für mehrere Marken, technische Umbauten und individuelle KI-Systeme.
+## Beispiel: Ein Maschinenbauer gibt sein Marketing ab
 
-**Muss ich trotzdem mitarbeiten?**
-Nur bei den Freigaben und beim Onboarding-Fragebogen.
+Angenommen, ein Maschinenbauer mit 40 Mitarbeitenden wird im Netz fast nur über seinen Firmennamen gefunden. Die Marketingabteilung bestand bisher aus einer Teilzeitkraft, die in Rente geht. Die Geschäftsführung will die Marketingabteilung auslagern, aber das Fachwissen der Ingenieure soll in die Texte einfließen.
 
-**Was kostet es?**
-249 € im Monat pro Domain für die Software. Enterprise wird nach der kostenlosen Diagnose angeboten.
+Die Aufteilung sieht so aus. Der Dienstleister übernimmt das Monitoring, die technischen Fixes, neue Seiten zu Suchanfragen mit Kaufabsicht und den Monatsbericht. Die Geschäftsführung entscheidet über Schwerpunkte und gibt jede Seite frei. Ein Ingenieur prüft die technischen Angaben in jedem Entwurf. LinkedIn-Entwürfe gehen an den Vertriebsleiter, der sie selbst postet.
 
-**Könnt ihr Rankings garantieren?**
-Seriös kann das niemand. Wozu wir uns verpflichten, ist die Arbeit: Die vereinbarten Seiten gehen jeden Monat live, und du siehst ihren Status jederzeit.
+Damit bleibt das Wissen im Haus, und die wiederkehrende Arbeit liegt draußen. Wie die Methode in diesem Umfeld wirkt, zeigt die [Referenz Sondermaschinenbau](/de/referenzen/sondermaschinen/) mit +96 % Sichtbarkeit und Platz 1 für das wichtigste Produkt-Keyword. Mehr zum Vorgehen im Mittelstand findest du in der Lösung für den [B2B-Mittelstand](/de/loesungen/b2b-mittelstand/).
 
-## Finde heraus, was dich Sichtbarkeit kostet
+## Risiken beim Marketing outsourcen und wie du sie begrenzt
+
+- **Abhängigkeit.** Gehören die Konten dem Dienstleister oder liegen Inhalte auf seinen Servern, wird der Wechsel teuer. Lass alle Konten auf dein Unternehmen laufen und veröffentliche nur auf deiner Domain.
+- **Qualität.** Austauschbare Texte kosten Vertrauen und Rankings. Bestehe auf einer Freigabe vor jeder Veröffentlichung und auf Entwürfen aus deinem Material und deinen Suchdaten.
+- **Daten.** Der Dienstleister sieht Suchdaten und manchmal Kundendaten. Vergib nur die nötigen Rechte, nutze getrennte Konten und frag nach dem Ort der Datenverarbeitung.
+- **Unsichtbare Arbeit.** Ohne Bericht zu Rankings und Anfragen kannst du den Dienstleister nicht beurteilen. Fordere diesen Bericht ab dem ersten Monat.
+- **Zu viel auf einmal.** Wer am ersten Tag alles abgibt, sieht Probleme zu spät. Beginne mit den messbaren Aufgaben und erweitere, sobald sie laufen.
+
+## Checkliste vor der Unterschrift
+
+1. Der Vertrag beschreibt konkret, was jeden Monat geliefert wird.
+2. Du kannst monatlich oder nach kurzer Frist kündigen.
+3. Inhalte erscheinen auf deiner Domain und bleiben nach der Kündigung online.
+4. Alle Konten bleiben auf dein Unternehmen registriert.
+5. Nichts geht ohne deine Freigabe live.
+6. Die erste Leistung ist eine Diagnose aus deinen eigenen Daten.
+7. Der Bericht zeigt Rankings und Anfragen neben der gelieferten Menge.
+8. Der Anbieter nennt, was er nicht abdeckt, etwa Anzeigen oder Pressearbeit.
+9. Ergebnisse werden für drei bis sechs Monate in Aussicht gestellt, ohne Ranking-Garantie.
+
+GetMarketing erfüllt diese Punkte für 249 € im Monat pro Domain, das Onboarding im ersten Monat ist enthalten. Enterprise ergänzt eine feste Person und beginnt mit einer kostenlosen Diagnose. Bevor du Anbieter vergleichst, kannst du auch [einen Marketingplan erstellen](/marketingplan-erstellen/) und so klären, was du überhaupt abgeben willst. Steht schon eine Agentur auf deiner Liste, findest du die passenden Fragen im Leitfaden zur [KI-Marketing-Agentur](/ki-marketing-agentur/).
+
+## Häufige Fragen
+
+**Welche Marketingaufgaben sollte ein kleines Unternehmen zuerst auslagern?**
+Am besten Monitoring, technisches SEO und Reporting. Sie lassen sich messen, wiederholen sich monatlich und brauchen wenig Firmenwissen.
+
+**Wie lange dauert es, Marketing extern zu vergeben?**
+Rechne mit dem ersten Monat. Briefing und Zugänge stehen nach wenigen Tagen. Diagnose, Plan und die ersten freigegebenen Seiten folgen im selben Monat.
+
+**Verliere ich die Kontrolle, wenn ich Marketing auslagere?**
+Nur wenn der Dienstleister ohne dich veröffentlichen darf. Behalte Freigaberechte und Konten bei dir, dann behältst du auch die Kontrolle.
+
+**Was passiert mit Daten und Inhalten, wenn ich die Zusammenarbeit beende?**
+Bei GetMarketing bleiben veröffentlichte Inhalte auf deiner Website. Den Zugang des Anbieters entfernst du über deine eigenen Konten.
+
+**Lohnt sich das Auslagern ohne eigene Marketingkraft?**
+Ja, wenn jemand im Unternehmen freigibt und Produktfragen beantwortet. Dafür reichen ein paar Stunden im Monat.
+
+## Finde heraus, welche Aufgaben du zuerst abgeben solltest
 
 [ Website kostenlos prüfen ] · [ Kostenlose Diagnose anfragen ]

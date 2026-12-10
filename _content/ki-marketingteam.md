@@ -1,77 +1,92 @@
-TITLE: KI-Marketingteam: gefunden werden ohne Einstellung
-DESCRIPTION: Ein KI-Marketingteam für Unternehmen ohne eigenes: GetMarketing analysiert deine Website, behebt, was Sichtbarkeit kostet, und baut Seiten und Posts.
+TITLE: KI-Marketingteam: sechs Agenten, eine Freigabe | GetMarketing
+DESCRIPTION: So ist ein KI-Marketingteam aufgebaut: sechs spezialisierte Agenten geben Arbeit weiter, du gibst frei, bevor etwas live geht. Rollen, Übergaben, Kosten.
 
-# Ein KI-Marketingteam, mit dem du gefunden wirst
+# KI-Marketingteam: sechs Fach-Agenten und du als letzte Instanz
 
-Du hast kein Marketingteam, und Marketing rutscht immer wieder auf nächste Woche. GetMarketing erledigt die Arbeit, die ein kleines Team machen würde: Es analysiert deine Website, behebt, was dich Sichtbarkeit kostet, und baut laufend die Seiten und Beiträge, die Anfragen über Google, KI-Antworten und LinkedIn bringen. Deine Aufgabe ist die Freigabe.
+Ein KI-Marketingteam gibt kleinen und mittleren Unternehmen die Rollen einer Marketingabteilung, ohne dass du jede Stelle besetzen musst. Hier siehst du, wie das Team aufgebaut ist, wie eine Aufgabe von Agent zu Agent wandert und an welchen Stellen du entscheidest. Am Ende steht der Vergleich mit einem Team aus eigenen Leuten.
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
-## Das Problem: Marketing ohne Verantwortlichen
+Über 55 Projekte in SEO, LinkedIn und KI-Automatisierung · 383.000 organische Besucher im Monat für einen Onlineshop · +96 % Sichtbarkeit für einen Sondermaschinenbauer
 
-Den meisten kleinen Unternehmen fehlen keine Ideen. Ihnen fehlt jemand, der das Marketing verantwortet. Agenturen sind teuer, Freelancer kommen und gehen, und auch KI-Tools braucht jemand, der sie bedient. Währenddessen sinkt nach einem Relaunch leise die Sichtbarkeit, oder die Website wird nur von Leuten gefunden, die den Markennamen schon kennen.
+## Die Rollen im KI-Marketingteam
 
-## Was dein KI-Marketingteam abdeckt
+GetMarketing teilt die Marketingarbeit in sechs Rollen auf. Jede Rolle ist ein eigener KI-Agent mit genau einer Aufgabe. Ein einzelner Allzweck-Assistent verliert schnell den Überblick und vermischt Aufgaben. Spezialisierte KI-Marketing-Agenten lassen sich dagegen einzeln prüfen und verbessern.
 
-| Rolle in einem klassischen Team | Was GetMarketing macht |
-|---|---|
-| Marketingleitung | Diagnose aus echten Suchdaten, Prioritäten, Monatsplan |
-| SEO-Spezialist | Technische Fixes: Weiterleitungen, Kategorieseiten, Titles, Dubletten, interne Links |
-| Texter | Kategorieseiten, Ratgeber und Seiten für KI-Antworten in deiner Tonalität |
-| LinkedIn-Unterstützung | Entwürfe für Unternehmen und Geschäftsführung. Du postest sie selbst. |
-| Analyst | Alarm bei Sichtbarkeitsverlust plus Monatsbericht: Seiten live, Rankings, Anfragen |
+- **Analyst.** Wertet deine Daten aus der Google Search Console und deine Website aus. Er findet verlorene Rankings, misst den Anteil des Traffics über deinen Markennamen und listet Suchanfragen mit Kaufabsicht, die heute nur deine Wettbewerber gewinnen.
+- **SEO- und Technik-Agent.** Behebt, was Sichtbarkeit blockiert: fehlende Weiterleitungen nach einem Relaunch, Filter-URLs, die eigentlich Kategorieseiten sein sollten, schwache Titles, Dubletten und fehlende interne Links.
+- **Texter.** Schreibt neue Seiten und Ratgeber zu den Suchanfragen, die der Analyst gefunden hat. Grundlage sind deine Antworten aus dem Onboarding und deine eigenen Unterlagen.
+- **Agent für KI-Antworten (GEO).** Bereitet Inhalte so auf, dass ChatGPT, Perplexity und die Google AI Overviews sie zitieren können. Dazu gehören klare Definitionen und kurze Antworten auf die Fragen deiner Kunden.
+- **LinkedIn-Agent.** Macht aus denselben Themen Entwürfe für Beiträge von dir oder deiner Geschäftsführung. Posten tust du selbst.
+- **Reporting-Agent.** Beobachtet die Sichtbarkeit, schlägt Alarm bei Verlusten und schreibt den Monatsbericht mit allem, was live ging, was rankt und welche Anfragen kamen.
 
-Bezahlte Anzeigen, E-Mail-Strecken und individuelle Automatisierung gibt es über unser Enterprise-Team.
+## Wie eine Aufgabe durch das Team läuft
 
-## So funktioniert es
+Ein Team ist nur so gut wie seine Übergaben. Ein typischer Fall aus einem Onlineshop zeigt die ganze Kette.
 
-1. **Verbinde** deine Website und die Search Console. Das dauert zwei Minuten.
-2. **Erhalte die Diagnose:** Verluste, Markenanteil, technische Fehler, ungenutzte Nachfrage.
-3. **Gib den Plan frei:** zuerst Fixes, dann neue Seiten, jeweils mit erwarteten Suchen.
-4. **Gib die Arbeit frei:** Seiten werden in deinem Shop oder CMS veröffentlicht, LinkedIn-Entwürfe liegen fertig zum Posten bereit.
-5. **Sieh die Ergebnisse** jeden Monat, in Anfragen statt in Eitelkeitskennzahlen.
+**1. Der Analyst bemerkt einen Verlust.** Nach dem Relaunch rankt die alte URL einer umsatzstarken Kategorie nicht mehr. Die neue URL hat keine Historie, und kein interner Link führt zu ihr.
 
-## Qualität, die du nicht beaufsichtigen musst
+**2. Der Technik-Agent bereitet die Lösung vor.** Er ordnet alte und neue URLs einander zu und entwirft die Weiterleitungen. Dabei fällt ihm auf, dass die Kategorie nur über eine Filter-URL erreichbar ist. Er schlägt eine eigene Kategorieseite vor.
 
-Ein KI-Team ist nur nützlich, wenn du nicht alles umschreiben musst, was es liefert. Deshalb startet jeder Beitrag mit deinen Onboarding-Antworten, deinen eigenen Unterlagen und echten Suchdaten, nicht mit einem leeren Prompt.
+**3. Der Texter füllt die Seite.** Er schreibt den Kategorietext und einen kurzen Kaufratgeber zu den passenden Fragen.
 
-Du siehst jeden Beitrag, bevor er live geht, und kannst ihn mit einem Klick ändern oder ablehnen.
+**4. Der GEO-Agent schärft den Inhalt.** Er ergänzt eine klare Definition und einen kurzen Antwortblock, den KI-Suchen zitieren können.
 
-## Im Vergleich zu den Alternativen
+**5. Der LinkedIn-Agent greift das Thema auf.** Du bekommst einen Entwurf zum Sortiment für die Unternehmensseite.
 
-| | Agentur | Freelancer | KI-Content-Tools | GetMarketing |
-|---|---|---|---|---|
-| Erstellt die Strategie für dich | Manchmal | Selten | Nein | Ja |
-| Behebt technische Probleme | Manchmal | Selten | Nein | Ja |
-| Läuft, ohne dass du antreiben musst | Nein | Nein | Nein | Ja |
-| Deine Freigabe, bevor etwas live geht | Ja | Ja | Nein | Ja |
-| Zeigt, was es gebracht hat | Selten | Nein | Nein | Ja, monatlich |
-| Kosten pro Monat | 2.000–4.500 € | Unterschiedlich, oft wechselnd | Gering, aber du machst die Arbeit | 249 € pro Domain |
+**6. Der Reporting-Agent verfolgt das Ergebnis.** Die Kategorie kommt auf die Beobachtungsliste, und der Monatsbericht zeigt, ob das Ranking zurückkommt.
 
-## Ergebnisse aus der Methode dahinter
+Jeder Agent gibt ein festes Ergebnis weiter. Niemand beginnt bei null, und bei einem Fehler siehst du sofort, an welcher Stelle er entstanden ist.
 
-GetMarketing beruht auf dem Ansatz, den Darya Kablash in über 55 Projekten eingesetzt hat:
+## An diesen Stellen gibst du frei
 
-- 383.000 organische Besucher im Monat für einen Schmuck-Onlineshop
-- +96 % Sichtbarkeit im Sondermaschinenbau, mit dem wichtigsten Produkt-Keyword auf Platz 1
-- 383.943 organische Besucher im Monat für einen Schmuck-Onlineshop, mit rund 15 neuen Seiten pro Monat
+Das Team bereitet vor, und du entscheidest. Es gibt drei Freigabepunkte. Zuerst bestätigst du den priorisierten Plan nach der Diagnose. Danach prüfst du jede Seite, jeden Fix und jeden Ratgeber, bevor er in deinem Shop oder CMS erscheint. Zuletzt bekommst du die LinkedIn-Entwürfe und postest nur, was dir gefällt.
 
-„Her work contributed meaningfully to increasing our brand visibility and recognition in a niche B2B market.“ Nicholas Ottersbach, Commercial & BD Leader, Energy & Climate Tech (Original auf Englisch)
+Bei jedem Schritt kannst du freigeben, ändern oder ablehnen. Abgelehnte Entwürfe gehen mit deinem Kommentar an den zuständigen Agenten zurück. In der Praxis korrigieren die meisten Geschäftsführer dabei vor allem Details zu ihren eigenen Produkten. Genau dieses Wissen hat nur dein Unternehmen.
+
+## Marketingteam aufbauen mit Personal oder mit KI
+
+Wer ein Marketingteam klassisch aufbauen will, braucht Leute für Analyse, technisches SEO, Texte, KI-Suche, LinkedIn und Reporting. Kleine Unternehmen stellen selten sechs Personen ein. Meist gibt es eine Stelle, und diese eine Person soll alles abdecken.
+
+| | Eine Marketingstelle | KI-Marketingteam |
+|---|---|---|
+| Kosten | Rund 60.000 € im Jahr | 249 € im Monat pro Domain oder 2.490 € im Jahr |
+| Gut abgedeckte Rollen | Meist zwei bis drei | Sechs, jede mit eigenem Agenten |
+| Urlaub und Krankheit | Die Arbeit ruht | Das Monitoring läuft weiter |
+| Einarbeitung | Mehrere Wochen | Im ersten Monat enthalten |
+| Bei Kündigung | Das Wissen geht mit | Pläne, Seiten und Berichte bleiben bei dir |
+
+Die Rechnung ist schnell gemacht. 2.490 € im Jahr sind ein kleiner Teil eines Gehalts. Trotzdem hat eine gute Fachkraft Urteilsvermögen, Kontakte und Ideen, die kein Agent mitbringt. Für viele Firmen ist deshalb diese Reihenfolge sinnvoll: Zuerst übernimmt das KI-Team die wiederkehrende Arbeit, später kommt eine Person für die Aufgaben dazu, die wirklich einen Menschen brauchen. Wie die operative Woche aussieht, beschreibt die Seite zum [KI-Marketing-Manager und seinen wöchentlichen Aufgaben](/ki-marketing-manager/).
+
+## Was die Agenten den Menschen überlassen
+
+Ein KI-Marketingteam ist stark bei wiederkehrender, datengetriebener Arbeit. Bei Entscheidungen über dein Angebot, deine Preise, Partnerschaften oder Pressearbeit braucht es Menschen. Bezahlte Anzeigen, E-Mail-Strecken und individuelle Automatisierung gehören nicht zum Standardteam. Sie gibt es über [Enterprise](/de/enterprise/) mit einer festen Person, die auf demselben System arbeitet. Enterprise beginnt mit einer kostenlosen Diagnose.
+
+Rechne mit drei bis sechs Monaten bis zu sichtbaren Ergebnissen. Technische Fixes wirken oft früher, neue Seiten brauchen Zeit, bis sie gefunden werden. Wenn du eine Ebene höher Orientierung brauchst, etwa welcher Kanal zuerst kommt oder was du einstellen solltest, lies die Seite zum [KI-CMO](/ki-cmo/).
+
+## Für wen sich ein KI-Marketingteam eignet
+
+Das Modell passt zu Unternehmen mit echter Nachfrage und ohne jemanden, der das Marketing verantwortet. Typisch sind Mittelständler, die nur über ihren Firmennamen gefunden werden, und Shops mit Verlusten nach einem Relaunch. Wie das im B2B-Umfeld aussieht, zeigt die Lösung für den [B2B-Mittelstand](/de/loesungen/b2b-mittelstand/). Die [Referenz Sondermaschinenbau](/de/referenzen/sondermaschinen/) zeigt die Methode dahinter mit +96 % Sichtbarkeit und Platz 1 für das wichtigste Produkt-Keyword.
+
+Falls du dein Marketing komplett abgeben willst und wissen möchtest, was im Haus bleiben sollte, hilft der Leitfaden zum Thema [Marketing auslagern](/marketing-auslagern/).
 
 ## Häufige Fragen
 
-**Was ist ein KI-Marketingteam?**
-Ein System, das die Rollen eines kleinen Marketingteams abdeckt (Strategie, SEO, Content, LinkedIn und Reporting) und die Arbeit erledigt, statt sie nur vorzuschlagen.
+**Aus wie vielen Agenten besteht das KI-Marketingteam?**
+Aus sechs: Analyst, SEO- und Technik-Agent, Texter, Agent für KI-Antworten, LinkedIn-Agent und Reporting-Agent. Jeder hat eine Aufgabe und gibt ein festes Ergebnis an den nächsten weiter.
 
-**Brauche ich Marketingwissen?**
-Nein. Du musst dein Geschäft kennen. Der Onboarding-Fragebogen hält genau das fest.
+**Können die Agenten ohne mich veröffentlichen?**
+Nein. Seiten, Fixes und Ratgeber gehen erst nach deiner Freigabe live. LinkedIn-Beiträge werden nie in deinem Namen gepostet.
 
-**Was kostet es?**
-249 € im Monat pro Domain, alles inklusive. Mehrere Marken bedeuten einfach mehrere Domains.
+**Wissen alle Agenten dasselbe über mein Unternehmen?**
+Ja, innerhalb deines Kontos. Onboarding-Antworten, Unterlagen und Suchdaten stehen jedem Agenten zur Verfügung. Der Texter weiß also, was der Analyst gefunden hat.
 
-**Kann ich stattdessen ein menschliches Team bekommen?**
-Ja. Enterprise arbeitet wie eine Boutique-Agentur mit fester Ansprechperson und beginnt mit einer kostenlosen Diagnose.
+**Kann ich das KI-Marketingteam mit eigenen Mitarbeitenden kombinieren?**
+Ja. Oft gibt eine Person im Haus frei und ergänzt Fachwissen. Die Agenten nehmen ihr die wiederkehrende Arbeit ab.
 
-## Dein Team startet mit einer Diagnose
+**Was passiert mit der Arbeit, wenn ich kündige?**
+Du kannst monatlich kündigen. Seiten und Fixes, die live gegangen sind, bleiben auf deiner Website.
+
+## Dein Team startet mit der Diagnose des Analysten
 
 [ Website kostenlos prüfen ]

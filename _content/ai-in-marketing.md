@@ -1,78 +1,97 @@
-TITLE: AI in Marketing: What Works and What Fails | GetMarketing
-DESCRIPTION: What marketing AI can do, where it fails and how GetMarketing uses it to check your website, fix errors and build pages that bring enquiries.
+TITLE: AI in Marketing: What Works by Task and Where It Still Fails
+DESCRIPTION: AI in marketing task by task: research, content, SEO, ads, email, reporting and service. Concrete examples, the limits, and what you should still check.
 
-# AI in marketing that brings you enquiries, not just copy
+# AI in marketing: what works today, task by task
 
-AI in marketing is everywhere now, as a text generator, chatbot or image tool. On its own, that rarely brings more enquiries. GetMarketing uses AI where it delivers results: it finds what costs your website visibility, fixes it and keeps building pages and posts for Google, AI answers and LinkedIn. You just approve.
+This guide to AI in marketing is for owners and marketers in small and mid-sized companies who want to know which tasks AI handles well today and which ones still need a person. You get a task-by-task overview, a worked example and a list of the checks that protect your facts, your tone and your brand.
 
-[ Check my website for free ] · €249 per month per domain · cancel monthly
+[ Check my website for free ] · practical guide · examples by task
 
-## What is AI in marketing?
+55+ projects in SEO, LinkedIn and AI automation · 6M+ organic visitors across client projects
 
-AI in marketing means using artificial intelligence for marketing tasks: analysis, planning, copy, images, personalisation and reporting. The value depends less on the model than on what the AI works with: real data, your expertise and your approval.
+## What AI in marketing means in practice
 
-## How AI is used in marketing
+Most people meet AI for marketing as a chat window that writes text. In daily work, AI in marketing covers three kinds of jobs. It reads large amounts of data and points out patterns. It produces first drafts of copy, images and code. And it runs repeated steps on a schedule, such as checking rankings every week or summarising campaign results every month.
 
-- **Analysis:** evaluating search data, competitors and your website in minutes instead of days.
-- **Content:** copy, guides and posts that fit your brand.
-- **AI visibility (GEO):** structuring content so ChatGPT and Google's AI Overviews cite it.
-- **Personalisation:** content for different audiences and stages.
-- **Chatbots and service:** answers to common questions around the clock.
+The quality of the output depends on three inputs: real data about your market, such as search queries from Google Search Console, context about your company, and a person who reviews the result. If one is missing, the output gets generic or wrong.
 
-## Where marketing AI fails
+## AI in marketing by task
 
-- **Generic output:** without context, every text sounds the same.
-- **Work comes back to you:** you become the editor of dozens of drafts.
-- **Credits as a black box:** every regeneration costs, even when the AI got it wrong.
-- **Volume instead of impact:** lots of posts, but nobody searches for them.
+| Task | Where AI works well | Where it fails | What you check |
+|---|---|---|---|
+| Research | Clustering hundreds of search queries, summarising competitor pages | Inventing market sizes or sources | Every number and source |
+| Content | Outlines, first drafts, rewrites for other channels | Expert detail, opinions, current facts | Facts, tone, claims |
+| SEO | Finding duplicate titles, broken links, missing internal links | Judging which pages matter for revenue | Priorities |
+| Ads | Headline and description variants, search term reviews | Knowing your margins and legal limits | Claims, budget rules |
+| Email | Subject line variants, segment summaries | Writing to people it knows nothing about | Personal data, consent |
+| Reporting | Turning raw numbers into a readable summary | Explaining causes it cannot see | Conclusions |
+| Customer service | Answering repeated questions from your own documents | Complaints, exceptions, refunds | Handover to a person |
 
-## How GetMarketing uses AI in marketing for you
+**Research.** An AI groups 800 search queries by intent in minutes. Ask it for the size of your market and it may produce a convincing number with no source behind it.
 
-1. **Diagnosis** of your website with real search data: losses, brand share, errors, untapped demand
-2. **Priorities** by impact, with expected searches per page
-3. **Technical fixes:** redirects, category pages, titles, duplicates
-4. **Pages and guides** in your tone of voice, published after approval
-5. **Content for AI answers** and LinkedIn drafts that you post yourself
-6. **Monitoring and report:** what went live, what ranks, which enquiries came in
+**Content.** AI writes solid first drafts when it gets a clear brief and your own material. It struggles with the details that make a text credible: a tolerance in a machine spec, a delivery time, a real customer objection. Google judges the result by its usefulness, as explained in our page on [whether Google penalises AI content](/does-google-penalize-ai-content/).
 
-No credits and no tool you have to operate.
+**SEO.** Technical checks are a strong area. An AI can compare every title on your site, find filter URLs that compete with category pages and suggest internal links. Deciding which of 200 findings to fix first still needs knowledge of what you sell. Our guide to the [AI SEO tool](/ai-seo-tool/) market explains which tools cover which part.
 
-## What GetMarketing replaces
+**Ads.** AI produces dozens of headline variants and spots wasteful search terms. It does not know that one product has a low margin or that "fastest delivery" needs proof.
 
-| What you need | On your own | With GetMarketing |
-|---|---|---|
-| Strategy and prioritisation | Fractional CMO, often from €3,000 per month | included |
-| SEO and technical fixes | Agency, €2,000–4,500 per month | included |
-| Copy and LinkedIn | Freelancer, depending on scope | included |
-| Analysis and reporting | often not at all | included |
-| Total | several thousand euros per month | €249 per month per domain |
+**Email.** Subject lines are an easy win. Personalised emails built on thin data are risky, because a wrong name or product does more harm than a neutral text.
 
-## Quality you can rely on
+**Reporting.** AI turns a spreadsheet into three readable paragraphs. It cannot know that the drop in March came from a price change your sales team made.
 
-Every piece is built from your onboarding answers, your materials and real search data. Before anything goes live, you approve, edit or reject it. Behind it is a method from more than 55 projects.
+## One task, before and after AI
 
-## Who AI in marketing is worth it for
+Take an online shop with 40 category pages that have no text, only product grids. Writing a useful introduction for each page by hand takes roughly an hour per page, so about a working week.
 
-- Small and mid-sized companies without a marketing team
-- Online shops with lost or untapped visibility on Google
-- B2B niches with lots of expertise that aren't found enough
+With AI the work changes shape. First the AI pulls the search queries that each category already gets impressions for. Then it writes a draft per page that answers those queries, using the shop's own product data. A person then reads every draft and corrects material names, sizes and care instructions. The review takes about ten minutes per page. The total drops to around a day, and the drafts are built on real demand.
 
-If you'd rather have a dedicated contact, Enterprise gives you a boutique agency on the same system.
+The review step is where the value is protected. A typical error in this kind of work is a draft that calls a gold-plated item solid gold, because "gold" appears in the search queries. Without a check, that sentence goes live and creates returns.
 
-## Frequently asked questions about AI in marketing
+## The limits: facts, tone and brand risk
 
-**What does AI in marketing mean?**
-Using artificial intelligence for analysis, planning, content and reporting in marketing.
+**Facts.** Language models predict likely text. They do not look up the truth unless you give them a source. Every number, date, price and technical value needs a human check or a source the AI was told to use.
 
-**Does AI replace people?**
-No. It takes over the repetitive work. Direction, expertise and approval stay with you.
+**Tone.** Without examples of your writing, AI falls back to the same polished phrases. Give it three texts you like and a list of words you never use.
 
-**Does AI in marketing make sense for small companies?**
-Especially for them, because it does the work of a team at a fraction of the cost.
+**Brand risk.** A wrong claim in an ad or a chatbot that invents a refund rule can cost more than the time AI saved. Decide in advance which statements need approval.
 
-**What does GetMarketing cost?**
-€249 per month per domain, everything included, cancel monthly.
+**Data.** Do not paste customer lists or contracts into tools that lack a data processing agreement.
 
-## Use AI where it brings enquiries
+## Where to start with AI for marketing
+
+**1. Pick one repeated task.** Choose something you do every week or month, such as a ranking check or a monthly report.
+
+**2. Give it your data and context.** Connect real sources and write a short brief about your company, products and tone.
+
+**3. Define the review.** Decide who checks what before anything is published or sent.
+
+**4. Measure one number.** Hours saved, pages published or enquiries received.
+
+**5. Add the next task.** Once one task runs reliably, add the next. Linked tasks that run on their own are what [AI marketing automation](/ai-marketing-automation/) covers. Rule-based email flows are explained on the [marketing automation](/marketing-automation/) page.
+
+## How GetMarketing applies AI in marketing
+
+GetMarketing is one way to put the steps above into practice for visibility on Google, in AI answers and on LinkedIn. You connect your website and Google Search Console. The agents then diagnose lost rankings, the share of brand-name traffic and buying-intent searches that only competitors win. They fix technical problems, draft new pages and guides, prepare content for AI answers and write LinkedIn drafts that you post yourself. You approve, edit or reject every piece before it goes live. The [AI marketing team](/ai-marketing-team/) page shows which agent does which part.
+
+For one online shop, this method contributed to 383,000 organic visitors a month, as the [jewellery shop case study](/case-studies/jewelry-online-shop/) shows. Results usually take three to six months. The price is €249 per month per domain, and you can cancel monthly.
+
+## Frequently asked questions
+
+**Which marketing task should I hand to AI first?**
+Start with a task that repeats and has a clear input, such as grouping search queries or writing a monthly report. Keep prices and offers in your own hands.
+
+**How do I stop AI marketing copy from sounding generic?**
+Give the AI your own material: product sheets, real customer questions and two or three texts in the tone you want. Then edit the draft with the details only you know.
+
+**Do I need a separate AI tool for every marketing task?**
+No. Many tasks can run in one general assistant if you give it good context. Separate tools make sense where they connect to your data, for example a crawler for technical SEO.
+
+**Can an AI chatbot answer my customers on its own?**
+It can answer repeated questions from your own documents. Complaints, exceptions and anything about money should go to a person, and the chatbot should say so clearly.
+
+**Which AI marketing examples work best for small companies?**
+Search query analysis, first drafts of pages, technical SEO checks and monthly reports. They save time with little brand risk, as long as someone reviews the output.
+
+## Put AI to work on the tasks that bring enquiries
 
 [ Check my website for free ]

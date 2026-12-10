@@ -1,77 +1,75 @@
-TITLE: Marketing for SaaS: Get Found by Buyers | GetMarketing
-DESCRIPTION: Marketing for B2B SaaS without a marketing team: GetMarketing diagnoses your site, fixes what costs visibility and builds pages for buying searches.
+TITLE: Marketing for SaaS: Pages, Funnel and Metrics | GetMarketing
+DESCRIPTION: Marketing for SaaS explained: use-case, comparison and integration pages, the trial and demo funnel, CAC and payback, and how to get cited in AI answers.
 
-# Marketing for SaaS that gets you found by buyers, not just visitors
+# Marketing for SaaS: pages, funnel and metrics for paying users
 
-Early-stage SaaS companies rarely have a marketing team, but they still need demand. GetMarketing diagnoses your website, fixes what costs you visibility and builds the pages that buyers search for: comparisons, use cases, integrations and answers that AI assistants cite. You approve, and the system does the work.
+Marketing for SaaS follows its own rules, because buyers compare tools on their own and often ask an AI assistant for a shortlist before they visit any website. This guide is for founders and small teams at B2B software companies. It explains which pages a SaaS site needs, how the trial or demo funnel connects to them, which numbers to watch and how to get your product named in AI answers.
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 
-## What SaaS marketing actually takes
++105% non-brand clicks in two months for an AI software startup · #1 for key product terms for a B2B software reseller · Method from 55+ projects
 
-SaaS marketing is different from classic product marketing in three ways:
-- **Buyers research before they talk to anyone.** They compare tools, read reviews and increasingly ask ChatGPT for a shortlist.
-- **The product changes constantly.** Pages go stale fast.
-- **Retention matters as much as acquisition.** Content has to help existing users, not just attract new ones.
+## What makes marketing for SaaS different
 
-For a small team, the most reliable channel is usually organic search and AI answers: pages that keep bringing qualified visitors without a growing ad budget.
+Three things shape a B2B SaaS marketing strategy more than in most other markets. Buyers research alone for a long time, so your website has to answer their questions before sales ever speaks to them. The category is often crowded or young, which means buyers search for problems and comparisons more than for your brand. The product also changes every few weeks, so pages about features and integrations go out of date quickly.
 
-## The SaaS pages that move the needle
+For small teams this usually points to organic search and AI answers as the first channel to build. Pages that rank keep bringing qualified visitors without a growing budget, and AI assistants draw on the same pages when they recommend tools. Ads work better later, once you know which message converts.
 
-| Page type | Why it works |
-|---|---|
-| "Alternative to X" and comparison pages | Buyers already know the category and are choosing |
-| Use-case and industry pages | They match how buyers describe their problem |
-| Integration pages | High intent and low competition |
-| Problem guides | They capture buyers before they know the solution |
-| Pages built for AI answers | Assistants cite clear, structured, factual pages |
+## Start with your ICP and use-case pages
 
-## How GetMarketing runs your SaaS marketing
+Every SaaS marketing plan begins with the ideal customer profile: the company size, role and situation in which your product solves a painful problem. "Finance teams at companies with several entities who still approve invoices by email" gives you far more to work with than "tech companies".
 
-1. **Diagnosis:** brand vs. non-brand traffic, competitors' ranking pages, technical problems, untapped buying searches
-2. **Plan:** comparison, use-case and integration pages ranked by impact
-3. **Fixes:** titles, internal links, duplicates, indexing
-4. **Pages and posts:** written in your voice from onboarding and product materials, published only after your approval
-5. **LinkedIn for founders:** drafts you post yourself
-6. **Report:** live pages, rankings and enquiries every month
+From the ICP come the use-case pages. Each page describes one job your product does for one type of buyer, in the words that buyer would use in a search. A tool for invoice approval might need separate pages for approval workflows in construction firms, in agencies and in companies with several entities. A single generic features page rarely ranks for any of those searches, because none of them is its main topic.
 
-Paid ads, lifecycle email and outbound are not part of the core plan. If you need them, our Enterprise team can help.
+## Comparison, alternative and integration pages
 
-## What it costs compared to the alternatives
+These pages reach buyers who already know the category and are choosing. A search for "alternative to" a known tool or for two products side by side comes from someone close to a decision. A fair comparison page with a clear table and honest limits of your own product tends to convert well.
 
-| | On your own | With GetMarketing |
-|---|---|---|
-| Strategy and priorities | Fractional CMO, often €3,000+/month | included |
-| SEO and technical fixes | Agency, €2,000–4,500/month | included |
-| Pages, guides, LinkedIn drafts | Freelancers, varies | included |
-| Reporting | Often skipped | included |
-| Total | Several thousand euros a month | €249/month per domain |
+Integration pages work in a similar way. Someone searching for your category together with the name of their CRM already knows what they need. A page per integration that explains what syncs and how setup works answers that search directly, often against little competition.
 
-## Common SaaS marketing mistakes
+One warning from practice: a comparison page can collect many impressions and still win no clicks. In the [AI software startup case study](/case-studies/ai-software-startup/), one comparison page held half of all impressions and no clicks. New titles and openings for pages like that are often the fastest win on a SaaS site.
 
-- Publishing blog posts no one searches for, while comparison pages are missing
-- Ranking only for your own brand name
-- Spreading a thin budget across too many channels at once
-- Measuring sign-ups but not which pages brought them
+## Connect the pages to your trial or demo funnel
 
-## Who this is for
+Traffic matters only when it reaches the next step. A problem guide can offer a template or checklist, a use-case page a trial with a matching starting setup, and a comparison page a demo, because that reader is close to choosing.
 
-- B2B SaaS companies after the first revenue, with no marketing hire yet
-- Technical founders who can build, but don't want to become marketers
+After sign-up the work moves into the product. Activation is the moment a new user first gets the result they came for, such as a first report sent or a first test run. A page that brings fewer sign-ups with a high activation rate is often worth more than a page with many sign-ups that never activate.
 
-Pre-revenue? The free marketing plan is a better first step.
+## The SaaS metrics to watch: CAC, activation and payback
 
-## SaaS marketing FAQs
+Customer acquisition cost (CAC) is what you spend on marketing and sales divided by the number of new paying customers in the same period. Payback shows how many months of gross margin one customer needs to repay that cost. Here is a worked example. Say you spend €12,000 in a quarter and win ten customers. Your CAC is €1,200. If each customer pays €100 a month at 80% gross margin, they bring in €80 a month, and the payback period is 15 months.
 
-**What is SaaS marketing?**
-Marketing for software sold as a subscription, with a focus on research-driven buyers, fast-changing products and retention.
+Organic pages change this calculation over time. Their cost is front-loaded, and every new customer they bring later lowers the average CAC. The share of non-brand clicks in Search Console shows which pages bring new demand and which only catch people who already know you.
 
-**Which channels work best for B2B SaaS?**
-For small teams: organic search, AI answers and founder-led LinkedIn. Ads work once you know what converts.
+## Content that gets a SaaS cited in AI answers
 
-**What does GetMarketing cost?**
-€249 per month per domain, everything included.
+Buyers increasingly ask ChatGPT, Perplexity or Google AI Overviews which tool to use. These assistants quote pages that answer a question clearly, name the product and its use case, show facts in tables or lists and appear on other sites too. For a SaaS company this means a glossary with clear definitions, neutral comparison pages and mentions in review sites and partner directories.
 
-## See what your SaaS is missing
+Check what the assistants answer for your five most important buyer questions, and which sources they quote. In the case above, Google's AI Overview began to name the company for one of its main comparison searches within two months. ChatGPT still named only competitors at that point, which shows how much longer that part can take.
+
+## How GetMarketing runs marketing for SaaS
+
+GetMarketing is a team of AI agents that does this work for small software companies. It connects to your website and Search Console, measures your share of brand and non-brand traffic and finds the buying searches only competitors win. From that it plans use-case, comparison, integration and glossary pages, writes them from your onboarding and product materials and publishes them after your approval. It also fixes competing pages, checks AI answers and drafts LinkedIn posts for founders. If you want the strategic layer as well, the [AI CMO](/ai-cmo/) page explains how priorities and budget decisions are made from search data.
+
+In the AI software startup case, eight new pages went live within eight days and non-brand clicks rose 105% in two months. The [B2B software case study](/case-studies/b2b-software/) shows a reseller in a crowded market reaching #1 for key product terms with one page per module. Results usually build over three to six months. Early-stage teams can see what this looks like in the [use case for startups](/use-cases/startups/), and teams that sell to larger accounts will find more on [B2B lead generation](/b2b-lead-generation/).
+
+## Frequently asked questions
+
+**Which pages should a new SaaS website build first?**
+Start with one use-case page per core buyer and job, then comparison pages for the tools buyers already consider, then integration pages. Problem guides and glossary pages come after that.
+
+**Is SEO worth it for an early-stage SaaS company?**
+Usually yes, once you know your ICP and have a first group of paying customers. Pages take three to six months to show their full effect, but they keep working after that and lower your average CAC over time.
+
+**How do I measure marketing for SaaS without a data team?**
+Use Search Console for non-brand clicks, your analytics tool for sign-ups by landing page and your product data for activation. A monthly view of those three numbers per page type is enough to make good decisions.
+
+**How do I get my software recommended by ChatGPT?**
+Publish clear pages for each use case and comparison, with facts an assistant can quote, and get mentioned on review sites and partner pages. Then check the answers for your main buyer questions every month.
+
+**What does GetMarketing cost for a SaaS company?**
+€249 per month per domain, or €2,490 a year with two months free. Onboarding is included and you can cancel monthly. See the [pricing page](/pricing/).
+
+## See which buyer searches your SaaS is missing
 
 [ Check my website for free ]
