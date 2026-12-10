@@ -58,7 +58,7 @@ The same week done by hand would mean opening Search Console, comparing position
 
 Many companies already use an AI marketing assistant, a chat tool that writes a text when someone asks for one. It helps the person who already knows what to do next. An AI marketing manager keeps the list itself, decides what is due this week and brings finished work for approval. You do not need to write prompts or remember which page needs an update.
 
-The decisions above the weekly work, such as which channel comes first or what to stop, belong to the [AI CMO](/ai-cmo/) layer of the same system. The specialised agents that share the work between them are described on the [AI marketing team](/ai-marketing-team/) page. If you want to know which recurring workflows run without your input at all, see [AI marketing automation](/ai-marketing-automation/).
+The decisions above the weekly work, such as which channel comes first or what to stop, belong to the [AI CMO](/ai-cmo/) layer of the same system. The specialised agents that share the work between them are described on the [AI marketing team](/) page. If you want to know which recurring workflows run without your input at all, see [AI marketing automation](/ai-marketing-automation/).
 
 ## What it means for a marketing manager budget
 

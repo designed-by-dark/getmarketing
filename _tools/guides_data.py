@@ -12,8 +12,6 @@ CLUSTERS = [
   "en_sub": "What an AI marketing team, AI CMO or outsourced marketing can take off your plate.",
   "de_sub": "Was ein KI-Marketingteam, ein KI-CMO oder ausgelagertes Marketing dir abnehmen kann.",
   "pages": [
-   ("ai-marketing-team", "ki-marketingteam", "AI marketing team", "KI-Marketingteam",
-    "Which specialist agents the team has and how they hand work on.", "Welche Fach-Agenten im Team arbeiten und wie sie Arbeit übergeben."),
    ("ai-cmo", "ki-cmo", "AI CMO", "KI-CMO",
     "The marketing lead that decides what matters and gets it done.", "Die Marketingleitung, die Prioritäten setzt und sie umsetzt."),
    ("virtual-cmo", "virtueller-cmo", "Virtual CMO", "Virtueller CMO",

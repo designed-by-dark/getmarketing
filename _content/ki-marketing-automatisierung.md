@@ -33,7 +33,7 @@ Beide Ansätze haben ihren Platz. E-Mail-Strecken pflegen Kontakte, die du schon
 - **Berichte.** Einmal im Monat entsteht der Bericht: was live ging, was rankt und welche Anfragen kamen.
 - **Alarme.** Fällt die Sichtbarkeit deutlich, etwa nach einem Relaunch, bekommst du eine Meldung mit der wahrscheinlichen Ursache und einem Vorschlag zur Behebung.
 
-Früher musste jemand an jede dieser Aufgaben denken. Mit KI-Agenten fürs Marketing laufen sie nach Plan, und du siehst die Ergebnisse an einer Stelle. Welcher Agent welchen Schritt übernimmt, zeigt die Seite zum [KI-Marketingteam](/ki-marketingteam/).
+Früher musste jemand an jede dieser Aufgaben denken. Mit KI-Agenten fürs Marketing laufen sie nach Plan, und du siehst die Ergebnisse an einer Stelle. Welcher Agent welchen Schritt übernimmt, zeigt die Seite zum [KI-Marketingteam](/de/).
 
 ## So funktioniert die Freigabe
 

@@ -58,7 +58,7 @@ Von Hand hieße diese Woche: Search Console öffnen, Positionen in einer Tabelle
 
 Viele Firmen nutzen bereits einen KI-Marketing-Assistenten, also ein Chat-Tool, das auf Anfrage einen Text schreibt. Das hilft der Person, die schon weiß, was als Nächstes dran ist. Ein KI-Marketing-Manager führt die Liste selbst, entscheidet, was diese Woche fällig ist, und bringt fertige Arbeit zur Freigabe. Du musst keine Prompts schreiben und dir nicht merken, welche Seite eine Aktualisierung braucht.
 
-Die Entscheidungen oberhalb der Wochenarbeit, etwa welcher Kanal zuerst kommt oder was wegfällt, gehören zur Ebene des [KI-CMO](/ki-cmo/) im selben System. Wie sich spezialisierte Agenten die Arbeit teilen, beschreibt die Seite zum [KI-Marketingteam](/ki-marketingteam/). Welche wiederkehrenden Abläufe ganz ohne dein Zutun laufen, erklärt die Seite zur [KI-Marketing-Automatisierung](/ki-marketing-automatisierung/).
+Die Entscheidungen oberhalb der Wochenarbeit, etwa welcher Kanal zuerst kommt oder was wegfällt, gehören zur Ebene des [KI-CMO](/ki-cmo/) im selben System. Wie sich spezialisierte Agenten die Arbeit teilen, beschreibt die Seite zum [KI-Marketingteam](/de/). Welche wiederkehrenden Abläufe ganz ohne dein Zutun laufen, erklärt die Seite zur [KI-Marketing-Automatisierung](/ki-marketing-automatisierung/).
 
 ## Was das für dein Budget bedeutet
 

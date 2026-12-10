@@ -28,17 +28,17 @@ SKIP = {"agb", "terms", "avv", "dpa"}
 PAIRS = {"ki-marketing-agentur": "ai-marketing-agency", "ki-marketing-manager": "ai-marketing-manager", "ki-seo-tool": "ai-seo-tool",
          "marketing-automatisierung": "marketing-automation", "marketing-ki": "ai-in-marketing", "b2b-leadgenerierung": "b2b-lead-generation",
          "marketing-fuer-kleine-unternehmen": "marketing-for-small-businesses", "marketingplan-erstellen": "marketing-plan-generator",
-         "ki-cmo": "ai-cmo", "virtueller-cmo": "virtual-cmo", "ki-marketingteam": "ai-marketing-team",
+         "ki-cmo": "ai-cmo", "virtueller-cmo": "virtual-cmo",
          "ki-marketing-automatisierung": "ai-marketing-automation", "marketing-auslagern": "done-for-you-marketing",
          "seo-automatisieren": "automate-seo", "ki-blogartikel-schreiben": "ai-blog-writing", "saas-marketing": "marketing-for-saas",
          "b2b-leadgenerierung-strategien": "b2b-lead-generation-strategies", "linkedin-leadgenerierung-b2b": "b2b-linkedin-lead-generation",
          "bestraft-google-ki-content": "does-google-penalize-ai-content"}
 DE_SLUGS = set(PAIRS)
 # Short names for breadcrumbs, related cards and footers, where the title is too long to shorten automatically
-SHORT = {"ai-blog-writing": "AI Blog Writing", "ai-marketing-automation": "AI Marketing Automation", "ai-marketing-team": "AI Marketing Team",
+SHORT = {"ai-blog-writing": "AI Blog Writing", "ai-marketing-automation": "AI Marketing Automation",
          "b2b-lead-generation-strategies": "B2B Lead Generation Strategies", "virtual-cmo": "Virtual CMO",
          "b2b-leadgenerierung-strategien": "B2B-Leadgenerierung: Strategien", "ki-blogartikel-schreiben": "KI-Blogartikel",
-         "ki-marketing-automatisierung": "KI-Marketing-Automatisierung", "ki-marketingteam": "KI-Marketingteam", "virtueller-cmo": "Virtueller CMO",
+         "ki-marketing-automatisierung": "KI-Marketing-Automatisierung", "virtueller-cmo": "Virtueller CMO",
          "ai-marketing-agency": "AI Marketing Agency", "ai-marketing-manager": "AI Marketing Manager", "b2b-linkedin-lead-generation": "B2B LinkedIn Lead Generation",
          "done-for-you-marketing": "Done-for-You Marketing", "ki-marketing-agentur": "KI-Marketing-Agentur", "ki-marketing-manager": "KI-Marketing-Manager",
          "marketing-auslagern": "Marketing auslagern",

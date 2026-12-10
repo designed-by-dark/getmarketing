@@ -53,7 +53,7 @@ GetMarketing prepares and explains each decision, and you make it.
 
 GetMarketing carries out the approved plan itself: technical fixes such as redirects after a relaunch, titles, duplicates and internal links, new pages and guides published to your shop or CMS, content that gets you cited in ChatGPT, Perplexity and Google AI Overviews, and LinkedIn drafts that you post yourself. When visibility drops, you get an alert.
 
-How that work runs from week to week is described on the [AI marketing manager](/ai-marketing-manager/) page. The specialised agents behind it are explained under [AI marketing team](/ai-marketing-team/). If you are still weighing a person against software, the [virtual CMO comparison](/virtual-cmo/) sets out cost and the first 90 days for each model.
+How that work runs from week to week is described on the [AI marketing manager](/ai-marketing-manager/) page. The specialised agents behind it are explained under [AI marketing team](/). If you are still weighing a person against software, the [virtual CMO comparison](/virtual-cmo/) sets out cost and the first 90 days for each model.
 
 ## Reporting to management and shareholders
 

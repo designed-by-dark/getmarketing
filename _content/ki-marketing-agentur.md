@@ -67,7 +67,7 @@ Leg beide Angebote neben die Fragen von oben. Bei A bekommst du Texte, weißt ab
 
 Die Software passt zu Firmen, die Agenturergebnisse zu einem Preis wollen, den ein kleines Unternehmen tragen kann. Welche Kanäle sich in dieser Größe zuerst lohnen, beschreibt der Ratgeber zu [Marketing für kleine Unternehmen](/marketing-fuer-kleine-unternehmen/).
 
-Manche Unternehmen wollen eine feste Person. Bei [Enterprise](/de/enterprise/) arbeitet eine eigene Ansprechperson auf demselben System, und der Start ist eine kostenlose Diagnose. Agenturen und Berater können GetMarketing als White-Label-Partner einsetzen, wie die [Lösung für Agenturen](/de/loesungen/agenturen/) zeigt. Wer die Agenten hinter der Umsetzung verstehen will, findet den Aufbau beim [KI-Marketingteam](/ki-marketingteam/).
+Manche Unternehmen wollen eine feste Person. Bei [Enterprise](/de/enterprise/) arbeitet eine eigene Ansprechperson auf demselben System, und der Start ist eine kostenlose Diagnose. Agenturen und Berater können GetMarketing als White-Label-Partner einsetzen, wie die [Lösung für Agenturen](/de/loesungen/agenturen/) zeigt. Wer die Agenten hinter der Umsetzung verstehen will, findet den Aufbau beim [KI-Marketingteam](/de/).
 
 ## Häufige Fragen
 

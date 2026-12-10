@@ -51,7 +51,7 @@ Ohne deine Freigabe geht nichts live. GetMarketing bereitet die Entscheidung vor
 
 Eine Strategie nützt nur, wenn Arbeit folgt. GetMarketing setzt den freigegebenen Plan selbst um: technische Fixes wie Weiterleitungen nach einem Relaunch, Titles, Dubletten und interne Links, neue Seiten und Ratgeber, die nach Freigabe in deinem Shop oder CMS erscheinen, Inhalte für KI-Antworten in ChatGPT, Perplexity und der KI-Übersicht von Google sowie LinkedIn-Entwürfe, die du selbst postest. Fällt die Sichtbarkeit, bekommst du einen Alarm.
 
-Wie diese Arbeit Woche für Woche abläuft, beschreibt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/). Welche spezialisierten Agenten dahinter arbeiten, erklärt die Seite zum [KI-Marketingteam](/ki-marketingteam/). Wenn du noch zwischen einer Person und Software abwägst, findest du beim [virtuellen CMO](/virtueller-cmo/) einen Vergleich der Modelle mit Kosten und den ersten 90 Tagen.
+Wie diese Arbeit Woche für Woche abläuft, beschreibt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/). Welche spezialisierten Agenten dahinter arbeiten, erklärt die Seite zum [KI-Marketingteam](/de/). Wenn du noch zwischen einer Person und Software abwägst, findest du beim [virtuellen CMO](/virtueller-cmo/) einen Vergleich der Modelle mit Kosten und den ersten 90 Tagen.
 
 ## Berichten an Geschäftsführung und Gesellschafter
 

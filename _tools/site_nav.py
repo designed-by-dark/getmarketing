@@ -34,8 +34,8 @@ L = {
 
 # Guides menu: 4 columns, at most 7 links each (cluster index, page indexes).
 # Every topic page is in the menu, so each one gets a link from every page of the site.
-GUIDE_COLS = [(0, [0, 1, 2, 3, 4, 5]), (1, [0, 1, 2, 3]), (3, [0, 1, 2]), (None, [(2, 0), (2, 2), (2, 1), (4, 0), (4, 1), (5, 0)])]
-FOOTER_GUIDES = [(0, 0), (0, 1), (1, 0), (2, 1), (3, 0)]
+GUIDE_COLS = [(0, [0, 1, 2, 3, 4]), (1, [0, 1, 2, 3]), (3, [0, 1, 2]), (None, [(2, 0), (2, 2), (2, 1), (4, 0), (4, 1), (5, 0)])]
+FOOTER_GUIDES = [(0, 0), (0, 3), (1, 0), (2, 1), (3, 0)]
 
 
 def nb(s):
