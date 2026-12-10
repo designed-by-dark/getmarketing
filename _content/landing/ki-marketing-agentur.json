@@ -1,0 +1,246 @@
+{
+ "keyword": "KI-Marketing-Agentur",
+ "title": "KI-Marketing-Agentur im Abo: Du gibst nur frei | GetMarketing",
+ "description": "KI-Marketing-Agentur im Abo: Software recherchiert, schreibt Seiten und LinkedIn-Beiträge und stellt Seiten nach deiner Freigabe online. Monatlich kündbar.",
+ "hero": {
+  "eyebrow": "Agenturarbeit im Abo",
+  "h1": "Die KI-Marketing-Agentur, die fertige Arbeit liefert",
+  "highlight": "fertige Arbeit liefert",
+  "sub": "Software recherchiert deinen Markt, schreibt Seiten für deine Website und Beiträge für LinkedIn und stellt die Seiten online, sobald du sie freigibst. Jedes Stück prüfst du in einem Dashboard, wann es dir passt.",
+  "cta": "Website kostenlos prüfen",
+  "note": "Die Agenturmethode aus über 55 Kundenprojekten, umgesetzt als Software.",
+  "shot": "home"
+ },
+ "features": {
+  "eyebrow": "Agenturarbeit als Software",
+  "h2": "Was deine KI-Marketing-Agentur jeden Monat liefert",
+  "sub": "Fünf Dinge, die du von einer guten Agentur erwartest, alle im Dashboard sichtbar.",
+  "items": [
+   {
+    "tab": "Was du bekommst",
+    "title": "Ein Redaktionsplan, den du vorab siehst",
+    "text": "Im Kalender steht jede Seite und jeder Beitrag, der diesen Monat geplant ist. Zu jedem Stück gehören ein echter Suchbegriff mit seinem monatlichen Suchvolumen und eine Schätzung, wie viele Klicks und Anfragen es bringen kann.",
+    "points": [
+     "Seiten und Beiträge für den ganzen Monat",
+     "Jedes Stück mit echtem Keyword",
+     "Geschätzte Klicks und Anfragen je Stück"
+    ],
+    "shot": "calendar"
+   },
+   {
+    "tab": "Freigabe ohne Termine",
+    "title": "Du gibst Entwürfe im Dashboard frei",
+    "text": "Entwürfe kommen auf Deutsch und nach einer Qualitätsprüfung bei dir an. Du ergänzt, was nur du weißt, etwa Preise und Abläufe, und gibst den Entwurf frei oder forderst Änderungen an.",
+    "points": [
+     "Qualitätsprüfung vor deiner Freigabe",
+     "Freigeben, bearbeiten oder ändern lassen",
+     "Ohne dein Okay geht nichts live"
+    ],
+    "shot": "review"
+   },
+   {
+    "tab": "Fixes auf deiner Website",
+    "title": "Zuerst wird repariert, was dich Sichtbarkeit kostet",
+    "text": "Bevor neue Themen kommen, beheben die Agenten die Probleme auf deiner Website. Dazu gehören fehlende Seiten, dünne Inhalte, schwache Titel und kaputte Weiterleitungen nach einem Relaunch. Jede Änderung zeigt ihren Status und lässt sich zurücknehmen.",
+    "points": [
+     "Titel, Meta-Beschreibungen und Weiterleitungen",
+     "Neue Seiten für Leistungen ohne eigene Seite",
+     "Jede Änderung live, offen oder zurückgenommen"
+    ],
+    "shot": "changes"
+   },
+   {
+    "tab": "Was es gebracht hat",
+    "title": "Du siehst, welche Seiten Anfragen bringen",
+    "text": "In der Auswertung stehen organische Besucher, Anfragen, durchschnittliche Position und die Seiten, die ranken. Jede Woche zeigt dir ein Bericht, was live ging und was sich bewegt hat. Sinkt die Sichtbarkeit, bekommst du einen Alarm.",
+    "points": [
+     "Besucher, Anfragen und Rankings auf einen Blick",
+     "Die stärksten Seiten mit ihren Anfragen",
+     "Alarm, wenn die Sichtbarkeit sinkt"
+    ],
+    "shot": "analytics"
+   },
+   {
+    "tab": "Dein Plan",
+    "title": "Den Plan behältst du in der Hand",
+    "text": "Der Vierwochenplan gibt jeder Woche ein Thema und ein Ziel. Nach jeder Woche plant der Strategie-Agent anhand der Ergebnisse neu. Du kannst die Reihenfolge ändern oder ein Thema streichen, bevor die Arbeit beginnt.",
+    "points": [
+     "Ein Thema und ein Ziel pro Woche",
+     "Jede Woche neu geplant",
+     "Ändern oder ablehnen vor dem Start"
+    ],
+    "shot": "plan"
+   }
+  ]
+ },
+ "fit": {
+  "h2": "Wann eine KI-Marketing-Agentur passt und wann nicht",
+  "sub": "Am besten passt sie, wenn deine Kunden Firmen wie deine bei Google, in einem KI-Assistenten oder auf LinkedIn finden.",
+  "yes_h": "Es passt, wenn",
+  "yes": [
+   "du regelmäßig Inhalte und Anfragen brauchst, dir aber weder eine Vollzeitstelle noch einen großen Retainer leisten willst.",
+   "du eine Beratung, einen B2B-Dienstleister, eine Kanzlei oder eine Praxis führst und deine Kunden sich vor der Anfrage informieren.",
+   "du jede Woche ein festes Zeitfenster für die Prüfung von Entwürfen frei hast. Prüf das ehrlich, bevor du startest."
+  ],
+  "no_h": "Es passt nicht, wenn",
+  "no": [
+   "du hauptsächlich über Instagram oder Marktplätze verkaufst. Deine eigene Website spielt dann beim Verkauf eine kleine Rolle.",
+   "der Großteil deines Umsatzes aus bezahlter Werbung kommt. Das Abo konzentriert sich auf Suche, KI-Antworten und LinkedIn.",
+   "du schon jemanden fürs Marketing angestellt hast. Diese Person kann KI-Tools direkt nutzen und die Arbeit im Haus behalten."
+  ]
+ },
+ "steps": {
+  "h2": "Erst die kostenlose Analyse, dann das Abo, wenn es passt",
+  "items": [
+   {
+    "title": "Kostenlose Analyse holen",
+    "text": "Sie zeigt fehlende Seiten, dünne Inhalte und technische Fehler, bevor du Geld ausgibst. Du kannst dort aufhören und sie selbst oder mit deinem Webentwickler beheben."
+   },
+   {
+    "title": "Ausgangswert festhalten",
+    "text": "Wenn du weitermachst, verbindest du die Google Search Console und notierst Anfragen und Impressionen des letzten Monats. Dann gibst du den ersten Plan frei."
+   },
+   {
+    "title": "Jede Woche Entwürfe prüfen",
+    "text": "Arbeite neue Entwürfe in deinem festen Zeitfenster ab. Nach drei und nach sechs Monaten vergleichst du Anfragen und Impressionen mit dem Ausgangswert."
+   }
+  ]
+ },
+ "checklist": {
+  "h2": "Drei Punkte, die du dir von jeder Agentur schriftlich geben lässt",
+  "sub": "Stell diese Fragen jeder KI-Marketing-Agentur vor der Unterschrift, auch uns. An den Antworten erkennst du schnell, wie viel Arbeit bei dir bleibt.",
+  "items": [
+   {
+    "title": "Was genau ist im Preis enthalten?",
+    "text": "Lass dir auflisten, was du jeden Monat bekommst: Pläne, Seiten, Beiträge, Fixes an der Website und Berichte. Bei GetMarketing gehört all das zum Abo, und das Onboarding ist im ersten Monat enthalten."
+   },
+   {
+    "title": "Gehen Inhalte ohne Zusatzarbeit für dich live?",
+    "text": "Manche Anbieter schicken Dokumente, die du noch formatieren und hochladen musst. Frag, wer veröffentlicht und auf welchen Kanälen. GetMarketing stellt freigegebene Seiten auf deine Website und bereitet LinkedIn-Beiträge als Entwürfe vor, die du selbst postest."
+   },
+   {
+    "title": "Wem gehören die Seiten, wenn du kündigst?",
+    "text": "Seiten, Konten und Daten sollten auf deinen Namen laufen. Lass dir schriftlich geben, was nach der Kündigung passiert. Bei GetMarketing bleiben veröffentlichte Inhalte online und gehören dir."
+   }
+  ]
+ },
+ "compare": {
+  "h2": "KI-Agentur, klassische Agentur, eigene Stelle oder KI-Tools selbst",
+  "sub": "Selbst machen kostet am wenigsten Geld, und eine eigene Stelle lohnt sich, sobald es Marketingarbeit für eine volle Stelle gibt. Dazwischen hält ein Abo die Arbeit Monat für Monat am Laufen.",
+  "cols": [
+   "",
+   "KI-Agentur im Abo (GetMarketing)",
+   "Klassische Agentur",
+   "Eigene Marketingstelle",
+   "KI-Tools selbst"
+  ],
+  "rows": [
+   [
+    "Kosten",
+    "249 € im Monat pro Domain",
+    "Retainer, oft 2.000 bis 4.500 € im Monat",
+    "Rund 60.000 € im Jahr plus Nebenkosten",
+    "Etwa 20 $ im Monat für ChatGPT Plus, plus deine Stunden"
+   ],
+   [
+    "Wer die Inhalte erstellt",
+    "Software entwirft, du gibst frei",
+    "Das Team der Agentur",
+    "Deine Mitarbeiterin oder dein Mitarbeiter",
+    "Du selbst, mit Prompts und Nacharbeit"
+   ],
+   [
+    "Dein Aufwand",
+    "Ein festes Zeitfenster pro Woche für Freigaben",
+    "Briefings, Termine und Korrekturschleifen",
+    "Einstellen und Führen einer Person",
+    "Jede Stunde für Prompts und Überarbeitung"
+   ],
+   [
+    "Auf deiner Website veröffentlicht",
+    "Ja, nach deiner Freigabe",
+    "Meist, durch die Agentur",
+    "Ja, durch die angestellte Person",
+    "Nur, wenn du es selbst machst"
+   ],
+   [
+    "Bindung",
+    "Monatlich kündbar",
+    "Oft mit Mindestlaufzeit",
+    "Arbeitsvertrag",
+    "Jederzeit kündbar"
+   ],
+   [
+    "Passt zu",
+    "Kleinen Firmen, die regelmäßig Inhalte und Anfragen brauchen",
+    "Größeren Budgets, Kampagnen und Markenarbeit",
+    "Firmen mit Marketingarbeit für eine volle Stelle",
+    "Inhabern mit freien Stunden und Freude am Schreiben"
+   ]
+  ]
+ },
+ "trend": {
+  "h2": "Wie sich Marketing-Dienstleistungen gerade verändern",
+  "text": "Die meisten Agenturen verkaufen ihre Zeit weiter über monatliche Retainer, und viele kleine Firmen probieren KI-Tools auf eigene Faust aus. Gleichzeitig holen sich Kunden immer mehr Antworten aus Googles KI-Zusammenfassungen, ChatGPT und Perplexity, bevor sie eine Website besuchen. Was sich auszahlt, ist stetige Arbeit: nützliche Seiten zu den Fragen deiner Kunden, jeden Monat veröffentlicht und an Anfragen gemessen. Deshalb arbeitet GetMarketing im Kern wie eine KI-SEO-Agentur, die auch für KI-Antworten und LinkedIn schreibt.",
+  "items": [
+   {
+    "value": "49 %",
+    "text": "der befragten Agenturen, die größte Gruppe, nennen einen durchschnittlichen Monatsretainer von 1.000 bis 5.000 $. 85 % arbeiten am liebsten auf Retainer-Basis.",
+    "source": "SparkToro, State of Digital Agencies 2025",
+    "source_url": "https://sparktoro.com/blog/where-agency-revenue-is-heading-fewer-big-retainers-more-mid-market-retainers-and-longer-engagements/"
+   },
+   {
+    "value": "8 % gegenüber 15 %",
+    "text": "Browserdaten von 900 Erwachsenen in den USA zeigen: Mit KI-Zusammenfassung bei Google klickten sie in 8 % der Besuche auf ein normales Suchergebnis, ohne Zusammenfassung in 15 %.",
+    "source": "Pew Research Center, 2025",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+   }
+  ]
+ },
+ "cases": {
+  "h2": "Ergebnisse aus Kundenprojekten mit derselben Methode",
+  "items": [
+   "jewelry-online-shop",
+   "agency-lead-generation",
+   "special-machinery"
+  ]
+ },
+ "explainer": {
+  "h2": "Was ist eine KI-Marketing-Agentur?",
+  "paras": [
+   "Eine KI-Marketing-Agentur hat dasselbe Ziel wie jede Agentur: Die richtigen Leute finden dich und melden sich. Software übernimmt den Großteil der Recherche und des Schreibens, den früher Mitarbeitende von Hand erledigt haben, und ein Mensch entscheidet, was live geht.",
+   "Eine klassische Agentur rechnet Stunden über einen monatlichen Retainer ab. Du briefst das Team, sitzt in Terminen und wartest auf Entwürfe. Eine KI-Agentur im Abo liefert fertige Arbeit, die Software erstellt und du freigibst. Das verändert die Kosten und die Zeit, die du jede Woche in die Steuerung steckst.",
+   "GetMarketing arbeitet so für Google, KI-Antworten und LinkedIn. Wie die Strategie entsteht, erklärt die Seite zum [KI-CMO](/ki-cmo/). Die laufende Arbeit jeder Woche zeigt der [KI-Marketing-Manager](/ki-marketing-manager/). Wenn du noch überlegst, was du überhaupt abgeben willst, hilft der Ratgeber [Marketing auslagern](/marketing-auslagern/)."
+  ]
+ },
+ "faq": [
+  {
+   "q": "Was unterscheidet das von einer klassischen Agentur?",
+   "a": "Eine klassische Agentur rechnet Stunden ab, und du verbringst Zeit mit Briefings, Terminen und Korrekturschleifen. Hier übernimmt Software Recherche, Entwürfe und Veröffentlichung. Du prüfst jedes Stück im Dashboard, wann es dir passt, und zahlst ein festes Monatsabo."
+  },
+  {
+   "q": "Was kostet eine KI-Marketing-Agentur?",
+   "a": "GetMarketing kostet 249 € im Monat pro Domain oder 2.490 € im Jahr mit zwei Gratismonaten. Das Onboarding ist im ersten Monat enthalten, und du kannst monatlich kündigen. Was ein klassischer Retainer meist kostet, zeigt die Tabelle oben. Mehr dazu unter [Preise](/de/preise/)."
+  },
+  {
+   "q": "Wem gehören die Inhalte, wenn ich kündige?",
+   "a": "Dir. Die Seiten liegen auf deiner eigenen Domain und bleiben nach der Kündigung online. Website und Search-Console-Konto laufen die ganze Zeit auf deinen Namen."
+  },
+  {
+   "q": "Klingen KI-Texte austauschbar, und bestraft Google sie?",
+   "a": "Austauschbar wirken KI-Texte, wenn ein Modell ohne Daten über deinen Markt schreibt und niemand sie prüft. Hier beginnt jeder Entwurf mit echten Suchdaten, und du ergänzt, was nur du weißt. Bevor du dich für einen Anbieter entscheidest, lass dir Beispielseiten zeigen und prüf, ob sie Details enthalten, die nur zu dieser Firma passen. Google belohnt hilfreiche Inhalte, egal wer sie geschrieben hat. Mehr dazu im Artikel [Bestraft Google KI-Content?](/bestraft-google-ki-content/)"
+  },
+  {
+   "q": "Ist auch ein Mensch beteiligt?",
+   "a": "Ja, an zwei Stellen. Du gibst jedes Stück frei, bevor es live geht, und bei [Enterprise](/de/enterprise/) arbeitet eine feste Person für dich auf demselben System. Enterprise beginnt mit einer kostenlosen Diagnose deiner Website."
+  },
+  {
+   "q": "Wir sind selbst eine Agentur. Können wir das für Kunden nutzen?",
+   "a": "Ja. Agenturen und Berater setzen GetMarketing als White-Label ein und betreuen damit ihre Kunden unter eigenem Namen. So wirst du zur KI-SEO-Agentur, ohne die Technik selbst zu bauen. Details stehen im [Partnerprogramm](/de/partners/)."
+  },
+  {
+   "q": "Wie schnell sehe ich Ergebnisse?",
+   "a": "Rankings und Anfragen brauchen meist drei bis sechs Monate. Notiere vor dem Start deine monatlichen Anfragen und die Impressionen in der Search Console und frag neue Kunden, wie sie dich gefunden haben. Vergleiche nach drei und nach sechs Monaten. Wer Ergebnisse in wenigen Wochen verspricht, rät."
+  }
+ ]
+}
