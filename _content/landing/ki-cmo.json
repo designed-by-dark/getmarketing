@@ -206,10 +206,22 @@
   ]
  },
  "explainer": {
-  "h2": "Was ist ein KI-CMO?",
-  "paras": [
-   "Ein KI-CMO ist Software, die beide Hälften der Arbeit einer Marketingleitung abdeckt. Sie entscheidet, was zu tun ist, und erledigt es dann auch. Ein Chatbot wartet auf deine Eingabe und liefert Text. Diese Software geht von den Daten deiner Firma aus und schlägt die Arbeit vor, bevor du fragst. Jede Runde folgt demselben Ablauf: Sie gleicht deine Website mit Suchdaten ab, benennt Lücken wie Leistungen ohne eigene Seite, plant und schreibt Inhalte, veröffentlicht, was du freigibst, und misst, was sich bewegt hat.",
-   "Bei GetMarketing plant dein KI-CMO vier Wochen im Voraus, gibt den Fach-Agenten ihre Aufgaben und wertet jede Woche GA4 und die Search Console aus. Wie die Agenten arbeiten, zeigt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/). Ob Software oder ein Fractional CMO besser passt, vergleicht die Seite zum [virtuellen CMO](/virtueller-cmo/) für die ersten 90 Tage."
+  "h2": "Was ist ein KI-CMO, und wie arbeitet er?",
+  "em": "wie arbeitet er?",
+  "lead": "Ein KI-CMO ist Software, die beide Hälften der Arbeit einer Marketingleitung abdeckt. Sie entscheidet, was zu tun ist, und erledigt es dann auch. Sie geht von den Daten deiner Firma aus und schlägt die Arbeit vor, bevor du fragst.",
+  "items": [
+   {
+    "title": "Analyse und Lücken",
+    "text": "In jeder Runde gleicht dein KI-CMO deine Website mit Suchdaten ab und benennt Lücken wie Leistungen ohne eigene Seite."
+   },
+   {
+    "title": "Plan und Aufgaben",
+    "text": "Er plant vier Wochen im Voraus und gibt den Fach-Agenten ihre Aufgaben. Sie schreiben die Inhalte und veröffentlichen, was du freigibst."
+   },
+   {
+    "title": "Wöchentliche Auswertung",
+    "text": "Jede Woche wertet er GA4 und die Search Console aus und misst, was sich bewegt hat. Wie die Agenten arbeiten, zeigt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/)."
+   }
   ]
  },
  "faq": [

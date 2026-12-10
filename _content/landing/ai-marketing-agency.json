@@ -206,11 +206,22 @@
   ]
  },
  "explainer": {
-  "h2": "What is an AI marketing agency?",
-  "paras": [
-   "An AI marketing agency has the same goal as any agency: the right people find you and get in touch. Software does most of the research and writing that staff used to do by hand, and a person decides what goes live.",
-   "A classic agency bills hours through a monthly retainer. You brief the team, sit in calls and wait for drafts. An AI agency on subscription delivers finished work that software creates and you approve. That changes the cost and how much of your week goes into managing the work.",
-   "GetMarketing works this way for Google, AI answers and LinkedIn. The [AI CMO](/ai-cmo/) page explains how the strategy is set, and the [AI marketing manager](/ai-marketing-manager/) page shows the weekly work. If you are still deciding what to hand over at all, read the guide to [done-for-you marketing](/done-for-you-marketing/)."
+  "h2": "What is an AI marketing agency, and what changes for you?",
+  "em": "what changes for you?",
+  "lead": "An AI marketing agency has the same goal as any agency: the right people find you and get in touch. Software does most of the research and writing that staff used to do by hand, and a person decides what goes live.",
+  "items": [
+   {
+    "title": "Retainer and hours",
+    "text": "A classic agency bills hours through a monthly retainer. You brief the team, sit in calls and wait for drafts."
+   },
+   {
+    "title": "Finished work on subscription",
+    "text": "An AI agency on subscription delivers finished work that software creates and you approve. That changes the cost and how much of your week goes into managing the work."
+   },
+   {
+    "title": "Where GetMarketing works",
+    "text": "GetMarketing works this way for Google, AI answers and LinkedIn. The [AI CMO](/ai-cmo/) page explains how the strategy is set."
+   }
   ]
  },
  "faq": [

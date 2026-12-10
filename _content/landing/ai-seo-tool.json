@@ -206,11 +206,22 @@
   ]
  },
  "explainer": {
-  "h2": "What an AI SEO tool does",
-  "paras": [
-   "An AI SEO tool uses language models and search data for work that used to take an SEO specialist hours. It groups keywords by intent, crawls a site for errors, drafts pages and tracks rankings. Most products cover one or two of these jobs and hand the results to you. For SEO, the data behind the model decides most of the quality. A tool connected to your own Search Console sees your lost rankings and the searches where you rank just below page one.",
-   "AI SEO now covers AI answers too. Preparing content so that ChatGPT, Perplexity and Google AI Overviews quote it is called GEO, generative engine optimisation, or AEO, answer engine optimisation. In practice it means clear pages that answer your buyers' questions with specific facts a model can cite.",
-   "An automated SEO tool like GetMarketing runs the whole loop: audit, priorities, fixes, new pages, publishing after your approval and a report on enquiries. The guide to [automate SEO](/automate-seo/) explains which steps can safely run on a schedule, and [AI blog writing](/ai-blog-writing/) covers the writing process. To hand over all of your marketing, read about the [AI marketing agency](/ai-marketing-agency/) model."
+  "h2": "What an AI SEO tool does, and what you get from it",
+  "em": "what you get from it",
+  "lead": "An AI SEO tool uses language models and your search data for work that once took an SEO specialist hours. Most products cover one or two tasks and hand you the results as a list. GetMarketing runs the whole loop up to the published page.",
+  "items": [
+   {
+    "title": "Data before model",
+    "text": "For SEO with AI, the data behind the model decides the quality. With access to your Search Console, the tool sees lost rankings and searches just below page one."
+   },
+   {
+    "title": "GEO and AEO",
+    "text": "AI SEO covers AI answers too. Preparing pages so that ChatGPT, Perplexity and Google AI Overviews quote them is called GEO or AEO: clear answers with specific facts."
+   },
+   {
+    "title": "From finding to finished page",
+    "text": "Audit, priorities, fixes, new pages and a report on enquiries. The guide to [automate SEO](/automate-seo/) explains which steps can safely run on a schedule."
+   }
   ]
  },
  "faq": [

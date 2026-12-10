@@ -206,12 +206,22 @@
   ]
  },
  "explainer": {
-  "h2": "What AI in marketing means in practice",
-  "paras": [
-   "Most people meet AI as a chat window that writes text. In daily work, AI in marketing covers three kinds of jobs. It reads large amounts of data and finds patterns, for example by sorting hundreds of search queries by what the searcher wants. It writes first drafts of pages, posts, ad text and emails. And it repeats steps on a schedule, such as a weekly ranking check or a monthly report.",
-   "The quality of the output depends on three inputs. The first is real data about your market, such as the search queries in Google Search Console. The second is context about your company: products, prices, customers and the terms your industry uses. The third is a person who checks the result. Many owners have tried ChatGPT and got generic text. That happens when a model writes without data about your buyers and nobody adds the details only your company knows.",
-   "Language models predict likely text and look facts up only when you give them a source, so every number, date and technical value needs a check. The table further down goes through the common marketing tasks one by one. When several tasks run in a row by themselves, that is [AI marketing automation](/ai-marketing-automation/). Rule-based email flows are covered on the [marketing automation](/marketing-automation/) page.",
-   "GetMarketing applies AI in marketing for visibility on Google, in AI answers and on LinkedIn. It starts from your Search Console, GA4 and keyword research, plans the topics, drafts pages and LinkedIn posts, fixes website issues, publishes pages after you approve and reports what happened. The [AI marketing manager](/ai-marketing-manager/) page shows what that looks like in a normal week."
+  "h2": "What AI in marketing means in practice, and what it needs",
+  "em": "what it needs",
+  "lead": "The use of AI in marketing covers three kinds of jobs. It reads large amounts of data and finds patterns, writes first drafts of pages, posts and emails, and repeats steps on a schedule, such as a weekly ranking check.",
+  "items": [
+   {
+    "title": "Data about your market",
+    "text": "The first input is real data, such as the search queries in Google Search Console. Many owners got generic text from ChatGPT because the model had no data about their buyers."
+   },
+   {
+    "title": "Context about your company",
+    "text": "The model needs your products, prices, customers and the terms your industry uses, details only your company knows."
+   },
+   {
+    "title": "A person who checks",
+    "text": "Language models predict likely text, so every number, date and technical value needs a check. The [AI marketing manager](/ai-marketing-manager/) page shows what that looks like in a normal week."
+   }
   ]
  },
  "faq": [

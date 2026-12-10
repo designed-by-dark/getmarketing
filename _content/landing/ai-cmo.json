@@ -206,10 +206,22 @@
   ]
  },
  "explainer": {
-  "h2": "What is an AI CMO?",
-  "paras": [
-   "An AI CMO is software that covers both halves of a marketing lead's job. It decides what to do and then does it. A chatbot waits for your input and returns text. This software starts from your company's data and proposes the work before you ask. Each round runs the same loop: it analyses your website against search data, names gaps such as services without their own page, plans and drafts content, publishes what you approve and measures what moved.",
-   "At GetMarketing your AI CMO plans four weeks ahead, briefs the specialist agents and reviews GA4 and Search Console every week. The [AI marketing manager](/ai-marketing-manager/) page shows how the agents do the work, and the [virtual CMO](/virtual-cmo/) page compares software with a fractional or interim CMO over the first 90 days."
+  "h2": "What is an AI CMO, and how does it work?",
+  "em": "how does it work?",
+  "lead": "An AI CMO is software that covers both halves of a marketing lead's job. It decides what to do and then does it. It starts from your company's data and proposes the work before you ask.",
+  "items": [
+   {
+    "title": "Analysis and gaps",
+    "text": "Each round, your AI CMO checks your website against search data and names gaps, such as services without their own page."
+   },
+   {
+    "title": "Plan and briefing",
+    "text": "It plans four weeks ahead and briefs the specialist agents. They draft the content and publish what you approve."
+   },
+   {
+    "title": "Weekly measurement",
+    "text": "Every week it reviews GA4 and Search Console and measures what moved. The [AI marketing manager](/ai-marketing-manager/) page shows how the agents do the work."
+   }
   ]
  },
  "faq": [

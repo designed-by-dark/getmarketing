@@ -206,12 +206,22 @@
   ]
  },
  "explainer": {
-  "h2": "Was KI im Marketing konkret bedeutet",
-  "paras": [
-   "Die meisten kennen KI als Chatfenster, das Texte schreibt. Im Alltag übernimmt KI im Marketing drei Arten von Arbeit. Sie wertet große Datenmengen aus und findet Muster darin, zum Beispiel wenn sie Hunderte Suchanfragen nach Suchabsicht sortiert. Sie schreibt erste Entwürfe für Seiten, Beiträge, Anzeigen und E-Mails. Und sie erledigt wiederkehrende Schritte nach Zeitplan, etwa den wöchentlichen Ranking-Check oder den Monatsbericht.",
-   "Wie gut das Ergebnis wird, hängt von drei Dingen ab. Das erste sind echte Daten über deinen Markt, etwa die Suchanfragen aus der Google Search Console. Das zweite ist Wissen über deine Firma: Produkte, Preise, Kunden und die Begriffe deiner Branche. Das dritte ist ein Mensch, der das Ergebnis prüft. Viele haben ChatGPT ausprobiert und austauschbare Texte bekommen. Das passiert, wenn ein Modell ohne Daten über deine Kunden schreibt und niemand die Details ergänzt, die nur deine Firma kennt.",
-   "Sprachmodelle sagen wahrscheinlichen Text voraus und schlagen Fakten nur nach, wenn du ihnen eine Quelle gibst. Deshalb braucht jede Zahl, jedes Datum und jeder technische Wert eine Prüfung. Die Tabelle weiter unten geht die typischen Marketingaufgaben einzeln durch. Laufen mehrere Aufgaben selbstständig hintereinander, spricht man von [KI-Marketing-Automatisierung](/ki-marketing-automatisierung/). E-Mail-Strecken nach festen Regeln erklärt die Seite zur [Marketing-Automatisierung](/marketing-automatisierung/).",
-   "GetMarketing ist Marketing-KI für deine Sichtbarkeit bei Google, in KI-Antworten und auf LinkedIn. Die Software geht von deiner Search Console, GA4 und einer Keyword-Recherche aus, plant die Themen, entwirft Seiten und LinkedIn-Beiträge, behebt Fehler auf deiner Website, veröffentlicht Seiten nach deiner Freigabe und berichtet, was passiert ist. Wie das in einer normalen Woche aussieht, zeigt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/)."
+  "h2": "Was KI im Marketing konkret bedeutet, und was sie braucht",
+  "em": "was sie braucht",
+  "lead": "Der Einsatz von KI im Marketing deckt drei Arten von Arbeit ab. Die KI wertet große Datenmengen aus und findet Muster, schreibt erste Entwürfe für Seiten, Beiträge und E-Mails und erledigt wiederkehrende Schritte nach Zeitplan, etwa den wöchentlichen Ranking-Check.",
+  "items": [
+   {
+    "title": "Daten über deinen Markt",
+    "text": "Die erste Zutat sind echte Daten, etwa die Suchanfragen aus der Google Search Console. Viele bekommen von ChatGPT austauschbare Texte, weil dem Modell Daten über ihre Kunden fehlen."
+   },
+   {
+    "title": "Wissen über deine Firma",
+    "text": "Das Modell braucht deine Produkte, Preise, Kunden und die Begriffe deiner Branche, also Details, die nur deine Firma kennt."
+   },
+   {
+    "title": "Ein Mensch prüft",
+    "text": "Sprachmodelle sagen wahrscheinlichen Text voraus. Deshalb braucht jede Zahl, jedes Datum und jeder technische Wert eine Prüfung. Wie das in einer normalen Woche aussieht, zeigt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/)."
+   }
   ]
  },
  "faq": [
