@@ -1,61 +1,89 @@
-TITLE: KI-Marketing-Automatisierung, die Anfragen bringt
-DESCRIPTION: KI-Marketing-Automatisierung, die mit einer Diagnose beginnt: GetMarketing findet, was deine Website Sichtbarkeit kostet, und baut die passenden Seiten.
+TITLE: KI-Marketing-Automatisierung: Agenten-Workflows mit Freigabe
+DESCRIPTION: KI-Marketing-Automatisierung mit Agenten: Monitoring, Content-Produktion, interne Links, Berichte und Alarme laufen selbst. Live geht nur, was du freigibst.
 
-# KI-Marketing-Automatisierung, die Anfragen bringt, nicht nur Workflows
+# KI-Marketing-Automatisierung: Workflows, die Agenten erledigen und du freigibst
 
-Die meisten Marketing-Automatisierungen automatisieren den Versand und überlassen dir das Denken: was du schreiben sollst, was zu beheben ist und ob überhaupt etwas gewirkt hat. GetMarketing automatisiert den ganzen Weg von der Diagnose bis zur veröffentlichten Seite. Es findet heraus, warum deine Website nicht gefunden wird, behebt es und baut laufend Inhalte für Google, KI-Antworten und LinkedIn. Du gibst frei, was rausgeht.
+Bei der KI-Marketing-Automatisierung übernehmen KI-Agenten die wiederkehrende Arbeit hinter deiner Sichtbarkeit bei Google, in KI-Antworten und auf LinkedIn. Die Seite richtet sich an Unternehmen ohne eigene Marketingabteilung, die diese Arbeit trotzdem jede Woche erledigt haben wollen. Du erfährst, welche Workflows selbstständig laufen, wie die Freigabe funktioniert und wie GetMarketing das umsetzt.
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
-## Was KI-Marketing-Automatisierung ist
+55+ Projekte in SEO, LinkedIn und KI-Automatisierung · Sondermaschinenbauer: +96 % Sichtbarkeit
 
-Klassische Marketing-Automatisierung arbeitet mit Regeln: Wenn ein Besucher X tut, schicke Nachricht Y. Dafür braucht es jemanden, der die Regeln festlegt, und sie setzt voraus, dass du schon Traffic und Leads hast.
+## Agenten und Regeln: zwei Arten der Automatisierung
 
-KI-Marketing-Automatisierung setzt einen Schritt früher an. Sie liest deine Daten, entscheidet, was sich lohnt, und erledigt die Arbeit selbst. Bei den meisten kleinen und mittleren Unternehmen sind nicht E-Mail-Workflows die größte Lücke, sondern dass zu wenige der richtigen Menschen die Website überhaupt finden. Genau dort setzt GetMarketing an.
+Die klassische [Marketing-Automatisierung](/marketing-automatisierung/) arbeitet mit festen Regeln. Lädt jemand ein Whitepaper herunter, bekommt er drei Tage später die zweite Mail. Die Regel macht genau das, was jemand einmal festgelegt hat, auch wenn sich die Lage längst geändert hat.
 
-## Was GetMarketing automatisiert
+Wer Marketing mit KI automatisiert, gibt den Agenten ein Ziel und Daten. Ein Monitoring-Agent soll deine Rankings beobachten und nur die Verluste melden, die zählen. Aus 300 kleinen Bewegungen pro Woche wählt er die wenigen aus, die deine Aufmerksamkeit brauchen. Ein Schreib-Agent bekommt ein Thema, die Suchanfragen dazu und deine Produktunterlagen und schreibt daraus einen Seitenentwurf.
 
-- **Die Diagnose:** Sichtbarkeit im Zeitverlauf, Ranking-Verluste, Marken- gegen Nicht-Marken-Traffic, technische Fehler und ungenutzte Suchnachfrage, alles aus echten Daten
-- **Priorisierung:** ein Maßnahmenplan nach Wirkung, mit erwarteten Suchen pro Seite
-- **Technische Fixes:** Weiterleitungen nach Relaunches, Kategorieseiten statt Filter-URLs, Titles, Dubletten, interne Links
-- **Content-Produktion:** Kategorieseiten, Ratgeber und Seiten, die in KI-Antworten zitiert werden, nach Freigabe veröffentlicht
-- **LinkedIn-Entwürfe:** für Unternehmen und Geschäftsführung. Du postest sie selbst, also kein Bot-Verhalten.
-- **Monitoring und Reporting:** Alarm bei Sichtbarkeitsverlust plus ein Monatsbericht, was live ging, was rankt und welche Anfragen kamen
+| | Regelbasierte E-Mail-Automatisierung | Workflow mit KI-Agenten |
+|---|---|---|
+| Auslöser | Formular, Klick, Download | Zeitplan, veränderte Daten, ein Ziel |
+| Ergebnis | Vorher festgelegte Mail oder Aufgabe | Analyse, Entwurf, Fix oder Alarm |
+| Aufgesetzt von | Jemandem, der Strecken baut und pflegt | Den Agenten, auf Basis von Onboarding und Daten |
+| Typischer Fehler | Strecken laufen mit veralteten Inhalten weiter | Falsche Fakten, wenn niemand prüft |
+| Deine Rolle | Regeln schreiben | Freigeben, ändern oder ablehnen |
 
-E-Mail-Nurturing, bezahlte Anzeigen und individuelle KI-Workflows übernimmt unser Enterprise-Team, wenn du sie brauchst.
+Beide Ansätze haben ihren Platz. E-Mail-Strecken pflegen Kontakte, die du schon hast. Agenten-Workflows bringen neue Besucher und halten deine Website in Ordnung.
 
-## Warum Automatisierung scheitert, und was hier anders ist
+## Diese Workflows laufen selbstständig
 
-Nutzer von KI-Marketing-Tools berichten immer wieder von denselben Problemen: generischer Output, Zeitverlust durch Korrekturen und Beiträge, die stillschweigend nicht rausgehen. GetMarketing ist gegen genau diese drei gebaut:
+- **Sichtbarkeits-Monitoring.** Jede Woche vergleicht ein Agent Rankings, Klicks und Impressionen aus der Google Search Console mit den Vorwochen. Er meldet Verluste auf Seiten, die Anfragen bringen, und blendet Rauschen aus.
+- **Content-Produktion.** Ein Analyse-Agent wählt Themen aus Suchanfragen mit Kaufabsicht, die bisher nur Wettbewerber gewinnen. Ein Schreib-Agent entwirft die Seite in deinem Ton, ein weiterer prüft Title und Aufbau. Danach liegt der Entwurf in deiner Freigabe.
+- **Interne Verlinkung.** Geht eine neue Seite live, sucht ein Agent bestehende Seiten, die darauf verlinken sollten, und schlägt passende Links vor.
+- **Berichte.** Einmal im Monat entsteht der Bericht: was live ging, was rankt und welche Anfragen kamen.
+- **Alarme.** Fällt die Sichtbarkeit deutlich, etwa nach einem Relaunch, bekommst du eine Meldung mit der wahrscheinlichen Ursache und einem Vorschlag zur Behebung.
 
-1. **Kontext vor Content.** Ein Onboarding-Fragebogen und deine eigenen Unterlagen fließen in jeden Beitrag ein.
-2. **Deine Freigabe.** Nichts geht live, bevor du es gesehen und zugestimmt hast.
-3. **Ein Status, dem du trauen kannst.** Du siehst immer, was live ging und was nicht. Nichts scheitert unbemerkt.
+Früher musste jemand an jede dieser Aufgaben denken. Mit KI-Agenten fürs Marketing laufen sie nach Plan, und du siehst die Ergebnisse an einer Stelle. Welcher Agent welchen Schritt übernimmt, zeigt die Seite zum [KI-Marketingteam](/ki-marketingteam/).
 
-## Für wen es gedacht ist
+## So funktioniert die Freigabe
 
-- Unternehmen mit 5 bis 50 Mitarbeitenden ohne Marketingteam
-- Onlineshops, die nach einem Relaunch oder Domainumzug Sichtbarkeit verloren haben
-- B2B-Nischenunternehmen, die nur über ihren Markennamen gefunden werden
-- Agenturen, die die Umsetzung für ihre Kunden im Hintergrund wollen (Partner)
+**1. Der Agent schlägt vor.** Jede Änderung an deiner Website, jede neue Seite und jeder LinkedIn-Entwurf kommt als Vorschlag mit kurzer Begründung, zum Beispiel den Suchanfragen, auf die er zielt.
+
+**2. Du entscheidest.** Du gibst frei, änderst oder lehnst ab. Einen Satz oder eine Zahl kannst du vor der Freigabe selbst anpassen.
+
+**3. Abgelehntes bleibt offline.** Ein abgelehnter Entwurf geht nicht live. Eine kurze Begründung wie „wir nennen keine Lieferzeiten" hilft, damit der nächste Entwurf besser passt.
+
+**4. Freigegebenes geht live.** Seiten und Ratgeber werden in deinem Shop oder CMS veröffentlicht. LinkedIn-Entwürfe bleiben Entwürfe, denn posten tust du selbst.
+
+**5. Die Wirkung wird gemessen.** Das Monitoring verfolgt jede neue Seite, und der Monatsbericht zeigt, was sie gebracht hat.
+
+Analysen, Monitoring und Berichte laufen ohne Freigabe, weil sie an deiner Website nichts verändern. Alles, was Besucher zu sehen bekommen, wartet auf dich.
+
+## Beispiel: ein Ratgeber von der Suchanfrage bis zum Bericht
+
+Nimm einen Dienstleister für Druckluftanlagen aus dem Mittelstand. Der Analyse-Agent sieht in der Search Console, dass die Website für Anfragen rund um die Wartung von Kompressoren Impressionen bekommt, aber kaum Klicks. Die Plätze eins bis drei belegen Wettbewerber mit eigenen Ratgebern. Eine passende Seite hat der Dienstleister nicht.
+
+Der Agent schlägt einen Ratgeber zu Wartungsintervallen vor und nennt die Suchanfragen, die er abdecken soll. Der Schreib-Agent erstellt den Entwurf aus den Wartungsunterlagen, die du im Onboarding hochgeladen hast. Ein weiterer Agent ergänzt Title, Zwischenüberschriften und Links zu den passenden Leistungsseiten. Du liest den Entwurf, korrigierst ein Intervall für ältere Anlagen und gibst frei. Die Seite geht live, das Monitoring beobachtet ihre Rankings, und im Monatsbericht steht, ob über sie Anfragen kamen.
+
+Deine Arbeit daran liegt bei einer Viertelstunde. Recherche, Entwurf, Struktur und Messung erledigen die Agenten.
+
+## Was bei dir bleibt
+
+Manche Entscheidungen gehören nie in einen Automaten. Preise, Angebote und Rabatte entscheidest du. Dasselbe gilt für Aussagen über dein Unternehmen, rechtliche Angaben und alles, was du nicht zitiert sehen willst. Auf LinkedIn postest du ebenfalls selbst, weil ein persönliches Profil nur mit einem echten Menschen dahinter funktioniert.
+
+Diese Aufteilung macht KI-Marketing-Automatisierung auch für kleine Firmen bezahlbar. Du verbringst pro Woche wenige Minuten mit Freigaben, die Agenten die Stunden mit Analyse, Entwürfen und Prüfung. Wie das nur für die Suchmaschinenoptimierung aussieht, beschreibt die Seite [SEO automatisieren](/seo-automatisieren/). Einen Überblick, für welche Aufgaben sich KI generell eignet, bietet die Seite zu [KI im Marketing](/marketing-ki/).
+
+## Kosten und Einstieg
+
+GetMarketing kostet 249 € im Monat pro Domain oder 2.490 € im Jahr. Das Onboarding ist im ersten Monat enthalten, kündbar ist monatlich, und deine Inhalte bleiben nach der Kündigung online. Zum Start verbindest du Website und Google Search Console und füllst den Onboarding-Fragebogen aus. Die erste Diagnose zeigt, an welchen Stellen Sichtbarkeit verloren geht und welche Workflows zuerst laufen sollten. Ergebnisse brauchen meist drei bis sechs Monate. Für Industrie und Dienstleister zeigt die Lösung für den [B2B-Mittelstand](/de/loesungen/b2b-mittelstand/) typische Startpunkte. Alle Details findest du auf der [Preisseite](/de/preise/).
 
 ## Häufige Fragen
 
-**Was ist KI-Marketing-Automatisierung?**
-KI nicht nur für vordefinierte Workflows zu nutzen, sondern damit zu entscheiden, was zu tun ist, und es dann zu erledigen, von der Diagnose bis zum veröffentlichten Inhalt.
+**Welche Marketing-Workflows sollten nicht automatisch laufen?**
+Alles, was Preise festlegt, Angebote macht oder rechtliche Aussagen trifft. Das braucht jedes Mal deine Entscheidung. Monitoring, Analysen und Berichte können ohne Bedenken selbstständig laufen.
 
-**Welche Aufgaben automatisiert GetMarketing?**
-Diagnose, Priorisierung, technische SEO-Fixes, Produktion von Seiten und Ratgebern, Inhalte für KI-Antworten, LinkedIn-Entwürfe, Monitoring und Reporting.
+**Was passiert, wenn ich einen KI-Entwurf ablehne?**
+Der Entwurf wird nicht veröffentlicht, und an deiner Website ändert sich nichts. Eine kurze Notiz zum Grund hilft, dass die nächsten Entwürfe besser passen.
 
-**Wer prüft die Arbeit?**
-Du, mit einem Klick pro Beitrag. Nichts wird veröffentlicht, bevor du es freigibst, und du kannst alles ändern oder ablehnen.
+**Veröffentlichen die Agenten direkt in meinem Shop oder CMS?**
+Erst nach deiner Freigabe. Freigegebene Seiten und Ratgeber landen in deinem Shop oder CMS. LinkedIn-Beiträge postest du immer selbst.
 
-**Was kostet es?**
-249 € im Monat pro Domain, alles inklusive, monatlich kündbar.
+**Lässt sich das mit meinem E-Mail-Tool oder CRM verbinden?**
+Das Standardpaket konzentriert sich auf Sichtbarkeit bei Google, in KI-Antworten und auf LinkedIn. E-Mail-Strecken, CRM-Workflows und individuelle Automatisierung setzt das Enterprise-Team auf demselben System um.
 
-**Wie lange dauert es, bis es wirkt?**
-Diagnose und Fixes starten sofort. Neue Rankings und Anfragen bauen sich typischerweise über 3 bis 6 Monate auf.
+**Wie viel Zeit kosten mich die Freigaben pro Woche?**
+Das hängt davon ab, wie viele Entwürfe und Fixes anstehen. Die meisten brauchen kurzes Lesen und einen Klick. Bei längeren Ratgebern dauert es länger, wenn du eigenes Fachwissen ergänzen willst.
 
-## Automatisiere den Teil, der Anfragen bringt
+## Lass Agenten die Routine erledigen und behalte die Entscheidungen
 
 [ Website kostenlos prüfen ]

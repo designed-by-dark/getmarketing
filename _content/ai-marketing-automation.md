@@ -1,61 +1,89 @@
-TITLE: AI Marketing Automation That Brings Enquiries
-DESCRIPTION: AI marketing automation that starts with a diagnosis: GetMarketing finds what costs your website visibility, fixes it and builds the pages that sell.
+TITLE: AI Marketing Automation: Agent Workflows That You Approve
+DESCRIPTION: AI marketing automation with agents: monitoring, content, internal links, reports and alerts run on their own. Nothing goes live until you approve.
 
-# AI marketing automation that delivers enquiries, not just workflows
+# AI marketing automation: workflows that agents run and you approve
 
-Most marketing automation automates the sending and leaves the thinking to you: what to write, what to fix and whether any of it worked. GetMarketing automates the whole path from diagnosis to published pages. It finds out why your website isn't found, fixes it and keeps building content for Google, AI answers and LinkedIn. You approve what goes out.
+AI marketing automation lets AI agents run the recurring work behind your visibility on Google, in AI answers and on LinkedIn. This page is for companies that want those workflows to run every week without a marketing department. It shows which workflows can run on their own, how the approval loop keeps you in control, and how GetMarketing sets it up.
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 
-## What AI marketing automation is
+55+ projects in SEO, LinkedIn and AI automation · special-machinery maker: +96% visibility
 
-Classic marketing automation runs rules: if a visitor does X, send message Y. It needs someone to set those rules, and it assumes you already have traffic and leads to work with.
+## How AI agents differ from rule-based automation
 
-AI marketing automation goes a step earlier. It reads your data, decides what is worth doing and does the work itself. For most small and mid-sized companies the biggest gap isn't email workflows. It's that too few of the right people find the website at all. That is where GetMarketing starts.
+Classic [marketing automation](/marketing-automation/) follows rules that a person writes: when a contact downloads a brochure, send email two after three days. The rule does exactly what it says, and it keeps doing it after the situation has changed.
 
-## What GetMarketing automates
+AI agents for marketing work from a goal and from data. A monitoring agent is told to watch your rankings and report losses that matter. It decides which of 300 small movements deserve your attention. A writing agent gets a topic, the search queries behind it and your product material, and drafts a page.
 
-- **The diagnosis:** visibility over time, ranking losses, brand vs. non-brand traffic, technical errors and untapped search demand, all from real data
-- **Prioritisation:** an action plan ranked by impact, with expected searches per page
-- **Technical fixes:** redirects after relaunches, category pages instead of filter URLs, titles, duplicates, internal links
-- **Content production:** category pages, guides and pages built to be cited in AI answers, published after approval
-- **LinkedIn drafts:** for the company and management. You post them yourself, so no bot behaviour.
-- **Monitoring and reporting:** alerts when visibility drops, plus a monthly report on what went live, what ranks and which enquiries came in
+| | Rule-based email automation | AI agent workflow |
+|---|---|---|
+| Starts with | A trigger such as a form or a click | A schedule, a data change or a goal |
+| Produces | The email or task you defined in advance | An analysis, a draft, a fix or an alert |
+| Set up by | Someone who builds and maintains the flows | The agents, from your onboarding and data |
+| Typical failure | Flows run on outdated content | Drafts with wrong facts if nobody reviews them |
+| Human role | Writes the rules | Approves, edits or rejects the output |
 
-Email nurturing, paid ads and custom AI workflows are handled by our Enterprise team when you need them.
+Both have their place. Email flows nurture contacts you already have. Agent workflows bring in new visitors and keep your site in shape.
 
-## Why automation fails, and how this is different
+## Five workflows that can run on their own
 
-Users of AI marketing tools report the same problems again and again: generic output, time lost correcting it, and posts that silently fail to go out. GetMarketing is built against those three:
+- **Visibility monitoring.** Every week an agent compares rankings, clicks and impressions from Google Search Console with the weeks before. It flags drops on pages that bring enquiries and ignores noise.
+- **Content production pipeline.** An analyst agent picks topics from buying-intent searches that only competitors win. A writer drafts the page in your tone. Another agent checks titles and structure, and the draft lands in your approval queue.
+- **Internal linking.** When a new page goes live, an agent finds existing pages that should link to it and proposes the links with fitting anchor text.
+- **Reporting.** Once a month an agent writes the report: what went live, what ranks, which enquiries came in.
+- **Alerts.** If visibility drops sharply, for example after a relaunch or a theme update, you get an alert with the likely cause and a proposed fix.
 
-1. **Context before content.** An onboarding questionnaire and your own materials feed every piece.
-2. **Your approval.** Nothing goes live until you have seen it and said yes.
-3. **A status you can trust.** You always see what went live and what didn't. Nothing fails silently.
+Each of these workflows used to need someone to remember it. With agents they run on schedule, and you see the results in one place. The [AI marketing team](/ai-marketing-team/) page explains which agent owns which step.
 
-## Who it's for
+## How the approval loop works
 
-- Companies with 5 to 50 employees and no marketing team
-- Online shops that lost visibility after a relaunch or domain move
-- B2B niche companies that are found only by their brand name
-- Agencies that want execution for their clients in the background (Partner)
+**1. The agent proposes.** Every change to your website, every new page and every LinkedIn draft arrives as a proposal with a short reason, for example the search queries it targets.
+
+**2. You decide.** You approve, edit or reject. You can change a sentence or a figure before you approve.
+
+**3. Rejected work stays offline.** A rejected draft or fix does not go live. A short reason, such as "we never quote delivery times", helps the next draft fit better.
+
+**4. Approved work goes live.** Pages and guides are published to your shop or CMS. LinkedIn drafts stay drafts, because you post them yourself.
+
+**5. The result is measured.** Monitoring tracks each published page, and the monthly report shows what it brought.
+
+Read-only work such as monitoring, analysis and reporting runs without approval, because it changes nothing on your site. Anything that changes what visitors see waits for you.
+
+## An alert traced from start to finish
+
+Here is an example of one workflow in practice. An online shop relaunches its theme on a Thursday. The following Monday the monitoring agent sees that a category page fell from position 3 to position 14 for its main search term. Clicks on that page dropped by more than half.
+
+The agent checks the page and finds that the old URL now returns a 404 error, because the relaunch changed the URL structure. It looks for other old URLs with the same pattern and finds 37 more. On Monday you receive an alert with the list and a proposed set of redirects. You approve it in one step. The redirects go live, and the following weeks of monitoring show whether the rankings return. The monthly report lists the incident, the fix and the recovery.
+
+Without automation, a drop like this often goes unnoticed until someone asks why enquiries fell.
+
+## What stays with you
+
+Some decisions should never run on autopilot. Prices, offers and discounts stay with you. So do statements about your company, legal claims and anything you would not want quoted back to you. You also keep posting on LinkedIn yourself, because a personal profile only works with a real person behind it.
+
+This split is also why automating marketing with AI is affordable for a small company. You spend minutes a week on approvals. The agents spend the hours on analysis, drafting and checking. If you want to see how the same idea works for SEO alone, read the page on how to [automate SEO](/automate-seo/).
+
+## What it costs and how to start
+
+GetMarketing costs €249 per month per domain, or €2,490 a year. Onboarding is included in the first month, and you can cancel monthly. Content stays online after you cancel. You start by connecting your website and Google Search Console, then you answer an onboarding questionnaire. The first diagnosis shows where visibility is lost and which workflows to switch on first. Results usually take three to six months. For online shops, the [e-commerce use case](/use-cases/ecommerce/) shows the typical starting points. Full details are on the [pricing](/pricing/) page.
 
 ## Frequently asked questions
 
-**What is AI marketing automation?**
-Using AI not just to run predefined workflows, but to decide what to do and then do it, from diagnosis to published content.
+**Which marketing workflows should not run on autopilot?**
+Anything that sets prices, makes offers or makes legal or company statements. Those need your decision every time. Monitoring, analysis and reporting are safe to run on their own.
 
-**What tasks does GetMarketing automate?**
-Diagnosis, prioritisation, technical SEO fixes, page and guide production, content for AI answers, LinkedIn drafts, monitoring and reporting.
+**What happens when I reject an AI draft?**
+The draft is not published, and nothing on your site changes. A short note on why you rejected it helps the next drafts match what you want.
 
-**Who checks the work?**
-You do, with one click per piece. Nothing is published before you approve it, and you can edit or reject anything.
+**Do AI agents publish directly to my CMS or shop?**
+Only after your approval. Approved pages and guides are published to your shop or CMS. LinkedIn drafts are never posted for you.
 
-**What does it cost?**
-€249 per month per domain, everything included, cancel monthly.
+**Can AI marketing automation connect to my email tool or CRM?**
+The standard plan focuses on visibility: Google, AI answers and LinkedIn. Email flows, CRM workflows and custom automation are handled by the Enterprise team, which works on the same system.
 
-**How long until it works?**
-Diagnosis and fixes start right away. New rankings and enquiries typically build over 3 to 6 months.
+**How much time do approvals take each week?**
+It depends on how many drafts and fixes are ready. Most items need a quick read and one click. Longer guides take more time if you want to add your own expertise.
 
-## Automate the part that brings enquiries
+## Let agents run the routine and keep the decisions
 
 [ Check my website for free ]
