@@ -273,3 +273,17 @@ LEAD_H2 = {
  "/marketingplan-erstellen/": ("Lieber mit persönlichem Blick? Hol dir eine", "kostenlose Analyse."),
  "/virtueller-cmo/": ("Hol dir den ersten Blick eines virtuellen CMO auf", "deine Website."),
 }
+
+
+# Landing pages carry their own title and description in _content/landing/<slug>.json.
+# Those win over the entries above, so a rewritten page never ships with its old meta.
+def _landing_meta():
+    import json, pathlib
+    root = pathlib.Path(__file__).resolve().parent.parent / "_content" / "landing"
+    for f in sorted(root.glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d.get("title") and d.get("description"):
+            META["/%s/" % f.stem] = (d["title"], d["description"])
+
+
+_landing_meta()

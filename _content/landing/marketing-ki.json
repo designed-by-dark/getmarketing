@@ -1,0 +1,247 @@
+{
+ "keyword": "Einsatz von KI im Marketing",
+ "title": "KI im Marketing: Was sie heute schon kann | GetMarketing",
+ "description": "KI im Marketing nach Aufgaben: Was sie bei Recherche, Content, SEO, Anzeigen, E-Mail und Reporting gut kann, wann sie scheitert und was du prüfen musst.",
+ "hero": {
+  "eyebrow": "Praxisleitfaden für Inhaber",
+  "h1": "KI im Marketing, die für dich arbeitet",
+  "highlight": "für dich arbeitet",
+  "sub": "KI kann deinen Markt recherchieren, Seiten und LinkedIn-Beiträge entwerfen und deine Website verbessern, auf Basis deiner eigenen Suchdaten. Du ergänzt, was nur du weißt, und gibst jeden Entwurf frei, bevor er live geht.",
+  "cta": "Website kostenlos prüfen",
+  "note": "Die Methode hinter über 6 Millionen organischen Besuchern in Kundenprojekten.",
+  "shot": "research"
+ },
+ "features": {
+  "eyebrow": "Fertig eingerichtet",
+  "h2": "So setzt GetMarketing KI in deinem Marketing ein",
+  "sub": "Fünf Aufgaben, die die Software aus deinen eigenen Daten erledigt, alle im Dashboard sichtbar.",
+  "items": [
+   {
+    "tab": "Plan aus deinen Daten",
+    "title": "Ein Plan nach dem, was deine Kunden suchen",
+    "text": "Der Strategie-Agent geht von deiner Search Console, GA4 und einer Keyword-Recherche aus. Jede der kommenden Wochen bekommt ein Thema und ein Ziel, und nach jeder Woche plant er anhand der Ergebnisse neu.",
+    "points": [
+     "Themen nach echter Suchnachfrage",
+     "Ein Thema und ein Ziel pro Woche",
+     "Jede Woche neu geplant"
+    ],
+    "shot": "plan"
+   },
+   {
+    "tab": "Entwürfe zur Freigabe",
+    "title": "Entwürfe warten auf deine Freigabe",
+    "text": "Seiten und LinkedIn-Beiträge kommen nach einer Qualitätsprüfung bei dir an. Du ergänzt, was nur du weißt, etwa Preise, Abläufe und echte Situationen mit Kunden, und gibst frei oder forderst Änderungen an.",
+    "points": [
+     "Qualitätsprüfung vor deiner Freigabe",
+     "Platz für Fakten, die nur du kennst",
+     "LinkedIn-Entwürfe, die du selbst postest"
+    ],
+    "shot": "review"
+   },
+   {
+    "tab": "Fixes auf der Website",
+    "title": "Fehler auf der Website, behoben nach deinem Okay",
+    "text": "Die Agenten finden schwache Titel, fehlende Meta-Beschreibungen, kaputte Weiterleitungen nach einem Relaunch und Leistungen ohne eigene Seite. Bei jeder Änderung siehst du, ob sie live ist oder auf dich wartet, und du kannst sie zurücknehmen.",
+    "points": [
+     "Titel, Meta-Beschreibungen und Weiterleitungen",
+     "Neue Seiten für Leistungen ohne eigene Seite",
+     "Jede Änderung lässt sich zurücknehmen"
+    ],
+    "shot": "changes"
+   },
+   {
+    "tab": "Google und KI-Antworten",
+    "title": "Sichtbar bei Google und in KI-Antworten",
+    "text": "Die SEO-Ansicht zeigt deine Keywords mit Suchvolumen, Position und Veränderung und markiert die Quick Wins. Außerdem werden Inhalte für die Antworten aufbereitet, die Kunden in ChatGPT, Perplexity und den Google AI Overviews bekommen.",
+    "points": [
+     "Keywords mit Suchvolumen und Position",
+     "Quick Wins markiert",
+     "Inhalte für KI-Antworten aufbereitet"
+    ],
+    "shot": "seo"
+   },
+   {
+    "tab": "Was es gebracht hat",
+    "title": "Du siehst, was jede Seite gebracht hat",
+    "text": "In der Auswertung stehen organische Besucher, Anfragen, durchschnittliche Position und die Seiten, die ranken. Ein wöchentlicher Bericht zeigt, was live ging und was sich bewegt hat, und sinkt die Sichtbarkeit, bekommst du einen Alarm.",
+    "points": [
+     "Besucher, Anfragen und Rankings auf einen Blick",
+     "Die stärksten Seiten mit ihren Anfragen",
+     "Alarm, wenn die Sichtbarkeit sinkt"
+    ],
+    "shot": "analytics"
+   }
+  ]
+ },
+ "fit": {
+  "h2": "Wann GetMarketing passt und wann nicht",
+  "sub": "Es passt zu Firmen, deren Kunden bei Google suchen, KI-Assistenten fragen oder auf LinkedIn lesen, bevor sie sich melden.",
+  "yes_h": "Es passt, wenn",
+  "yes": [
+   "du KI für dein Marketing nutzen willst, aber niemanden hast, der die Tools einrichtet und betreut.",
+   "deine Kunden sich online informieren, bevor sie einen Anbieter ansprechen.",
+   "du dir jede Woche einen festen Termin für die Freigabe von Plänen und Entwürfen nehmen kannst."
+  ],
+  "no_h": "Es passt nicht, wenn",
+  "no": [
+   "der Großteil deines Umsatzes aus bezahlter Werbung kommt. Das Abo konzentriert sich auf Suche, KI-Antworten und LinkedIn.",
+   "du schon jemanden fürs Marketing angestellt hast, der KI-Tools gut nutzt. Diese Person kann die Arbeit im Haus behalten.",
+   "du in wenigen Wochen neue Anfragen brauchst. Bis Rankings und Anfragen kommen, vergehen meist drei bis sechs Monate."
+  ]
+ },
+ "steps": {
+  "h2": "So startest du mit KI im Marketing",
+  "items": [
+   {
+    "title": "Eine wiederkehrende Aufgabe wählen",
+    "text": "Nimm etwas, das jede Woche oder jeden Monat anfällt, etwa den Ranking-Check oder den Monatsbericht. Notiere, wie lange es heute dauert."
+   },
+   {
+    "title": "Daten und Prüfer festlegen",
+    "text": "Binde echte Quellen wie die Search Console an. Leg fest, wer Fakten, Ton und Aussagen prüft, bevor etwas veröffentlicht oder verschickt wird."
+   },
+   {
+    "title": "Kostenlose Analyse holen",
+    "text": "Gib deine Website ein. Die Analyse zeigt fehlende Seiten, dünne Inhalte und technische Fehler, und du entscheidest, was du abgibst."
+   }
+  ]
+ },
+ "checklist": {
+  "h2": "Drei Prüfungen, bevor KI-Texte online gehen",
+  "sub": "Mach sie bei jedem Entwurf, egal ob er von GetMarketing, von ChatGPT oder von einer Freelancerin kommt.",
+  "items": [
+   {
+    "title": "Stimmen Fakten und Zahlen?",
+    "text": "Ein Entwurf kann eine überzeugende Zahl enthalten, hinter der keine Quelle steht. Prüf jeden Preis, jedes Datum, jeden technischen Wert und jede Statistik gegen ein Dokument, dem du vertraust, und streich alles, was du nicht belegen kannst."
+   },
+   {
+    "title": "Hätte das auch ein Wettbewerber schreiben können?",
+    "text": "Such nach Details, die nur deine Firma kennt, etwa eine Lieferzeit, eine Toleranz oder einen typischen Einwand von Kunden und deine Antwort darauf. Ein Entwurf ohne solche Details liest sich wie jede andere Seite zum Thema und gibt Kunden keinen Grund, dich zu wählen."
+   },
+   {
+    "title": "Passen Ton und Aussagen zu dir?",
+    "text": "Lies den Entwurf laut und streich Formulierungen, die du nie benutzen würdest. Entferne jedes Versprechen, das du nicht belegen kannst, etwa „schnellste Lieferung“, und leg vorher fest, welche Aussagen eine Freigabe brauchen."
+   }
+  ]
+ },
+ "compare": {
+  "h2": "KI im Marketing, Aufgabe für Aufgabe",
+  "sub": "Was KI heute gut erledigt, an welcher Stelle sie noch scheitert und was ein Mensch prüfen sollte, bevor etwas rausgeht.",
+  "plain": true,
+  "cols": [
+   "",
+   "Was KI gut kann",
+   "Wo sie scheitert",
+   "Was du prüfst"
+  ],
+  "rows": [
+   [
+    "Markt- und Keyword-Recherche",
+    "Gruppiert Hunderte Suchanfragen nach Suchabsicht und fasst Wettbewerberseiten zusammen",
+    "Erfindet Marktgrößen und Quellen, die überzeugend klingen",
+    "Jede Zahl und jede Quelle"
+   ],
+   [
+    "Seiten und Artikel",
+    "Schreibt Gliederungen und erste Entwürfe aus einem klaren Briefing und deinem Material",
+    "Ihr fehlen Fachdetails, aktuelle Fakten und echte Einwände von Kunden",
+    "Fakten, Ton und Aussagen"
+   ],
+   [
+    "SEO und technische Fixes",
+    "Findet doppelte Titel, kaputte Links und fehlende interne Links in Crawl-Daten und entwirft die Korrekturen",
+    "Kann nicht einschätzen, welche Seiten dir Umsatz bringen",
+    "Welche Fixes zuerst kommen"
+   ],
+   [
+    "LinkedIn",
+    "Macht aus einer Seite oder einer groben Idee Entwürfe für Beiträge",
+    "Hat keine eigene Erfahrung und keine eigene Meinung",
+    "Ob der Beitrag nach dir klingt"
+   ],
+   [
+    "Anzeigen",
+    "Schreibt Varianten für Überschriften und findet Suchbegriffe, die Budget verbrennen",
+    "Kennt weder deine Margen noch die rechtlichen Grenzen für Werbeaussagen",
+    "Werbeaussagen und Budgetregeln"
+   ],
+   [
+    "E-Mail",
+    "Schreibt Varianten für Betreffzeilen und fasst Segmente zusammen",
+    "Rät bei persönlichen Details, wenn die Daten dünn sind",
+    "Personendaten und Einwilligung"
+   ],
+   [
+    "Reporting",
+    "Übersetzt rohe Zahlen in eine lesbare Zusammenfassung",
+    "Übersieht Ursachen außerhalb der Daten, etwa eine Preisänderung",
+    "Ob die Schlussfolgerungen stimmen"
+   ]
+  ]
+ },
+ "trend": {
+  "h2": "Wie KI die Suche deiner Kunden verändert",
+  "text": "Kleine Firmen nutzen KI-Tools schon im Alltag, und Kunden holen sich immer mehr Antworten aus KI-Zusammenfassungen, bevor sie eine Website besuchen. Für dein Marketing heißt das zweierlei. Deine Seiten sollten die Quelle sein, aus der diese Antworten schöpfen, und die KI, mit der du arbeitest, braucht deine eigenen Daten.",
+  "items": [
+   {
+    "value": "46 %",
+    "text": "der kleinen Unternehmen mit Angestellten in den USA gaben an, dass sie selbst oder ihre Mitarbeitenden KI-Tools nutzen.",
+    "source": "Federal Reserve Small Business Credit Survey 2025, via Liberty Street Economics",
+    "source_url": "https://libertystreeteconomics.newyorkfed.org/2026/10/ai-adoption-and-employment-expectations-evidence-from-a-survey-of-small-business-owners/"
+   },
+   {
+    "value": "8 % gegenüber 15 %",
+    "text": "Browserdaten von 900 Erwachsenen in den USA zeigen: Mit KI-Zusammenfassung bei Google klickten sie in 8 % der Besuche auf ein normales Suchergebnis, ohne Zusammenfassung in 15 %.",
+    "source": "Pew Research Center, 2025",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+   }
+  ]
+ },
+ "cases": {
+  "h2": "Was dieselbe Methode in Kundenprojekten erreicht hat",
+  "items": [
+   "ai-software-startup",
+   "jewelry-online-shop",
+   "special-machinery"
+  ]
+ },
+ "explainer": {
+  "h2": "Was KI im Marketing konkret bedeutet",
+  "paras": [
+   "Die meisten kennen KI als Chatfenster, das Texte schreibt. Im Alltag übernimmt KI im Marketing drei Arten von Arbeit. Sie wertet große Datenmengen aus und findet Muster darin, zum Beispiel wenn sie Hunderte Suchanfragen nach Suchabsicht sortiert. Sie schreibt erste Entwürfe für Seiten, Beiträge, Anzeigen und E-Mails. Und sie erledigt wiederkehrende Schritte nach Zeitplan, etwa den wöchentlichen Ranking-Check oder den Monatsbericht.",
+   "Wie gut das Ergebnis wird, hängt von drei Dingen ab. Das erste sind echte Daten über deinen Markt, etwa die Suchanfragen aus der Google Search Console. Das zweite ist Wissen über deine Firma: Produkte, Preise, Kunden und die Begriffe deiner Branche. Das dritte ist ein Mensch, der das Ergebnis prüft. Viele haben ChatGPT ausprobiert und austauschbare Texte bekommen. Das passiert, wenn ein Modell ohne Daten über deine Kunden schreibt und niemand die Details ergänzt, die nur deine Firma kennt.",
+   "Sprachmodelle sagen wahrscheinlichen Text voraus und schlagen Fakten nur nach, wenn du ihnen eine Quelle gibst. Deshalb braucht jede Zahl, jedes Datum und jeder technische Wert eine Prüfung. Die Tabelle weiter unten geht die typischen Marketingaufgaben einzeln durch. Laufen mehrere Aufgaben selbstständig hintereinander, spricht man von [KI-Marketing-Automatisierung](/ki-marketing-automatisierung/). E-Mail-Strecken nach festen Regeln erklärt die Seite zur [Marketing-Automatisierung](/marketing-automatisierung/).",
+   "GetMarketing ist Marketing-KI für deine Sichtbarkeit bei Google, in KI-Antworten und auf LinkedIn. Die Software geht von deiner Search Console, GA4 und einer Keyword-Recherche aus, plant die Themen, entwirft Seiten und LinkedIn-Beiträge, behebt Fehler auf deiner Website, veröffentlicht Seiten nach deiner Freigabe und berichtet, was passiert ist. Wie das in einer normalen Woche aussieht, zeigt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/)."
+  ]
+ },
+ "faq": [
+  {
+   "q": "Kann Marketing durch KI ersetzt werden?",
+   "a": "KI übernimmt einen großen Teil der wiederkehrenden Arbeit: Recherche, erste Entwürfe, technische Prüfungen und Berichte. Strategie, Urteilsvermögen, die Fakten deiner Firma und die letzte Freigabe bleiben bei Menschen. In einer kleinen Firma ohne Marketingstelle erledigt KI oft Arbeit, für die vorher niemand Zeit hatte."
+  },
+  {
+   "q": "Welche KI ist am besten für Marketing?",
+   "a": "Das hängt von der Aufgabe ab. Für Entwürfe reicht ChatGPT, wenn du ihm dein eigenes Material gibst, und für Sichtbarkeit in der Suche brauchst du Software, die an deine Search Console angebunden ist. In beiden Fällen ist das Ergebnis nur so gut wie die Daten dahinter und der Mensch, der es prüft."
+  },
+  {
+   "q": "Bestraft Google KI-Content?",
+   "a": "Google bewertet Inhalte danach, wie nützlich sie für die Suchenden sind, und akzeptiert Texte, die mit KI-Hilfe entstanden sind. Dünne Seiten, die ungeprüft in Masse entstehen, schneiden schlecht ab, egal wer sie geschrieben hat. Ergänze eigene Fakten und Beispiele und prüf jede Aussage. Mehr dazu im Artikel [Bestraft Google KI-Content?](/bestraft-google-ki-content/)"
+  },
+  {
+   "q": "Wie nutze ich KI im Marketing ohne eigenes Team?",
+   "a": "Wähl eine wiederkehrende Aufgabe und eine Kennzahl, etwa veröffentlichte Seiten oder Anfragen. Blocke dir jede Woche einen festen Termin für die Prüfung von Entwürfen. Wenn du das Setup nicht selbst bauen willst, verbindet sich GetMarketing mit deinen Daten, plant die Arbeit und veröffentlicht Seiten nach deiner Freigabe. Mehr im Ratgeber [Marketing für kleine Unternehmen](/marketing-fuer-kleine-unternehmen/)."
+  },
+  {
+   "q": "Was kostet Marketing mit KI?",
+   "a": "ChatGPT Plus kostet etwa 20 $ im Monat, dazu kommen deine eigenen Stunden für Prompts und Überarbeitung. GetMarketing kostet 249 € im Monat pro Domain und ist monatlich kündbar. Eine eigene Marketingstelle liegt bei rund 60.000 € im Jahr, ein Agentur-Retainer oft bei 2.000 bis 4.500 € im Monat. Mehr dazu unter [Preise](/de/preise/)."
+  },
+  {
+   "q": "Welche Zugänge braucht GetMarketing?",
+   "a": "Die Software arbeitet mit deinen Daten aus der Google Search Console und GA4, die du zu Beginn verbindest. Seiten gehen erst live, wenn du sie freigegeben hast. Website und Search-Console-Konto laufen die ganze Zeit auf deinen Namen, und veröffentlichte Inhalte bleiben auch nach einer Kündigung online."
+  },
+  {
+   "q": "Wie schnell sehe ich Ergebnisse?",
+   "a": "Rankings und Anfragen brauchen meist drei bis sechs Monate. Notiere vor dem Start deine monatlichen Anfragen und die Impressionen in der Search Console und vergleiche nach drei und nach sechs Monaten. Wie sich ein Kundenprojekt entwickelt hat, zeigt das [Softwareprojekt](/de/referenzen/ki-software-startup/)."
+  }
+ ]
+}
