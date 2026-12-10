@@ -107,6 +107,29 @@ def reviews(lang):
     return m.group(0) if m else ""
 
 
+def sub_html(block):
+    return f"<p>{esc(block['sub'])}</p>" if block.get("sub") else ""
+
+
+def fit_html(f):
+    """Two columns: who it suits and when it is the wrong tool."""
+    col = lambda h, items, cls: (f'<div class="lx-fit-col {cls}"><h3>{esc(h)}</h3><ul>' + "".join(f"<li>{txt(i)}</li>" for i in items) + "</ul></div>")
+    return (f'<section class="lp-sec lx-fit"><div class="wrap"><div class="sec-head reveal"><h2>{esc(f["h2"])}</h2>{sub_html(f)}</div>'
+            f'<div class="lx-fit-grid reveal">{col(f["yes_h"], f["yes"], "yes")}{col(f["no_h"], f["no"], "no")}</div></div></section>')
+
+
+def checklist_html(c):
+    items = "".join(f'<li><span>{i + 1}</span><div><h3>{esc(x["title"])}</h3><p>{txt(x["text"])}</p></div></li>' for i, x in enumerate(c["items"]))
+    return (f'<section class="lp-sec lx-check"><div class="wrap"><div class="sec-head reveal"><h2>{esc(c["h2"])}</h2>{sub_html(c)}</div>'
+            f'<ol class="lx-check-list reveal">{items}</ol></div></section>')
+
+
+def trend_html(t):
+    stats = "".join(f'<div class="lx-trend-stat"><b>{esc(x["value"])}</b><p>{esc(x["text"])}</p><a href="{esc(x["source_url"])}" rel="noopener" target="_blank">{esc(x["source"])}</a></div>' for x in t["items"])
+    return (f'<section class="lp-sec lx-trend"><div class="wrap"><div class="lx-trend-card reveal"><div class="lx-trend-head"><h2>{esc(t["h2"])}</h2><p>{txt(t["text"])}</p></div>'
+            f'<div class="lx-trend-stats">{stats}</div></div></div></section>')
+
+
 def explainer_html(e):
     paras = "".join(f"<p>{txt(p)}</p>" for p in e["paras"])
     return f'<section class="lp-sec lx-expl"><div class="wrap"><div class="lx-expl-card reveal"><h2>{esc(e["h2"])}</h2>{paras}</div></div></section>'
@@ -156,7 +179,7 @@ def build(slug, d):
 <link rel="stylesheet" href="/home-hero.css?v=17" />
 <link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/landing.css?v=4" />
-<link rel="stylesheet" href="/lx.css?v=5" />
+<link rel="stylesheet" href="/lx.css?v=6" />
 {ld_html}
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>
@@ -188,6 +211,12 @@ def build(slug, d):
 {cases_html(d["cases"], lang)}
 
 {compare_html(d["compare"])}
+
+{fit_html(d["fit"]) if d.get("fit") else ""}
+
+{checklist_html(d["checklist"]) if d.get("checklist") else ""}
+
+{trend_html(d["trend"]) if d.get("trend") else ""}
 
 {explainer_html(d["explainer"])}
 
