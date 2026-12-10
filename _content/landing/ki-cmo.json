@@ -1,179 +1,250 @@
 {
-  "keyword": "KI-CMO",
-  "title": "KI-CMO: Marketingstrategie aus deinen Daten | GetMarketing",
-  "description": "Dein KI-CMO für 249 € im Monat: Er plant dein Marketing aus Search Console und GA4, gibt die Arbeit an KI-Agenten und passt den Plan jede Woche an.",
-  "hero": {
-    "eyebrow": "Marketingleitung als Software",
-    "h1": "Ein KI-CMO, der dein Marketing führt",
-    "highlight": "dein Marketing führt",
-    "sub": "Dein KI-CMO plant dein Marketing aus deinen Google-Daten und gibt die Arbeit an KI-Agenten. Jede Woche prüft er die Zahlen und passt den Plan an. Live geht nur, was du freigibst.",
-    "cta": "Website kostenlos prüfen",
-    "note": "Aufgebaut auf der Methode aus über 55 Kundenprojekten.",
-    "shot": "calendar"
-  },
-  "features": {
-    "eyebrow": "Die Aufgaben einer Marketingleitung",
-    "h2": "Was dein KI-CMO für dich erledigt",
-    "sub": "Fünf Aufgaben einer Marketingleitung, die du alle im Dashboard verfolgst.",
-    "items": [
-      {
-        "tab": "Deine Strategie",
-        "title": "Ein Vierwochenplan aus deinen eigenen Daten",
-        "text": "Kanäle und Reihenfolge wählt er selbst, und jede Woche bekommt ein Thema und ein Ziel. Nach jeder Woche prüft der Strategie-Agent, was funktioniert hat, und plant die nächste neu.",
-        "points": [
-          "Ein Thema und ein Ziel pro Woche",
-          "Kanäle nach echter Suchnachfrage",
-          "Jede Woche neu geplant"
-        ],
-        "shot": "plan"
-      },
-      {
-        "tab": "Was wirkt",
-        "title": "Er zeigt, was wirkt und was du stoppen solltest",
-        "text": "Jede Woche liest er GA4 und die Search Console und verfolgt deine Kunden vom ersten Besuch bis zur Anfrage. Im Dashboard steht die größte Lücke in deinem Funnel und was der nächste Plan dagegen tut.",
-        "points": [
-          "GA4 und Search Console jede Woche",
-          "Größter Absprung im Funnel benannt",
-          "Sagt dir, welche Arbeit du stoppen solltest"
-        ],
-        "shot": "funnel"
-      },
-      {
-        "tab": "Umsetzung",
-        "title": "Fach-Agenten setzen den Plan um",
-        "text": "Aus dem Plan werden Aufgaben für den SEO-Agent, den Content-Agent, die Qualitätsprüfung, die Veröffentlichung und das Reporting. In einem Feed siehst du, was jeder diese Woche erledigt hat.",
-        "points": [
-          "Keyword-Analysen durch den SEO-Agent",
-          "Entwürfe vom Content-Agent",
-          "Nach Freigabe auf deiner Website veröffentlicht"
-        ],
-        "shot": "home"
-      },
-      {
-        "tab": "Deine Freigabe",
-        "title": "Ohne dein Okay geht nichts live",
-        "text": "Jeder Entwurf durchläuft eine Qualitätsprüfung und wartet dann auf dich. Du gibst ihn frei, bearbeitest ihn oder forderst Änderungen an. Für Titel, Weiterleitungen und neue Seiten gilt dasselbe.",
-        "points": [
-          "Qualitätsprüfung vor deiner Freigabe",
-          "Freigeben oder Änderungen anfordern",
-          "Website-Änderungen lassen sich zurücknehmen"
-        ],
-        "shot": "review"
-      },
-      {
-        "tab": "Dein Markt",
-        "title": "Er lernt deinen Markt und deine Kunden kennen",
-        "text": "Analysiert werden deine Wettbewerber, die Fragen deiner Kunden und Themen, die in deiner Branche wachsen. Jede Erkenntnis landet mit Begründung im Plan.",
-        "points": [
-          "Wettbewerber, die bei deinen Suchbegriffen vorn liegen",
-          "Fragen, die Kunden vor der Anfrage stellen",
-          "Wachsende Themen als geplante Beiträge"
-        ],
-        "shot": "research"
-      }
-    ]
-  },
-  "steps": {
-    "h2": "In drei Schritten zum ersten Plan",
-    "items": [
-      {
-        "title": "Website verbinden",
-        "text": "Du trägst deine Domain ein und verbindest Google Search Console und GA4. So beginnt jede Entscheidung bei deinen echten Daten."
-      },
-      {
-        "title": "Diagnose lesen",
-        "text": "Du siehst verlorene Rankings, wie viele Besuche nur über deinen Firmennamen kommen und Suchen mit Kaufabsicht, die nur deine Wettbewerber gewinnen."
-      },
-      {
-        "title": "Plan freigeben",
-        "text": "Du liest den Vierwochenplan, änderst, was du besser weißt, und gibst ihn frei. Danach legen die Agenten los."
-      }
-    ]
-  },
-  "compare": {
-    "h2": "KI-CMO, Fractional CMO oder Agentur",
-    "sub": "Jede Variante passt zu einer anderen Firma, und einiges kann ein Mensch besser.",
-    "cols": [
-      "",
-      "KI-CMO (GetMarketing)",
-      "Fractional CMO",
-      "Agentur"
+ "keyword": "KI-CMO",
+ "title": "KI-CMO: Marketingstrategie aus deinen Daten | GetMarketing",
+ "description": "Dein KI-CMO für 249 € im Monat: Er plant dein Marketing aus Search Console und GA4, gibt die Arbeit an KI-Agenten und passt den Plan jede Woche an.",
+ "hero": {
+  "eyebrow": "Marketingleitung als Software",
+  "h1": "Ein KI-CMO, der dein Marketing führt",
+  "highlight": "dein Marketing führt",
+  "sub": "Dein KI-CMO plant dein Marketing aus deinen Google-Daten und gibt die Arbeit an KI-Agenten. Jede Woche prüft er die Zahlen und passt den Plan an. Live geht nur, was du freigibst.",
+  "cta": "Website kostenlos prüfen",
+  "note": "Aufgebaut auf der Methode aus über 55 Kundenprojekten.",
+  "shot": "calendar"
+ },
+ "features": {
+  "eyebrow": "Die Aufgaben einer Marketingleitung",
+  "h2": "Was dein KI-CMO für dich erledigt",
+  "sub": "Fünf Aufgaben einer Marketingleitung, die du alle im Dashboard verfolgst.",
+  "items": [
+   {
+    "tab": "Deine Strategie",
+    "title": "Ein Vierwochenplan aus deinen eigenen Daten",
+    "text": "Kanäle und Reihenfolge wählt er selbst, und jede Woche bekommt ein Thema und ein Ziel. Nach jeder Woche prüft der Strategie-Agent, was funktioniert hat, und plant die nächste neu.",
+    "points": [
+     "Ein Thema und ein Ziel pro Woche",
+     "Kanäle nach echter Suchnachfrage",
+     "Jede Woche neu geplant"
     ],
-    "rows": [
-      [
-        "Preismodell",
-        "249 € im Monat pro Domain",
-        "Tagessatz oder Monatshonorar",
-        "Monatlicher Retainer"
-      ],
-      [
-        "Datengrundlage",
-        "Search Console und GA4, wöchentlich",
-        "Deine Berichte und Erfahrung",
-        "Je nach Agentur"
-      ],
-      [
-        "Wer umsetzt",
-        "KI-Agenten, nach deiner Freigabe",
-        "Dein Team oder Freelancer",
-        "Das Team der Agentur"
-      ],
-      [
-        "Plan geprüft",
-        "Jede Woche",
-        "Bei vereinbarten Terminen",
-        "Meist monatlich"
-      ],
-      [
-        "Investoren, Personal, Preise",
-        "Nicht abgedeckt",
-        "Klare Stärke",
-        "Selten abgedeckt"
-      ],
-      [
-        "Bindung",
-        "Monatlich kündbar",
-        "Je nach Vertrag",
-        "Oft mit Mindestlaufzeit"
-      ]
-    ]
-  },
-  "cases": {
-    "h2": "Ergebnisse aus Kundenprojekten",
-    "items": [
-      "special-machinery",
-      "ai-software-startup",
-      "agency-lead-generation"
-    ]
-  },
-  "explainer": {
-    "h2": "Was ist ein KI-CMO?",
-    "paras": [
-      "Ein KI-CMO ist Software, die den strategischen Teil der Arbeit eines Chief Marketing Officers übernimmt. Sie entscheidet, worauf sich dein Marketing konzentriert, welcher Kanal zuerst kommt und was wegfällt. Grundlage sind deine eigenen Daten, und hinterher wird geprüft, ob sich die Entscheidung gelohnt hat.",
-      "Bei GetMarketing plant dein KI-CMO vier Wochen im Voraus, gibt den Fach-Agenten ihre Aufgaben und wertet jede Woche GA4 und die Search Console aus. Du gibst jeden Schritt frei. Wie die Agenten arbeiten, zeigt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/). Ob Software oder ein Fractional CMO besser passt, vergleicht die Seite zum [virtuellen CMO](/virtueller-cmo/) für die ersten 90 Tage.",
-      "Das passt zu Gründern und Geschäftsführern kleiner und mittlerer Firmen, die keine Marketingleitung haben und diese Entscheidungen selbst treffen. Ergebnisse brauchen meist drei bis sechs Monate. Wenn du eine feste Ansprechperson auf demselben System willst, schau dir [Enterprise](/de/enterprise/) an."
-    ]
-  },
-  "faq": [
-    {
-      "q": "Trifft er echte strategische Entscheidungen?",
-      "a": "Ja. Er wählt die Kanäle und ihre Reihenfolge, von der Google-Suche über KI-Antworten wie ChatGPT und Perplexity bis zu LinkedIn. Außerdem legt er das Thema jeder Woche fest und benennt, was wegfallen soll. Du gibst den Plan frei, änderst ihn oder lehnst ihn ab, bevor die Agenten anfangen."
-    },
-    {
-      "q": "Was unterscheidet einen KI-CMO von ChatGPT?",
-      "a": "ChatGPT antwortet auf das, was du eintippst. Dein KI-CMO liest jede Woche deine Daten aus Search Console und GA4 und recherchiert deine Wettbewerber und die Fragen deiner Kunden. Den Plan gibt er an Agenten, die nach deiner Freigabe schreiben und veröffentlichen. Danach prüft er die Ergebnisse und plant neu."
-    },
-    {
-      "q": "Wer trägt die Verantwortung für das, was veröffentlicht wird?",
-      "a": "Du, denn ohne deine Freigabe geht nichts live. Jeder Entwurf durchläuft vorher eine Qualitätsprüfung. Jede Änderung an der Website, etwa ein Titel oder eine Weiterleitung, steht mit ihrem Status im Dashboard und lässt sich mit einem Klick zurücknehmen. Wenn du eine feste Ansprechperson auf demselben System willst, gibt es [Enterprise](/de/enterprise/)."
-    },
-    {
-      "q": "Was kostet das im Vergleich zu einem Fractional CMO?",
-      "a": "GetMarketing kostet 249 € im Monat pro Domain oder 2.490 € im Jahr mit zwei Gratismonaten. Das Onboarding ist im ersten Monat enthalten, und du kannst monatlich kündigen. Deine Inhalte bleiben online, auch wenn du kündigst. Ein Fractional CMO bringt persönliche Erfahrung und ein Netzwerk mit, zu einem deutlich höheren Honorar. Mehr dazu unter [Preise](/de/preise/)."
-    },
-    {
-      "q": "Wie schnell sehe ich Ergebnisse?",
-      "a": "Rankings und Anfragen brauchen meist drei bis sechs Monate. Das Onboarding ist Teil des ersten Monats. In einem [Softwareprojekt](/de/referenzen/ki-software-startup/) stiegen die Klicks ohne Markennamen in zwei Monaten um 105 %, was schneller ist als üblich."
-    }
+    "shot": "plan"
+   },
+   {
+    "tab": "Was wirkt",
+    "title": "Er zeigt, was wirkt und was du stoppen solltest",
+    "text": "Jede Woche liest er GA4 und die Search Console und verfolgt deine Kunden vom ersten Besuch bis zur Anfrage. Im Dashboard steht die größte Lücke in deinem Funnel und was der nächste Plan dagegen tut.",
+    "points": [
+     "GA4 und Search Console jede Woche",
+     "Größter Absprung im Funnel benannt",
+     "Sagt dir, welche Arbeit du stoppen solltest"
+    ],
+    "shot": "funnel"
+   },
+   {
+    "tab": "Umsetzung",
+    "title": "Fach-Agenten setzen den Plan um",
+    "text": "Aus dem Plan werden Aufgaben für den SEO-Agent, den Content-Agent, die Qualitätsprüfung, die Veröffentlichung und das Reporting. In einem Feed siehst du, was jeder diese Woche erledigt hat.",
+    "points": [
+     "Keyword-Analysen durch den SEO-Agent",
+     "Entwürfe vom Content-Agent",
+     "Nach Freigabe auf deiner Website veröffentlicht"
+    ],
+    "shot": "home"
+   },
+   {
+    "tab": "Deine Freigabe",
+    "title": "Ohne dein Okay geht nichts live",
+    "text": "Jeder Entwurf durchläuft eine Qualitätsprüfung und wartet dann auf dich. Du gibst ihn frei, bearbeitest ihn oder forderst Änderungen an. Für Titel, Weiterleitungen und neue Seiten gilt dasselbe.",
+    "points": [
+     "Qualitätsprüfung vor deiner Freigabe",
+     "Freigeben oder Änderungen anfordern",
+     "Website-Änderungen lassen sich zurücknehmen"
+    ],
+    "shot": "review"
+   },
+   {
+    "tab": "Dein Markt",
+    "title": "Er lernt deinen Markt und deine Kunden kennen",
+    "text": "Analysiert werden deine Wettbewerber, die Fragen deiner Kunden und Themen, die in deiner Branche wachsen. Jede Erkenntnis landet mit Begründung im Plan.",
+    "points": [
+     "Wettbewerber, die bei deinen Suchbegriffen vorn liegen",
+     "Fragen, die Kunden vor der Anfrage stellen",
+     "Wachsende Themen als geplante Beiträge"
+    ],
+    "shot": "research"
+   }
   ]
+ },
+ "fit": {
+  "h2": "Wann ein KI-CMO passt und wann nicht",
+  "sub": "Eine Frage klärt die meisten Fälle: Suchen deine Kunden nach deinem Angebot, bevor sie jemanden kontaktieren?",
+  "yes_h": "Es passt, wenn",
+  "yes": [
+   "du jeden Monat Marketing brauchst und niemand in der Firma dafür zuständig ist.",
+   "deine Kunden bei Google suchen oder KI-Assistenten fragen, bevor sie einen Anbieter ansprechen.",
+   "du dir jede Woche einen festen Termin für Freigaben von Plänen und Entwürfen nehmen kannst."
+  ],
+  "no_h": "Es passt nicht, wenn",
+  "no": [
+   "fast alle neuen Aufträge über Empfehlungen kommen. Mehr Sichtbarkeit in der Suche ändert dann wenig.",
+   "jeder öffentliche Satz durch die Rechtsabteilung muss. Die Freigabe dauert dann womöglich länger, als den Text selbst zu schreiben.",
+   "deine Kunden vor der ersten Anfrage gar nicht nach deinem Angebot suchen. Dann ist dein Budget an anderer Stelle besser angelegt."
+  ]
+ },
+ "steps": {
+  "h2": "In drei Schritten zum ersten Plan",
+  "items": [
+   {
+    "title": "Anfragen zählen",
+    "text": "Notiere, wie viele Anfragen letzten Monat kamen und woher. Danach verbindest du Google Search Console und GA4."
+   },
+   {
+    "title": "Diagnose lesen",
+    "text": "Lies die erste Analyse zu verlorenen Rankings und verpassten Suchen mit Kaufabsicht, bevor du etwas freigibst, und markiere, was nicht passt."
+   },
+   {
+    "title": "Freigeben und wöchentlich prüfen",
+    "text": "Gib den Vierwochenplan frei und blocke dir einen festen Termin pro Woche für Freigaben. Nach einem Quartal vergleichst du die Anfragen mit dem Ausgangswert."
+   }
+  ]
+ },
+ "checklist": {
+  "h2": "Was du vor der Wahl eines KI-CMO prüfen solltest",
+  "sub": "Unter diesem Namen werden sehr unterschiedliche Produkte verkauft, und vier Fragen zeigen den Unterschied.",
+  "items": [
+   {
+    "title": "Veröffentlicht er selbst oder berät er nur?",
+    "text": "Manche Produkte liefern einen Bericht und eine Liste mit Empfehlungen, und du schreibst trotzdem alles selbst. Frag, was jede Woche herauskommt. GetMarketing erstellt die Inhalte und veröffentlicht sie nach deiner Freigabe."
+   },
+   {
+    "title": "Mit welchen Daten arbeitet er?",
+    "text": "Frag, ob die Empfehlungen auf den Suchdaten deiner eigenen Website beruhen oder auf allgemeinen Faustregeln. GetMarketing arbeitet mit deiner eigenen Search Console und GA4."
+   },
+   {
+    "title": "Was bleibt bei dir?",
+    "text": "Frag, wie viel Prüfarbeit erwartet wird. Deine Freigabe entscheidet über die Qualität, denn du kennst deine Kunden, deine Preise und das, was du nie sagen würdest. Bei GetMarketing gibst du jedes Stück frei."
+   },
+   {
+    "title": "Wie siehst du, was sich bewegt?",
+    "text": "Frag, wie Ergebnisse berichtet werden und wie oft sich der Plan danach ändert. GetMarketing schickt dir jede Woche einen Bericht und passt den Plan daran an."
+   }
+  ]
+ },
+ "compare": {
+  "h2": "KI-CMO, Fractional CMO oder Agentur",
+  "sub": "Stell eine Person ein, wenn jemand die Marke neu positionieren oder ein Team von fünf Leuten führen soll. Für Seiten und Beiträge, die Monat für Monat zu den Suchen deiner Kunden passen, reicht die KI-Variante. In S&P-500-Firmen bleibt ein CMO im Schnitt 4,1 Jahre (Spencer Stuart, 2026).",
+  "cols": [
+   "",
+   "KI-CMO (GetMarketing)",
+   "Angestellter CMO",
+   "Fractional CMO",
+   "Agentur"
+  ],
+  "rows": [
+   [
+    "Preismodell",
+    "249 € im Monat pro Domain",
+    "Gehalt und Nebenkosten",
+    "Tagessatz oder Monatshonorar",
+    "Monatlicher Retainer"
+   ],
+   [
+    "Datengrundlage",
+    "Search Console und GA4, wöchentlich",
+    "Eigene Analysen",
+    "Deine Berichte und Erfahrung",
+    "Je nach Agentur"
+   ],
+   [
+    "Wer umsetzt",
+    "KI-Agenten, nach deiner Freigabe",
+    "Das eigene Team",
+    "Dein Team oder Freelancer",
+    "Das Team der Agentur"
+   ],
+   [
+    "Plan geprüft",
+    "Jede Woche",
+    "Nach Bedarf",
+    "Bei vereinbarten Terminen",
+    "Meist monatlich"
+   ],
+   [
+    "Investoren, Personal, Preise",
+    "Nicht abgedeckt",
+    "Kernstärke",
+    "Klare Stärke",
+    "Selten abgedeckt"
+   ],
+   [
+    "Bindung",
+    "Monatlich kündbar",
+    "Arbeitsvertrag",
+    "Je nach Vertrag",
+    "Oft mit Mindestlaufzeit"
+   ]
+  ]
+ },
+ "trend": {
+  "h2": "Wo deine Kunden heute entscheiden",
+  "text": "Deine Kunden entscheiden, bevor sie dich kontaktieren: bei Google, immer öfter in KI-Assistenten und im B2B auch auf LinkedIn. Deine Seiten sollten die Quelle sein, aus der KI-Zusammenfassungen schöpfen. Frag ChatGPT nach deiner Leistung in deiner Stadt und schau, welche Firmen genannt werden.",
+  "items": [
+   {
+    "value": "45 %",
+    "text": "der Erwachsenen in den USA haben ChatGPT oder ein anderes KI-Tool schon nach Empfehlungen für lokale Firmen gefragt. Ein Jahr zuvor waren es 6 %.",
+    "source": "BrightLocal, Local Consumer Review Survey 2026",
+    "source_url": "https://www.brightlocal.com/research/local-consumer-review-survey/"
+   },
+   {
+    "value": "8 % zu 15 %",
+    "text": "Browserdaten von 900 Erwachsenen in den USA zeigen: Mit KI-Zusammenfassung bei Google klickten sie in 8 % der Fälle auf ein normales Suchergebnis, ohne Zusammenfassung in 15 %.",
+    "source": "Pew Research Center, 2025",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+   }
+  ]
+ },
+ "cases": {
+  "h2": "Ergebnisse aus Kundenprojekten",
+  "items": [
+   "special-machinery",
+   "ai-software-startup",
+   "agency-lead-generation"
+  ]
+ },
+ "explainer": {
+  "h2": "Was ist ein KI-CMO?",
+  "paras": [
+   "Ein KI-CMO ist Software, die beide Hälften der Arbeit einer Marketingleitung abdeckt. Sie entscheidet, was zu tun ist, und erledigt es dann auch. Ein Chatbot wartet auf deine Eingabe und liefert Text. Diese Software geht von den Daten deiner Firma aus und schlägt die Arbeit vor, bevor du fragst. Jede Runde folgt demselben Ablauf: Sie gleicht deine Website mit Suchdaten ab, benennt Lücken wie Leistungen ohne eigene Seite, plant und schreibt Inhalte, veröffentlicht, was du freigibst, und misst, was sich bewegt hat.",
+   "Bei GetMarketing plant dein KI-CMO vier Wochen im Voraus, gibt den Fach-Agenten ihre Aufgaben und wertet jede Woche GA4 und die Search Console aus. Du gibst jeden Schritt frei. Wie die Agenten arbeiten, zeigt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/). Ob Software oder ein Fractional CMO besser passt, vergleicht die Seite zum [virtuellen CMO](/virtueller-cmo/) für die ersten 90 Tage.",
+   "Das passt zu Gründern und Geschäftsführern kleiner und mittlerer Firmen, die keine Marketingleitung haben und diese Entscheidungen selbst treffen. Ergebnisse brauchen meist drei bis sechs Monate. Wenn du eine feste Ansprechperson auf demselben System willst, schau dir [Enterprise](/de/enterprise/) an."
+  ]
+ },
+ "faq": [
+  {
+   "q": "Kann KI einen CMO ersetzen?",
+   "a": "Sie übernimmt die Routinearbeit der Rolle: Analyse, Planung, Entwürfe, Veröffentlichung und Berichte. Führung und Urteilsvermögen bleiben bei Menschen. Eine kleine Firma wählt meist zwischen Software und niemandem. Ehrlich verglichen wird also mit Marketing, das heute gar nicht stattfindet."
+  },
+  {
+   "q": "Trifft er echte strategische Entscheidungen?",
+   "a": "Ja. Er wählt die Kanäle und ihre Reihenfolge, von der Google-Suche über KI-Antworten wie ChatGPT und Perplexity bis zu LinkedIn. Außerdem legt er das Thema jeder Woche fest und benennt, was wegfallen soll. Du gibst den Plan frei, änderst ihn oder lehnst ihn ab, bevor die Agenten anfangen."
+  },
+  {
+   "q": "Was unterscheidet einen KI-CMO von ChatGPT?",
+   "a": "ChatGPT antwortet auf das, was du eintippst. Dein KI-CMO liest jede Woche deine Daten aus Search Console und GA4 und recherchiert deine Wettbewerber und die Fragen deiner Kunden. Den Plan gibt er an Agenten, die nach deiner Freigabe schreiben und veröffentlichen. Danach prüft er die Ergebnisse und plant neu."
+  },
+  {
+   "q": "Rankt KI-geschriebener Content bei Google?",
+   "a": "Ja, wenn er für Leser nützlich ist. Bei deiner Prüfung ergänzt du, was nur du weißt, etwa Preise, Abläufe und echte Situationen mit Kunden. Mehr dazu im Artikel [Bestraft Google KI-Content?](/bestraft-google-ki-content/)"
+  },
+  {
+   "q": "Wer trägt die Verantwortung für das, was veröffentlicht wird?",
+   "a": "Du, denn ohne deine Freigabe geht nichts live. Jeder Entwurf durchläuft vorher eine Qualitätsprüfung. Jede Änderung an der Website, etwa ein Titel oder eine Weiterleitung, steht mit ihrem Status im Dashboard und lässt sich mit einem Klick zurücknehmen. Wenn du eine feste Ansprechperson auf demselben System willst, gibt es [Enterprise](/de/enterprise/)."
+  },
+  {
+   "q": "Was kostet das im Vergleich zu einem Fractional CMO?",
+   "a": "GetMarketing kostet 249 € im Monat pro Domain oder 2.490 € im Jahr mit zwei Gratismonaten. Das Onboarding ist im ersten Monat enthalten, und du kannst monatlich kündigen. Deine Inhalte bleiben online, auch wenn du kündigst. Ein Fractional CMO bringt persönliche Erfahrung und ein Netzwerk mit, zu einem deutlich höheren Honorar. Mehr dazu unter [Preise](/de/preise/)."
+  },
+  {
+   "q": "Wie schnell sehe ich Ergebnisse?",
+   "a": "Rankings und Anfragen brauchen meist drei bis sechs Monate. Ein lokaler Betrieb mit wenig Konkurrenz sieht oft früher Bewegung als eine Firma in einer umkämpften bundesweiten Nische. Miss den Fortschritt an den Anfragen, der Traffic ist ein Nebensignal. In einem [Softwareprojekt](/de/referenzen/ki-software-startup/) stiegen die Klicks ohne Markennamen in zwei Monaten um 105 %."
+  }
+ ]
 }
