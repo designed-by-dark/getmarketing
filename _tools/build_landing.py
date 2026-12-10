@@ -149,7 +149,7 @@ def build(slug, d):
 <link rel="stylesheet" href="/home-hero.css?v=17" />
 <link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/landing.css?v=4" />
-<link rel="stylesheet" href="/lx.css?v=2" />
+<link rel="stylesheet" href="/lx.css?v=3" />
 {ld_html}
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>
@@ -170,6 +170,7 @@ def build(slug, d):
       {form(lang, hero["cta"])}<p class="hero-facts">{esc(hero.get("note", ""))}</p>
     </div>
     {stats_html(d.get("stats"))}
+    {f'<figure class="lx-hero-shot"><img src="/img/product/{hero["shot"]}-{lang}.webp" alt="{esc(L[lang]["shot_alt"].format(hero["h1"]))}" width="1920" height="1060" fetchpriority="high" decoding="async"></figure>' if hero.get("shot") else ""}
   </div>
 </header>
 
