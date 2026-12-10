@@ -179,7 +179,7 @@ def build(slug, d):
 <link rel="stylesheet" href="/home-hero.css?v=17" />
 <link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/landing.css?v=4" />
-<link rel="stylesheet" href="/lx.css?v=6" />
+<link rel="stylesheet" href="/lx.css?v=7" />
 {ld_html}
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>

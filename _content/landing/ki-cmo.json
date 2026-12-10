@@ -41,11 +41,11 @@
    {
     "tab": "Umsetzung",
     "title": "Fach-Agenten setzen den Plan um",
-    "text": "Aus dem Plan werden Aufgaben für den SEO-Agent, den Content-Agent, die Qualitätsprüfung, die Veröffentlichung und das Reporting. In einem Feed siehst du, was jeder diese Woche erledigt hat.",
+    "text": "Aus dem Plan werden Aufgaben für den SEO-Agenten, den Content-Agenten, die Qualitätsprüfung, die Veröffentlichung und das Reporting. In einem Feed siehst du, was jeder diese Woche erledigt hat.",
     "points": [
-     "Keyword-Analysen durch den SEO-Agent",
+     "Keyword-Analysen durch den SEO-Agenten",
      "Entwürfe vom Content-Agent",
-     "Nach Freigabe auf deiner Website veröffentlicht"
+     "Auf deiner Website veröffentlicht"
     ],
     "shot": "home"
    },
@@ -85,8 +85,8 @@
   "no_h": "Es passt nicht, wenn",
   "no": [
    "fast alle neuen Aufträge über Empfehlungen kommen. Mehr Sichtbarkeit in der Suche ändert dann wenig.",
-   "jeder öffentliche Satz durch die Rechtsabteilung muss. Die Freigabe dauert dann womöglich länger, als den Text selbst zu schreiben.",
-   "deine Kunden vor der ersten Anfrage gar nicht nach deinem Angebot suchen. Dann ist dein Budget an anderer Stelle besser angelegt."
+   "jeder öffentliche Satz juristisch geprüft werden muss. Dann dauert die Freigabe womöglich länger als das Schreiben.",
+   "du in wenigen Wochen neue Anfragen brauchst. Bis Rankings und Anfragen kommen, vergehen meist drei bis sechs Monate."
   ]
  },
  "steps": {
@@ -101,26 +101,22 @@
     "text": "Lies die erste Analyse zu verlorenen Rankings und verpassten Suchen mit Kaufabsicht, bevor du etwas freigibst, und markiere, was nicht passt."
    },
    {
-    "title": "Freigeben und wöchentlich prüfen",
-    "text": "Gib den Vierwochenplan frei und blocke dir einen festen Termin pro Woche für Freigaben. Nach einem Quartal vergleichst du die Anfragen mit dem Ausgangswert."
+    "title": "Freigeben und dranbleiben",
+    "text": "Gib den Vierwochenplan frei und arbeite neue Entwürfe jede Woche ab. Nach einem Quartal vergleichst du die Anfragen mit dem Ausgangswert."
    }
   ]
  },
  "checklist": {
-  "h2": "Was du vor der Wahl eines KI-CMO prüfen solltest",
-  "sub": "Unter diesem Namen werden sehr unterschiedliche Produkte verkauft, und vier Fragen zeigen den Unterschied.",
+  "h2": "Was du vor der Wahl eines KI-CMOs prüfen solltest",
+  "sub": "Unter diesem Namen werden sehr unterschiedliche Produkte verkauft, und drei Fragen zeigen den Unterschied.",
   "items": [
    {
     "title": "Veröffentlicht er selbst oder berät er nur?",
-    "text": "Manche Produkte liefern einen Bericht und eine Liste mit Empfehlungen, und du schreibst trotzdem alles selbst. Frag, was jede Woche herauskommt. GetMarketing erstellt die Inhalte und veröffentlicht sie nach deiner Freigabe."
+    "text": "Manche Produkte liefern einen Bericht und eine Liste mit Empfehlungen, und du schreibst trotzdem alles selbst. Frag, was jede Woche herauskommt. GetMarketing schreibt die Seiten und Beiträge und veröffentlicht sie, sobald du freigibst."
    },
    {
     "title": "Mit welchen Daten arbeitet er?",
     "text": "Frag, ob die Empfehlungen auf den Suchdaten deiner eigenen Website beruhen oder auf allgemeinen Faustregeln. GetMarketing arbeitet mit deiner eigenen Search Console und GA4."
-   },
-   {
-    "title": "Was bleibt bei dir?",
-    "text": "Frag, wie viel Prüfarbeit erwartet wird. Deine Freigabe entscheidet über die Qualität, denn du kennst deine Kunden, deine Preise und das, was du nie sagen würdest. Bei GetMarketing gibst du jedes Stück frei."
    },
    {
     "title": "Wie siehst du, was sich bewegt?",
@@ -129,8 +125,8 @@
   ]
  },
  "compare": {
-  "h2": "KI-CMO, Fractional CMO oder Agentur",
-  "sub": "Stell eine Person ein, wenn jemand die Marke neu positionieren oder ein Team von fünf Leuten führen soll. Für Seiten und Beiträge, die Monat für Monat zu den Suchen deiner Kunden passen, reicht die KI-Variante. In S&P-500-Firmen bleibt ein CMO im Schnitt 4,1 Jahre (Spencer Stuart, 2026).",
+  "h2": "KI-CMO, angestellter CMO, Fractional CMO oder Agentur",
+  "sub": "Stell eine Person ein, wenn jemand die Marke neu positionieren oder ein Team von fünf Leuten führen soll. Für Seiten und Beiträge, die Monat für Monat zu den Suchen deiner Kunden passen, reicht die KI-Variante.",
   "cols": [
    "",
    "KI-CMO (GetMarketing)",
@@ -194,15 +190,15 @@
     "source_url": "https://www.brightlocal.com/research/local-consumer-review-survey/"
    },
    {
-    "value": "8 % zu 15 %",
-    "text": "Browserdaten von 900 Erwachsenen in den USA zeigen: Mit KI-Zusammenfassung bei Google klickten sie in 8 % der Fälle auf ein normales Suchergebnis, ohne Zusammenfassung in 15 %.",
+    "value": "8 % gegenüber 15 %",
+    "text": "Browserdaten von 900 Erwachsenen in den USA zeigen: Mit KI-Zusammenfassung bei Google klickten sie in 8 % der Besuche auf ein normales Suchergebnis, ohne Zusammenfassung in 15 %.",
     "source": "Pew Research Center, 2025",
     "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
    }
   ]
  },
  "cases": {
-  "h2": "Ergebnisse aus Kundenprojekten",
+  "h2": "Ergebnisse aus über 55 Kundenprojekten",
   "items": [
    "special-machinery",
    "ai-software-startup",
@@ -213,14 +209,13 @@
   "h2": "Was ist ein KI-CMO?",
   "paras": [
    "Ein KI-CMO ist Software, die beide Hälften der Arbeit einer Marketingleitung abdeckt. Sie entscheidet, was zu tun ist, und erledigt es dann auch. Ein Chatbot wartet auf deine Eingabe und liefert Text. Diese Software geht von den Daten deiner Firma aus und schlägt die Arbeit vor, bevor du fragst. Jede Runde folgt demselben Ablauf: Sie gleicht deine Website mit Suchdaten ab, benennt Lücken wie Leistungen ohne eigene Seite, plant und schreibt Inhalte, veröffentlicht, was du freigibst, und misst, was sich bewegt hat.",
-   "Bei GetMarketing plant dein KI-CMO vier Wochen im Voraus, gibt den Fach-Agenten ihre Aufgaben und wertet jede Woche GA4 und die Search Console aus. Du gibst jeden Schritt frei. Wie die Agenten arbeiten, zeigt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/). Ob Software oder ein Fractional CMO besser passt, vergleicht die Seite zum [virtuellen CMO](/virtueller-cmo/) für die ersten 90 Tage.",
-   "Das passt zu Gründern und Geschäftsführern kleiner und mittlerer Firmen, die keine Marketingleitung haben und diese Entscheidungen selbst treffen. Ergebnisse brauchen meist drei bis sechs Monate. Wenn du eine feste Ansprechperson auf demselben System willst, schau dir [Enterprise](/de/enterprise/) an."
+   "Bei GetMarketing plant dein KI-CMO vier Wochen im Voraus, gibt den Fach-Agenten ihre Aufgaben und wertet jede Woche GA4 und die Search Console aus. Wie die Agenten arbeiten, zeigt die Seite zum [KI-Marketing-Manager](/ki-marketing-manager/). Ob Software oder ein Fractional CMO besser passt, vergleicht die Seite zum [virtuellen CMO](/virtueller-cmo/) für die ersten 90 Tage."
   ]
  },
  "faq": [
   {
    "q": "Kann KI einen CMO ersetzen?",
-   "a": "Sie übernimmt die Routinearbeit der Rolle: Analyse, Planung, Entwürfe, Veröffentlichung und Berichte. Führung und Urteilsvermögen bleiben bei Menschen. Eine kleine Firma wählt meist zwischen Software und niemandem. Ehrlich verglichen wird also mit Marketing, das heute gar nicht stattfindet."
+   "a": "Sie übernimmt die Routinearbeit der Rolle: Analyse, Planung, Entwürfe, Veröffentlichung und Berichte. Führung und Urteilsvermögen bleiben bei Menschen. Eine kleine Firma wählt meist zwischen Software und niemandem. Der ehrliche Vergleich ist also Marketing, das heute gar nicht stattfindet."
   },
   {
    "q": "Trifft er echte strategische Entscheidungen?",
@@ -236,7 +231,7 @@
   },
   {
    "q": "Wer trägt die Verantwortung für das, was veröffentlicht wird?",
-   "a": "Du, denn ohne deine Freigabe geht nichts live. Jeder Entwurf durchläuft vorher eine Qualitätsprüfung. Jede Änderung an der Website, etwa ein Titel oder eine Weiterleitung, steht mit ihrem Status im Dashboard und lässt sich mit einem Klick zurücknehmen. Wenn du eine feste Ansprechperson auf demselben System willst, gibt es [Enterprise](/de/enterprise/)."
+   "a": "Du, denn ohne deine Freigabe geht nichts live. Jeder Entwurf durchläuft vorher eine Qualitätsprüfung. Jede Änderung an der Website, etwa ein Titel oder eine Weiterleitung, steht mit ihrem Status im Dashboard und lässt sich zurücknehmen. Wenn du eine feste Ansprechperson auf demselben System willst, gibt es [Enterprise](/de/enterprise/)."
   },
   {
    "q": "Was kostet das im Vergleich zu einem Fractional CMO?",
@@ -244,7 +239,7 @@
   },
   {
    "q": "Wie schnell sehe ich Ergebnisse?",
-   "a": "Rankings und Anfragen brauchen meist drei bis sechs Monate. Ein lokaler Betrieb mit wenig Konkurrenz sieht oft früher Bewegung als eine Firma in einer umkämpften bundesweiten Nische. Miss den Fortschritt an den Anfragen, der Traffic ist ein Nebensignal. In einem [Softwareprojekt](/de/referenzen/ki-software-startup/) stiegen die Klicks ohne Markennamen in zwei Monaten um 105 %."
+   "a": "Rankings und Anfragen brauchen meist drei bis sechs Monate. Ein lokaler Betrieb mit wenig Konkurrenz kann früher Bewegung sehen als eine Firma in einer umkämpften bundesweiten Nische. Miss den Fortschritt an den Anfragen. Der Traffic ist nur ein Zusatzsignal. In einem [Softwareprojekt](/de/referenzen/ki-software-startup/) stiegen die Klicks ohne Markennamen in zwei Monaten um 105 %."
   }
  ]
 }
