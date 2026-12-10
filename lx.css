@@ -81,6 +81,8 @@
 .lx-case-body em { margin-top: auto; padding-top: 14px; font-style: normal; font-weight: 600; color: var(--forest); }
 @media (max-width: 900px) { .lx-case-grid { grid-template-columns: 1fr; max-width: 560px; } }
 
+.lx-cases .rv-band { margin-top: 28px; }
+
 /* ---------- Comparison ---------- */
 .lx-tbl { max-width: 1040px; margin: 0 auto; overflow-x: auto; background: #fff; border-radius: 24px; box-shadow: var(--card-shadow); }
 .lx-tbl table { width: 100%; border-collapse: collapse; font-size: 15.5px; min-width: 680px; }

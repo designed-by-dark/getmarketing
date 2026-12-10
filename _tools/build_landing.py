@@ -97,7 +97,14 @@ def cases_html(cs, lang):
   <div class="lx-case-top"><small>{esc(sector)}</small><b>{esc(n)}</b><span>{esc(re.sub(r"<[^>]+>", "", lab))}</span><div class="lx-bars" aria-hidden="true">{bars}</div></div>
   <div class="lx-case-body"><p>{c["card"][lang]}</p><em>{L[lang]["case_more"]}&nbsp;→</em></div>
 </a>''')
-    return f'<section class="lp-sec lx-cases"><div class="wrap"><div class="sec-head reveal"><h2>{esc(cs["h2"])}</h2></div><div class="lx-case-grid reveal">{"".join(cards)}</div></div></section>'
+    return (f'<section class="lp-sec lx-cases"><div class="wrap"><div class="sec-head reveal"><h2>{esc(cs["h2"])}</h2></div><div class="lx-case-grid reveal">{"".join(cards)}</div>'
+            f'{reviews(lang)}</div></section>')
+
+
+def reviews(lang):
+    """The client reviews band from the homepage (same markup and styles)."""
+    m = re.search(r'<div class="rv-band reveal">.*?</figure></div></div></div>', B.HOME_FILE[lang].read_text(), re.S)
+    return m.group(0) if m else ""
 
 
 def explainer_html(e):
@@ -149,7 +156,7 @@ def build(slug, d):
 <link rel="stylesheet" href="/home-hero.css?v=17" />
 <link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/landing.css?v=4" />
-<link rel="stylesheet" href="/lx.css?v=4" />
+<link rel="stylesheet" href="/lx.css?v=5" />
 {ld_html}
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>
