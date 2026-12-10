@@ -71,7 +71,7 @@ The review step is where the value is protected. A typical error in this kind of
 
 ## How GetMarketing applies AI in marketing
 
-GetMarketing is one way to put the steps above into practice for visibility on Google, in AI answers and on LinkedIn. You connect your website and Google Search Console. The agents then diagnose lost rankings, the share of brand-name traffic and buying-intent searches that only competitors win. They fix technical problems, draft new pages and guides, prepare content for AI answers and write LinkedIn drafts that you post yourself. You approve, edit or reject every piece before it goes live. The [AI marketing team](/ai-marketing-team/) page shows which agent does which part.
+GetMarketing is one way to put the steps above into practice for visibility on Google, in AI answers and on LinkedIn. You connect your website and Google Search Console. The agents then diagnose lost rankings, the share of brand-name traffic and buying-intent searches that only competitors win. They fix technical problems, draft new pages and guides, prepare content for AI answers and write LinkedIn drafts that you post yourself. You approve, edit or reject every piece before it goes live. The [AI marketing team](/) page shows which agent does which part.
 
 For one online shop, this method contributed to 383,000 organic visitors a month, as the [jewellery shop case study](/case-studies/jewelry-online-shop/) shows. Results usually take three to six months. The price is €249 per month per domain, and you can cancel monthly.
 

@@ -199,7 +199,7 @@ def page(lang, key, title, desc, h1, sub, action, dare, body, ld, alt_lang_url, 
 {EXTRA_CSS}
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>
-<script defer src="/analytics.js"></script>
+<script defer src="/analytics.js?v=2"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
 <body class="lp">

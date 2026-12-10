@@ -67,7 +67,7 @@ Run both through the questions above. Offer A gives you output, but you cannot t
 
 The software suits companies that want agency results at a price a small business can carry. The guide on [marketing for small businesses](/marketing-for-small-businesses/) covers which channels pay off first at that size.
 
-Some companies want a named person. [Enterprise](/enterprise/) gives you a dedicated person who works on the same system and starts with a free diagnosis. Agencies and consultants can use GetMarketing as a white-label partner, as described in the [use case for agencies](/use-cases/agencies/). If you want to understand the agents behind the delivery, see how the [AI marketing team](/ai-marketing-team/) is organised.
+Some companies want a named person. [Enterprise](/enterprise/) gives you a dedicated person who works on the same system and starts with a free diagnosis. Agencies and consultants can use GetMarketing as a white-label partner, as described in the [use case for agencies](/use-cases/agencies/). If you want to understand the agents behind the delivery, see how the [AI marketing team](/) is organised.
 
 ## Frequently asked questions
 

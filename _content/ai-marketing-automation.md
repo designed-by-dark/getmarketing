@@ -33,7 +33,7 @@ Both have their place. Email flows nurture contacts you already have. Agent work
 - **Reporting.** Once a month an agent writes the report: what went live, what ranks, which enquiries came in.
 - **Alerts.** If visibility drops sharply, for example after a relaunch or a theme update, you get an alert with the likely cause and a proposed fix.
 
-Each of these workflows used to need someone to remember it. With agents they run on schedule, and you see the results in one place. The [AI marketing team](/ai-marketing-team/) page explains which agent owns which step.
+Each of these workflows used to need someone to remember it. With agents they run on schedule, and you see the results in one place. The [AI marketing team](/) page explains which agent owns which step.
 
 ## How the approval loop works
 
