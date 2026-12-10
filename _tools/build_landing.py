@@ -79,8 +79,9 @@ def steps_html(s):
 
 def compare_html(c):
     cols = c["cols"]
-    head = "".join(f'<th{" class=\"lx-us\"" if j == 1 else ""} scope="col">{esc(h)}</th>' for j, h in enumerate(cols))
-    rows = "".join("<tr>" + "".join((f'<th scope="row">{esc(v)}</th>' if j == 0 else f'<td{" class=\"lx-us\"" if j == 1 else ""}>{esc(v)}</td>')
+    us = -1 if c.get("plain") else 1
+    head = "".join(f'<th{" class=\"lx-us\"" if j == us else ""} scope="col">{esc(h)}</th>' for j, h in enumerate(cols))
+    rows = "".join("<tr>" + "".join((f'<th scope="row">{esc(v)}</th>' if j == 0 else f'<td{" class=\"lx-us\"" if j == us else ""}>{esc(v)}</td>')
                                     for j, v in enumerate(r)) + "</tr>" for r in c["rows"])
     return f'''<section class="lp-sec lx-cmp"><div class="wrap"><div class="sec-head reveal"><h2>{esc(c["h2"])}</h2>{f'<p>{esc(c["sub"])}</p>' if c.get("sub") else ""}</div>
 <div class="lx-tbl reveal"><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div></div></section>'''
@@ -204,6 +205,8 @@ def build(slug, d):
   </div>
 </header>
 
+{explainer_html(d["explainer"]) if d.get("explainer_first") else ""}
+
 {features_html(d["features"], lang)}
 
 {steps_html(d["steps"])}
@@ -218,7 +221,7 @@ def build(slug, d):
 
 {trend_html(d["trend"]) if d.get("trend") else ""}
 
-{explainer_html(d["explainer"])}
+{"" if d.get("explainer_first") else explainer_html(d["explainer"])}
 
 {faq_html(d["faq"], lang, short)}
 
