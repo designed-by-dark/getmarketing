@@ -206,11 +206,22 @@
   ]
  },
  "explainer": {
-  "h2": "Was ist eine KI-Marketing-Agentur?",
-  "paras": [
-   "Eine KI-Marketing-Agentur hat dasselbe Ziel wie jede Agentur: Die richtigen Leute finden dich und melden sich. Software übernimmt den Großteil der Recherche und des Schreibens, den früher Mitarbeitende von Hand erledigt haben, und ein Mensch entscheidet, was live geht.",
-   "Eine klassische Agentur rechnet Stunden über einen monatlichen Retainer ab. Du briefst das Team, sitzt in Terminen und wartest auf Entwürfe. Eine KI-Agentur im Abo liefert fertige Arbeit, die Software erstellt und du freigibst. Das verändert die Kosten und die Zeit, die du jede Woche in die Steuerung steckst.",
-   "GetMarketing arbeitet so für Google, KI-Antworten und LinkedIn. Wie die Strategie entsteht, erklärt die Seite zum [KI-CMO](/ki-cmo/). Die laufende Arbeit jeder Woche zeigt der [KI-Marketing-Manager](/ki-marketing-manager/). Wenn du noch überlegst, was du überhaupt abgeben willst, hilft der Ratgeber [Marketing auslagern](/marketing-auslagern/)."
+  "h2": "Was ist eine KI-Marketing-Agentur, und was ändert sich für dich?",
+  "em": "was ändert sich für dich?",
+  "lead": "Eine KI-Marketing-Agentur hat dasselbe Ziel wie jede Agentur: Die richtigen Leute finden dich und melden sich. Software übernimmt den Großteil der Recherche und des Schreibens, und ein Mensch entscheidet, was live geht.",
+  "items": [
+   {
+    "title": "Retainer und Stunden",
+    "text": "Eine klassische Agentur rechnet Stunden über einen monatlichen Retainer ab. Du briefst das Team, sitzt in Terminen und wartest auf Entwürfe."
+   },
+   {
+    "title": "Fertige Arbeit im Abo",
+    "text": "Eine KI-Agentur im Abo liefert fertige Arbeit, die Software erstellt und du freigibst. Das verändert die Kosten und die Zeit, die du jede Woche in die Steuerung steckst."
+   },
+   {
+    "title": "Wo GetMarketing arbeitet",
+    "text": "GetMarketing arbeitet so für Google, KI-Antworten und LinkedIn. Wie die Strategie entsteht, erklärt die Seite zum [KI-CMO](/ki-cmo/)."
+   }
   ]
  },
  "faq": [

@@ -1,0 +1,257 @@
+{
+ "keyword": "KI-SEO-Tool",
+ "title": "KI-SEO-Tool, das analysiert, repariert und veröffentlicht",
+ "description": "Das KI-SEO-Tool prüft deine Website mit Search-Console-Daten, behebt Fehler, schreibt Seiten nach echter Suchnachfrage und stellt sie nach Freigabe online.",
+ "hero": {
+  "eyebrow": "SEO, das erledigt wird",
+  "h1": "Das KI-SEO-Tool, das repariert, schreibt und veröffentlicht",
+  "highlight": "veröffentlicht",
+  "sub": "Es prüft deine Website mit Daten aus Search Console, GA4 und Keyword-Recherche, behebt, was dich Rankings kostet, und schreibt Seiten zu dem, was deine Kunden suchen, aufbereitet für Google und KI-Antworten. Live geht, was du freigibst.",
+  "cta": "Website kostenlos prüfen",
+  "note": "Jeder Schritt stammt aus unserer Arbeit in über 55 Kundenprojekten.",
+  "shot": "seo"
+ },
+ "features": {
+  "eyebrow": "Von der Analyse bis zum Bericht",
+  "h2": "Was das KI-SEO-Tool auf deiner Website erledigt",
+  "sub": "Fünf Aufgaben, die jeden Monat laufen, jede davon im Dashboard sichtbar.",
+  "items": [
+   {
+    "tab": "Analyse und Prioritäten",
+    "title": "Zuerst das, was dich am meisten kostet",
+    "text": "Der SEO-Agent liest deine Daten aus Search Console, GA4 und Keyword-Recherche und recherchiert Wettbewerber und die Fragen deiner Kunden. Oben stehen die größten Lecks, sortiert danach, wie viele Anfragen sie dich kosten.",
+    "points": [
+     "Verlorene Rankings nach einem Relaunch",
+     "Suchen mit Kaufabsicht, die nur Wettbewerber gewinnen",
+     "Jeder Befund wird zu geplanter Arbeit"
+    ],
+    "shot": "research"
+   },
+   {
+    "tab": "Fixes auf der Website",
+    "title": "Technische und On-Page-Fixes, für dich erledigt",
+    "text": "Seitentitel, Meta-Beschreibungen, Überschriften, Weiterleitungen nach einem Relaunch, Dubletten und interne Links werden nach deinem Okay in deinem CMS korrigiert. Bei jeder Änderung siehst du, ob sie live ist oder auf dich wartet, und du kannst sie zurücknehmen.",
+    "points": [
+     "Seitentitel, Meta-Beschreibungen und Überschriften",
+     "301-Weiterleitungen und interne Links",
+     "Jede Änderung lässt sich zurücknehmen"
+    ],
+    "shot": "changes"
+   },
+   {
+    "tab": "Seiten nach Suchnachfrage",
+    "title": "Neue Seiten zu dem, was Kunden suchen",
+    "text": "Im Kalender steht jede Seite, die diesen Monat geplant ist. Zu jeder gehören ein echtes Keyword mit Suchvolumen und eine Schätzung, wie viele Klicks und Anfragen sie bringen kann. Die Seiten sind so geschrieben, dass KI-Antworten sie zitieren können.",
+    "points": [
+     "Jede Seite mit echtem Keyword",
+     "Schätzung von Suchen bis Anfragen",
+     "Aufbereitet für Antworten in ChatGPT"
+    ],
+    "shot": "calendar"
+   },
+   {
+    "tab": "Erst deine Freigabe",
+    "title": "Jeder Entwurf wartet auf deine Freigabe",
+    "text": "Entwürfe kommen nach einer Qualitätsprüfung bei dir an. Du ergänzt, was nur du weißt, etwa Preise, Lieferzeiten oder deine Antwort auf einen typischen Einwand. Dann gibst du frei oder forderst Änderungen an.",
+    "points": [
+     "Qualitätsprüfung vor deiner Freigabe",
+     "Freigeben, bearbeiten oder ändern lassen",
+     "Nach deinem Okay live in deinem CMS"
+    ],
+    "shot": "review"
+   },
+   {
+    "tab": "Anfragen und Rankings",
+    "title": "Was sich bei deinen Anfragen getan hat",
+    "text": "In der Auswertung stehen organische Besucher, Anfragen, durchschnittliche Position und die Seiten, die ranken. Der Monatsbericht zeigt, was live ging, was rankt und welche Anfragen kamen. Sinkt die Sichtbarkeit, bekommst du einen Alarm.",
+    "points": [
+     "Besucher, Anfragen und Rankings auf einen Blick",
+     "Die stärksten Seiten mit ihren Anfragen",
+     "Alarm, wenn die Sichtbarkeit sinkt"
+    ],
+    "shot": "analytics"
+   }
+  ]
+ },
+ "fit": {
+  "h2": "Für wen sich dieses KI-SEO-Tool eignet",
+  "sub": "Am besten passt es zu kleinen und mittleren Firmen, deren Kunden sich bei Google oder in KI-Assistenten informieren, bevor sie sich melden.",
+  "yes_h": "Es passt, wenn",
+  "yes": [
+   "dein SEO-Tool Hunderte Fehler und Keywords anzeigt und niemand die Stunden hat, sie abzuarbeiten.",
+   "deine Kunden bei Google suchen oder ChatGPT fragen, bevor sie einen Anbieter ansprechen.",
+   "du dir jede Woche ein festes Zeitfenster für die Freigabe von Fixes und Entwürfen nehmen kannst."
+  ],
+  "no_h": "Es passt nicht, wenn",
+  "no": [
+   "bei dir eine SEO-Fachkraft angestellt ist, die jede Woche mit den Daten arbeitet. Ihr reicht dann eine Lizenz für eine SEO-Suite.",
+   "dein dringendstes Problem im Theme-Code oder bei der Ladezeit liegt. Dafür bekommst du ein Briefing für deinen Entwickler, oder Enterprise übernimmt es.",
+   "du in wenigen Wochen neue Anfragen brauchst. Bis Rankings und Anfragen kommen, vergehen meist drei bis sechs Monate."
+  ]
+ },
+ "steps": {
+  "h2": "So startest du mit einem KI-SEO-Tool",
+  "items": [
+   {
+    "title": "Ausgangswert festhalten",
+    "text": "Notiere die Anfragen des letzten Monats und deine Impressionen in der Search Console. Damit vergleichst du nach drei und nach sechs Monaten."
+   },
+   {
+    "title": "Offene Punkte sammeln",
+    "text": "Schreib auf, welche Fehler deine Tools gemeldet haben, die niemand behoben hat, und welche Seiten du schon lange schreiben wolltest."
+   },
+   {
+    "title": "Kostenlose Analyse holen",
+    "text": "Gib deine Website ein. Du bekommst deine größten Lecks, sortiert nach den Anfragen, die sie kosten, und einen Vorschlag für die ersten Seiten."
+   }
+  ]
+ },
+ "checklist": {
+  "h2": "Drei Fragen an jedes KI-SEO-Tool vor dem Kauf",
+  "sub": "Stell sie in jeder Demo, auch bei uns. An den Antworten erkennst du, wie viel Arbeit bei dir bleibt.",
+  "items": [
+   {
+    "title": "Arbeitet es mit deinen eigenen Suchdaten?",
+    "text": "Empfehlungen aus allgemeinen Best Practices sehen für jede Website gleich aus. Frag, ob das Tool deine Search Console und GA4 anbindet und die Befunde danach sortiert, was sie dich kosten. GetMarketing startet mit beidem."
+   },
+   {
+    "title": "Wer bringt Fixes und Seiten auf deine Website?",
+    "text": "Viele Tools enden mit einer Liste oder einem Entwurf in einem eigenen Dashboard. Frag, wer den Seitentitel ändert, die Weiterleitung anlegt und die Seite hochlädt. GetMarketing veröffentlicht nach deiner Freigabe direkt in dein CMS."
+   },
+   {
+    "title": "Bekommst du Beispielseiten und einen Beispielbericht?",
+    "text": "Prüf die Seiten auf Details, die nur zu einer Firma passen, etwa Preise, Abläufe oder Fakten aus der Region. Achte dann darauf, ob der Monatsbericht neben dem Traffic auch Anfragen zählt, denn KI-Zusammenfassungen kosten bei vielen Suchen Klicks."
+   }
+  ]
+ },
+ "compare": {
+  "h2": "Vier Wege, SEO erledigen zu lassen",
+  "sub": "Eine Suite passt zu einem Team mit SEO-Fachkraft, und eine Agentur bringt Leute für Linkaufbau und Pressearbeit mit. GetMarketing passt, wenn die SEO-Arbeit selbst jeden Monat erledigt werden soll.",
+  "cols": [
+   "",
+   "GetMarketing",
+   "SEO-Suite",
+   "KI-Schreibtool",
+   "SEO-Agentur"
+  ],
+  "rows": [
+   [
+    "Wer die Arbeit macht",
+    "KI-Agenten, du gibst frei",
+    "Du oder dein Team",
+    "Du, mit Prompts und Nacharbeit",
+    "Das Team der Agentur"
+   ],
+   [
+    "Fixes auf der Website",
+    "Seitentitel, Weiterleitungen und interne Links nach deiner Freigabe",
+    "Listet Fehler, die du behebst",
+    "Meist ohne Zugriff auf deine Website",
+    "Ja, im Rahmen der gebuchten Stunden"
+   ],
+   [
+    "Inhalte nach Suchdaten",
+    "Jede Seite mit echtem Keyword und Suchvolumen",
+    "Keyword-Daten, das Schreiben bleibt bei dir",
+    "Meist nach deinem Prompt",
+    "Meist, je nach Team"
+   ],
+   [
+    "KI-Antworten",
+    "Inhalte aufbereitet für ChatGPT, Perplexity und AI Overviews",
+    "Manche Suiten messen Nennungen",
+    "Hängt von deinem Prompt ab",
+    "Manche Agenturen bieten es an"
+   ],
+   [
+    "Dein Zeitaufwand",
+    "Ein festes Zeitfenster pro Woche für Freigaben",
+    "Stunden pro Woche für die Umsetzung",
+    "Stunden für Prompts, Prüfung und Hochladen",
+    "Briefings, Termine und Korrekturschleifen"
+   ],
+   [
+    "Kosten im Monat",
+    "249 € im Monat pro Domain",
+    "Lizenz plus deine Stunden",
+    "Etwa 20 $ für ChatGPT Plus, plus deine Stunden",
+    "Oft 2.000 bis 4.500 €"
+   ]
+  ]
+ },
+ "trend": {
+  "h2": "Warum Anfragen die wichtigste Zahl sind",
+  "text": "Google beantwortet viele Suchen inzwischen mit einer KI-Zusammenfassung, und dann klicken weniger Menschen auf eine Website. Miss SEO deshalb an den Anfragen, die über Google, KI-Suche und LinkedIn kommen. Die Impressionen in der Search Console zeigen dir, ob deine Seiten überhaupt erscheinen, auch wenn niemand klickt.",
+  "items": [
+   {
+    "value": "18 %",
+    "text": "der Google-Suchen in der Studie zeigten eine KI-Zusammenfassung. Grundlage waren Browserdaten von 900 Erwachsenen in den USA aus dem März 2025.",
+    "source": "Pew Research Center, 2025",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+   },
+   {
+    "value": "8 % gegenüber 15 %",
+    "text": "Mit KI-Zusammenfassung klickten die Nutzer in 8 % der Besuche auf ein normales Suchergebnis, ohne Zusammenfassung in 15 %.",
+    "source": "Pew Research Center, 2025",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+   }
+  ]
+ },
+ "cases": {
+  "h2": "SEO-Ergebnisse aus Kundenprojekten mit derselben Methode",
+  "items": [
+   "jewelry-online-shop",
+   "special-machinery",
+   "ai-software-startup"
+  ]
+ },
+ "explainer": {
+  "h2": "Was ein KI-SEO-Tool macht, und was davon bei dir landet",
+  "em": "was davon bei dir landet",
+  "lead": "Ein KI-SEO-Tool nutzt Sprachmodelle und deine Suchdaten für Arbeit, die eine SEO-Fachkraft früher Stunden gekostet hat. Die meisten Produkte decken ein oder zwei Aufgaben ab und geben dir die Ergebnisse als Liste. GetMarketing erledigt den ganzen Ablauf bis zur veröffentlichten Seite.",
+  "items": [
+   {
+    "title": "Daten vor Modell",
+    "text": "Bei SEO mit KI entscheiden die Daten hinter dem Modell über die Qualität. Mit Zugriff auf deine Search Console sieht das Tool verlorene Rankings und Suchen knapp vor Seite eins."
+   },
+   {
+    "title": "GEO und AEO",
+    "text": "KI-SEO umfasst auch KI-Antworten. Seiten so aufzubereiten, dass ChatGPT, Perplexity und Google AI Overviews sie zitieren, heißt GEO oder AEO: klare Antworten mit konkreten Fakten."
+   },
+   {
+    "title": "Vom Befund zur fertigen Seite",
+    "text": "Analyse, Prioritäten, Fixes, neue Seiten und ein Bericht über Anfragen. Was davon automatisch laufen kann, erklärt der Ratgeber [SEO automatisieren](/seo-automatisieren/)."
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "Welches KI-SEO-Tool ist das beste?",
+   "a": "Das beste ist das Tool, dessen Ergebnisse auch auf deiner Website ankommen. Ranglisten von KI-Modellen ändern sich alle paar Monate. Bewerte ein Tool deshalb nach den Suchdaten, mit denen es arbeitet, und danach, wer seine Befunde umsetzt. Eine Suite passt zu einem Team mit SEO-Fachkraft. Fehlt die Zeit für die Umsetzung, wähl ein KI-SEO-Tool, das die Arbeit gleich mit erledigt."
+  },
+  {
+   "q": "Was kostet SEO im Monat?",
+   "a": "Eine SEO-Agentur kostet als Retainer oft 2.000 bis 4.500 € im Monat. Eine Suite kostet die Lizenz plus die Stunden, die dein Team für die Umsetzung braucht. GetMarketing kostet 249 € im Monat pro Domain oder 2.490 € im Jahr mit zwei Gratismonaten. Das Onboarding ist enthalten, und du kannst monatlich kündigen. Mehr unter [Preise](/de/preise/)."
+  },
+  {
+   "q": "Gibt es eine kostenlose Version?",
+   "a": "Die Website-Analyse ist kostenlos und unverbindlich. Sie prüft deine Sichtbarkeit mit echten Google-Suchdaten, sortiert deine größten Lecks danach, wie viele Anfragen sie kosten, und schlägt die Seiten vor, die du zuerst schreiben solltest. Du kannst danach aufhören und die Punkte selbst oder mit deinem Entwickler umsetzen."
+  },
+  {
+   "q": "Bestraft Google KI-Texte?",
+   "a": "Google hat im Februar 2023 im Search Central Blog erklärt, dass es auf die Qualität von Inhalten achtet, unabhängig davon, wie sie entstanden sind. Ein angemessener Einsatz von KI ist demnach mit den Richtlinien vereinbar. Inhalte, die vor allem Rankings manipulieren sollen, gelten als Spam. Mehr dazu im Artikel [Bestraft Google KI-Content?](/bestraft-google-ki-content/)"
+  },
+  {
+   "q": "Wie nennt man KI-SEO?",
+   "a": "Für die Optimierung auf KI-Antworten haben sich zwei Begriffe durchgesetzt: GEO, Generative Engine Optimization, und AEO, Answer Engine Optimization. Gemeint ist, Seiten so aufzubereiten, dass ChatGPT, Perplexity und die Google AI Overviews sie finden und zitieren. GetMarketing plant das mit ein. Ein [Softwareprojekt](/de/referenzen/ki-software-startup/) mit derselben Methode wurde in Googles AI Overview genannt."
+  },
+  {
+   "q": "Funktioniert es mit meinem CMS?",
+   "a": "GetMarketing veröffentlicht direkt in WordPress, Shopify, Webflow, TYPO3, Wix und selbst gehostete Websites. Für jedes andere CMS bekommst du jede Seite als HTML oder Markdown zum Einfügen. Theme-Code und Ladezeit kommen als Briefing für deinen Entwickler, oder [Enterprise](/de/enterprise/) übernimmt das für dich."
+  },
+  {
+   "q": "Wie schnell sehe ich Ergebnisse?",
+   "a": "Die Analyse und die ersten Fixes kommen sofort. Rankings und Anfragen über neue Seiten brauchen meist drei bis sechs Monate. Notiere vor dem Start deine monatlichen Anfragen und die Impressionen in der Search Console und vergleiche nach drei und nach sechs Monaten. Wie ein Projekt Platz 1 für sein wichtigstes Produktkeyword erreicht hat, zeigt die Referenz [Sondermaschinenbau](/de/referenzen/sondermaschinen/)."
+  }
+ ]
+}

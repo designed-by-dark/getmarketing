@@ -131,9 +131,20 @@ def trend_html(t):
             f'<div class="lx-trend-stats">{stats}</div></div></div></section>')
 
 
+BOLT = '<span class="q-num"><span class="bolt-badge"><svg viewBox="0 0 100 150" aria-hidden="true"><path d="M62 0 8 86h36L30 150 92 58H56z"/></svg></span></span>'
+
+
 def explainer_html(e):
-    paras = "".join(f"<p>{txt(p)}</p>" for p in e["paras"])
-    return f'<section class="lp-sec lx-expl"><div class="wrap"><div class="lx-expl-card reveal"><h2>{esc(e["h2"])}</h2>{paras}</div></div></section>'
+    """Homepage quality-section layout: heading with a green phrase and a short lead, three rows with bolt icons."""
+    if "items" not in e:
+        paras = "".join(f"<p>{txt(p)}</p>" for p in e["paras"])
+        return f'<section class="lp-sec lx-expl"><div class="wrap"><div class="lx-expl-card reveal"><h2>{esc(e["h2"])}</h2>{paras}</div></div></section>'
+    h2 = esc(e["h2"])
+    if e.get("em") and esc(e["em"]) in h2:
+        h2 = h2.replace(esc(e["em"]), f'<em>{esc(e["em"])}</em>', 1)
+    rows = "".join(f'<div class="quality-card">{BOLT}<h3>{esc(x["title"])}</h3><p>{txt(x["text"])}</p></div>' for x in e["items"])
+    return (f'<section class="quality-section lx-expl2"><div class="wrap"><div class="quality-head reveal em-ink"><h2>{h2}</h2>'
+            f'<p class="body">{txt(e["lead"])}</p></div><div class="quality-grid reveal">{rows}</div></div></section>')
 
 
 def faq_html(faq, lang, short):
@@ -180,7 +191,7 @@ def build(slug, d):
 <link rel="stylesheet" href="/home-hero.css?v=17" />
 <link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/landing.css?v=4" />
-<link rel="stylesheet" href="/lx.css?v=7" />
+<link rel="stylesheet" href="/lx.css?v=8" />
 {ld_html}
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>

@@ -1,0 +1,257 @@
+{
+ "keyword": "AI SEO tool",
+ "title": "AI SEO Tool That Fixes, Writes and Publishes | GetMarketing",
+ "description": "An AI SEO tool that audits your site from Search Console data, fixes issues, writes pages from real search demand and publishes them once you approve.",
+ "hero": {
+  "eyebrow": "SEO that gets done",
+  "h1": "The AI SEO tool that fixes, writes and publishes",
+  "highlight": "publishes",
+  "sub": "It audits your site from Search Console, GA4 and keyword data, fixes what costs you rankings and writes the pages your buyers search for, prepared for Google and AI answers. Pages go live once you approve them.",
+  "cta": "Check my website for free",
+  "note": "Each step comes from our work on more than 55 client projects.",
+  "shot": "seo"
+ },
+ "features": {
+  "eyebrow": "From audit to report",
+  "h2": "What the AI SEO tool does on your website",
+  "sub": "Five jobs that run every month, each one visible in your dashboard.",
+  "items": [
+   {
+    "tab": "Audit and priorities",
+    "title": "An audit ranked by what costs you most",
+    "text": "The SEO Agent reads your Search Console, GA4 and keyword data and researches competitors and buyer questions. Your biggest leaks come first, ranked by how many enquiries they cost.",
+    "points": [
+     "Rankings lost after a relaunch",
+     "Buying searches only competitors win",
+     "Each finding turned into planned work"
+    ],
+    "shot": "research"
+   },
+   {
+    "tab": "Fixes on your site",
+    "title": "Technical and on-page fixes made for you",
+    "text": "Titles, meta descriptions, headings, redirects after a relaunch, duplicates and internal links get fixed in your CMS once you approve them. Each change shows whether it is live or waiting for you, and you can undo it.",
+    "points": [
+     "Titles, meta descriptions and headings",
+     "301 redirects and internal links",
+     "Every change can be undone"
+    ],
+    "shot": "changes"
+   },
+   {
+    "tab": "Pages from search demand",
+    "title": "New pages built on what buyers search",
+    "text": "The calendar lists each page planned this month. Each one is tied to a real keyword and its monthly searches, with an estimate of the clicks and enquiries it can bring. Pages are written so AI answers can quote them.",
+    "points": [
+     "Each page tied to a real keyword",
+     "Estimate from searches to enquiries",
+     "Prepared for answers in ChatGPT"
+    ],
+    "shot": "calendar"
+   },
+   {
+    "tab": "You approve first",
+    "title": "Every draft waits for your approval",
+    "text": "Drafts reach you after a quality check. You add what only you know, such as prices, delivery times or how you answer a typical objection. Then you approve the draft or ask for changes.",
+    "points": [
+     "Quality check before you see it",
+     "Approve, edit or request changes",
+     "Published to your CMS after your yes"
+    ],
+    "shot": "review"
+   },
+   {
+    "tab": "Enquiries and rankings",
+    "title": "A report on what changed in enquiries",
+    "text": "Analytics shows organic visitors, enquiries, average position and the pages that rank. The monthly report lists what went live, what ranks and which enquiries came in, and you get an alert when visibility drops.",
+    "points": [
+     "Visitors, enquiries and rankings together",
+     "Top pages with their enquiries",
+     "Alert when visibility drops"
+    ],
+    "shot": "analytics"
+   }
+  ]
+ },
+ "fit": {
+  "h2": "Who this AI SEO tool suits",
+  "sub": "It works best for small and mid-sized companies whose buyers research on Google or in AI assistants before they get in touch.",
+  "yes_h": "It fits if",
+  "yes": [
+   "Your current SEO tool shows hundreds of issues and keywords, and nobody has the hours to work through them.",
+   "Your buyers search on Google or ask ChatGPT before they contact a supplier.",
+   "You can set aside a fixed slot each week to approve fixes and drafts."
+  ],
+  "no_h": "It does not fit if",
+  "no": [
+   "You employ an SEO specialist who works through the data every week. A suite licence covers that person's needs.",
+   "Your first problem is theme code or page speed. That work comes as a brief for your developer, or as part of Enterprise.",
+   "You need new enquiries within a few weeks. Rankings and enquiries usually take three to six months."
+  ]
+ },
+ "steps": {
+  "h2": "How to start with an AI SEO tool",
+  "items": [
+   {
+    "title": "Note your starting point",
+    "text": "Write down last month's enquiries and your Search Console impressions. You will compare against them after three and six months."
+   },
+   {
+    "title": "List what stays undone",
+    "text": "Collect the issues your current tools reported that nobody fixed and the pages you meant to write. The list shows how much work your tools leave with you."
+   },
+   {
+    "title": "Get the free analysis",
+    "text": "Enter your website. You get your biggest leaks ranked by the enquiries they cost and a proposal for the pages to write first."
+   }
+  ]
+ },
+ "checklist": {
+  "h2": "Three questions to ask any AI SEO tool before you buy",
+  "sub": "Ask them in every demo, ours included. The answers show how much of the work stays with you.",
+  "items": [
+   {
+    "title": "Does it work from your own search data?",
+    "text": "Advice drawn from general best practice looks the same for every site. Ask whether the tool connects to your Search Console and GA4 and ranks findings by what they cost you. GetMarketing starts from both."
+   },
+   {
+    "title": "Who puts fixes and pages on your site?",
+    "text": "Many tools end with a list or a draft in a separate dashboard. Ask who changes the title, sets up the redirect and uploads the page. GetMarketing publishes to your CMS after you approve."
+   },
+   {
+    "title": "Can you see sample pages and a sample monthly report?",
+    "text": "Check the pages for details that fit one company only, such as prices, processes or local facts. Then check whether the report counts enquiries along with traffic, because AI summaries cut clicks on many searches."
+   }
+  ]
+ },
+ "compare": {
+  "h2": "Four ways to get SEO done",
+  "sub": "A suite suits a team with an SEO specialist, and an agency brings people for link building and PR. GetMarketing fits when you want the SEO work itself done every month.",
+  "cols": [
+   "",
+   "GetMarketing",
+   "SEO suite",
+   "AI writing tool",
+   "SEO agency"
+  ],
+  "rows": [
+   [
+    "Who does the work",
+    "AI agents, you approve",
+    "You or your team",
+    "You, with prompts and editing",
+    "Agency staff"
+   ],
+   [
+    "Fixes on your site",
+    "Titles, redirects and internal links, after you approve",
+    "Lists issues for you to fix",
+    "Usually no access to your site",
+    "Yes, within the hours you buy"
+   ],
+   [
+    "Content based on search data",
+    "Every page tied to a real keyword and its searches",
+    "Keyword data, the writing is up to you",
+    "Mostly from your prompt",
+    "Usually, depending on the team"
+   ],
+   [
+    "AI answers",
+    "Content prepared for ChatGPT, Perplexity and AI Overviews",
+    "Some suites track mentions",
+    "Depends on your prompt",
+    "Some agencies offer it"
+   ],
+   [
+    "Your time",
+    "A weekly slot for approvals",
+    "Hours each week to act on reports",
+    "Hours of prompting, checking and uploading",
+    "Briefings, calls and feedback rounds"
+   ],
+   [
+    "Monthly cost",
+    "€249 per month per domain",
+    "Licence plus your hours",
+    "About $20 for ChatGPT Plus, plus your hours",
+    "Often €2,000 to €4,500"
+   ]
+  ]
+ },
+ "trend": {
+  "h2": "Why enquiries are the number to watch",
+  "text": "Google now answers many searches with an AI summary, and fewer people click through to a website when one appears. Measure SEO by the enquiries that come from Google, AI search and LinkedIn. Search Console impressions show whether your pages appear at all, even when nobody clicks.",
+  "items": [
+   {
+    "value": "18%",
+    "text": "of the Google searches in the study showed an AI summary, in browsing data from 900 US adults in March 2025.",
+    "source": "Pew Research Center, 2025",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+   },
+   {
+    "value": "8% vs 15%",
+    "text": "With an AI summary on the page, people clicked a regular search result in 8% of visits. Without one, they clicked in 15%.",
+    "source": "Pew Research Center, 2025",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+   }
+  ]
+ },
+ "cases": {
+  "h2": "SEO results from client projects built on the same method",
+  "items": [
+   "jewelry-online-shop",
+   "special-machinery",
+   "ai-software-startup"
+  ]
+ },
+ "explainer": {
+  "h2": "What an AI SEO tool does, and what you get from it",
+  "em": "what you get from it",
+  "lead": "An AI SEO tool uses language models and your search data for work that once took an SEO specialist hours. Most products cover one or two tasks and hand you the results as a list. GetMarketing runs the whole loop up to the published page.",
+  "items": [
+   {
+    "title": "Data before model",
+    "text": "For SEO with AI, the data behind the model decides the quality. With access to your Search Console, the tool sees lost rankings and searches just below page one."
+   },
+   {
+    "title": "GEO and AEO",
+    "text": "AI SEO covers AI answers too. Preparing pages so that ChatGPT, Perplexity and Google AI Overviews quote them is called GEO or AEO: clear answers with specific facts."
+   },
+   {
+    "title": "From finding to finished page",
+    "text": "Audit, priorities, fixes, new pages and a report on enquiries. The guide to [automate SEO](/automate-seo/) explains which steps can safely run on a schedule."
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "What is the best AI SEO tool?",
+   "a": "The best one is the tool whose output reaches your site. Rankings of AI models change every few months, so judge a tool by the search data it uses and by who carries out its findings. A suite suits a team with an SEO specialist. If nobody has hours to act on reports, choose an AI SEO tool that also does the work."
+  },
+  {
+   "q": "How much does SEO cost per month?",
+   "a": "An SEO agency retainer often costs €2,000 to €4,500 a month. A suite costs a licence plus the hours your team spends acting on it. GetMarketing costs €249 per month per domain, or €2,490 a year with two months free. Onboarding is included and you can cancel monthly. Details are on the [pricing](/pricing/) page."
+  },
+  {
+   "q": "Is there a free version?",
+   "a": "The website analysis is free and comes with no obligation. It checks your visibility with real Google search data, ranks your biggest leaks by how many enquiries they cost and proposes the pages to write first. You can stop there and fix the issues yourself or with your developer."
+  },
+  {
+   "q": "Does Google penalise AI content?",
+   "a": "Google wrote on its Search Central blog in February 2023: \"Our focus on the quality of content, rather than how content is produced, is a useful guide that has helped us deliver reliable, high quality results to users for years.\" Appropriate use of AI fits the guidelines, and content made mainly to manipulate rankings is spam. More in [does Google penalise AI content](/does-google-penalize-ai-content/)."
+  },
+  {
+   "q": "What is GEO, and can it get me into AI answers?",
+   "a": "GEO stands for generative engine optimisation, also called AEO. It means preparing pages so ChatGPT, Perplexity and Google AI Overviews can find and quote them. GetMarketing prepares content for these answers as part of the plan. A provider who guarantees a mention is guessing. One [software project](/case-studies/ai-software-startup/) was named in Google's AI Overview."
+  },
+  {
+   "q": "Does it work with my CMS?",
+   "a": "GetMarketing publishes directly to WordPress, Shopify, Webflow, TYPO3, Wix and self-hosted websites. For any other CMS you get every page as HTML or Markdown to paste in. Theme code and page speed come as a brief for your developer, or [Enterprise](/enterprise/) handles them for you."
+  },
+  {
+   "q": "How soon will I see results?",
+   "a": "The analysis and the first fixes come right away. Rankings and enquiries from new pages usually take three to six months. Note your monthly enquiries and Search Console impressions before you start and compare them after three and six months. The [special machinery](/case-studies/special-machinery/) case shows how one project reached #1 for its main product keyword."
+  }
+ ]
+}
