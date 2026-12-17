@@ -290,7 +290,7 @@ def build(lang, faq_items, pre):
     tl = "".join(f'<div class="tl-step"><i>{n}</i><h3>{t}</h3><p class="tl-p">{p}</p>{S.ul(li, "")}</div>' for n, t, p, li in c["tl"])
     steps = f'<section class="ent-sec" id="stages"><div class="wrap">{head(c["tl_h"])}<div class="tl reveal">{tl}</div><p class="tl-note">{c["tl_note"]}</p></div></section>'
     cta = (f'<section class="ent-sec"><div class="wrap"><div class="ent-cta reveal"><div><h2>{c["cta_h"]}</h2><p>{c["cta_p"]}</p></div>'
-           f'<a href="#start" class="btn-hero" data-interest="enterprise">{c["btn"]}</a></div></div></section>')
+           f'<a href="https://app.getmarketing.team" class="btn-hero" data-interest="enterprise">{c["btn"]}</a></div></div></section>')
     it = S.split(c["it_h"], S.ul(c["it"]) + f'<p><a href="javascript:window.print()">{c["print_"]}</a></p>', k=c["it_k"], flip=True, sid="it")
     cmp = S.table(c["cmp_h"], c["cmp_head"], c["cmp"], k=c["cmp_k"])
     body = "\n\n".join([ENT_CSS, workflows, quality, proof, steps, cta,
@@ -298,5 +298,5 @@ def build(lang, faq_items, pre):
                         S.faq_section(lang, faq_items, sec_id="enterprise-faq"), "{LEAD}", pre])
     other = "de" if lang == "en" else "en"
     S.page(lang, "enterprise", c["title"], c["desc"], c["h1"], c["sub"],
-           f'<a href="#start" class="btn-hero" data-interest="enterprise">{c["btn"]}</a>',
+           f'<a href="https://app.getmarketing.team" class="btn-hero" data-interest="enterprise">{c["btn"]}</a>',
            c["dare"], body, [S.faq_ld(lang, faq_items)], S.PATHS["enterprise"][other], hero_extra=hero_widgets(c))

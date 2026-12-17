@@ -43,7 +43,7 @@ def hero_h1(h, hl):
 
 
 def form(lang, label):
-    return (f'<form class="hero-url" action="#start" data-lead-prefill><input type="text" name="website" inputmode="url" autocomplete="url" '
+    return (f'<form class="hero-url" action="https://app.getmarketing.team" method="get" data-app-start><input type="text" name="website" inputmode="url" autocomplete="url" '
             f'placeholder="{L[lang]["ph"]}" aria-label="Website"><button type="submit" class="btn-hero">{esc(label)}</button></form>')
 
 
@@ -196,7 +196,7 @@ def build(slug, d):
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>
 <script defer src="/lx.js?v=1"></script>
-<script defer src="/analytics.js?v=2"></script>
+<script defer src="/analytics.js?v=3"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
 <body class="lp lx">

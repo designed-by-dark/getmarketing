@@ -49,7 +49,7 @@ TODAY = datetime.date.today().isoformat()
 BOLT = '<svg viewBox="0 0 100 150" aria-hidden="true"><path d="M62 0 8 86h36L30 150 92 58H56z"/></svg>'
 
 T = {
- "en": dict(home="/", start="/#start", plan="/marketing-plan-generator/", lang_href="/de/", lang_label="DE",
+ "en": dict(home="/", start="https://app.getmarketing.team", plan="/marketing-plan-generator/", lang_href="/de/", lang_label="DE",
             nav=[("/#how-it-works", "How it works"), ("/pricing/", "Pricing"), ("/enterprise/", "Enterprise"), ("/#faq", "FAQ"), ("/partners/", "Partners"), ("/marketing-plan-generator/", "Marketing plan")],
             cta="Try it now", diag="Book a diagnosis", plan_cta="Generate my marketing plan", crumb_home="Home",
             band_h="Your AI marketing team <span>brings the customers.</span>", band_p="You approve. Everything else runs in the background.",
@@ -57,7 +57,7 @@ T = {
             ft_tag="Marketing you no longer have to worry about", ft_desc="A team of AI agents that plans, runs and measures your marketing. Built for small and mid-sized companies across Europe.",
             ft_prod="Product", ft_topics="Topics", ft_contact="Contact", ft_start="Get started",
             legal=[("/legal-notice/", "Legal Notice"), ("/privacy/", "Privacy Policy"), ("/terms-of-service/", "Terms of Service"), ("/data-processing-agreement/", "DPA"), ("/de/", "Deutsch")], city="Berlin, Germany"),
- "de": dict(home="/de/", start="/de/#start", plan="/marketingplan-erstellen/", lang_href="/", lang_label="EN",
+ "de": dict(home="/de/", start="https://app.getmarketing.team", plan="/marketingplan-erstellen/", lang_href="/", lang_label="EN",
             nav=[("/de/#so-funktionierts", "So funktioniert's"), ("/de/preise/", "Preise"), ("/de/enterprise/", "Enterprise"), ("/de/#faq", "FAQ"), ("/de/partners/", "Partner"), ("/marketingplan-erstellen/", "Marketingplan")],
             cta="Jetzt testen", diag="Diagnose anfragen", plan_cta="Marketingplan erstellen", crumb_home="Start",
             band_h="Dein KI-Marketingteam <span>bringt die Kunden.</span>", band_p="Du gibst frei. Alles andere läuft im Hintergrund.",
@@ -189,11 +189,11 @@ LP = {
  "en": dict(facts="Free demo and website analysis", ph="yourcompany.com", btn="Check my website for free",
             dare='Prefer to start on your own? <a href="/marketing-plan-generator/">Generate your marketing plan in seconds&nbsp;→</a>',
             mid_h="Rather have it done for you?", mid_p="Send us your website. You will know what is costing you enquiries, and what to do about it.",
-            mid_btn="Get my free analysis", app="https://app.getmarketing.team", tool_btn="Generate my marketing plan", tool_facts="Free · ready in seconds", tool_dare='Rather have it done for you? <a href="#start">Get a free website analysis&nbsp;→</a>', faq_k="FAQ", how_k="How it works", cmp_k="Comparison", who_k="Who it is for"),
+            mid_btn="Get my free analysis", app="https://app.getmarketing.team", tool_btn="Generate my marketing plan", tool_facts="Free · ready in seconds", tool_dare='Rather have it done for you? <a href="https://app.getmarketing.team">Get a free website analysis&nbsp;→</a>', faq_k="FAQ", how_k="How it works", cmp_k="Comparison", who_k="Who it is for"),
  "de": dict(facts="Kostenlose Demo und Website-Analyse", ph="deinefirma.de", btn="Website kostenlos prüfen",
             dare='Lieber erst selbst loslegen? <a href="/marketingplan-erstellen/">Erstelle deinen Marketingplan in Sekunden&nbsp;→</a>',
             mid_h="Lieber machen lassen?", mid_p="Schick uns deine Website. Dann weißt du, was dich Anfragen kostet, und was dagegen hilft.",
-            mid_btn="Kostenlose Analyse anfordern", app="https://app.getmarketing.team", tool_btn="Marketingplan erstellen", tool_facts="Kostenlos · in Sekunden fertig", tool_dare='Lieber machen lassen? <a href="#start">Kostenlose Website-Analyse anfordern&nbsp;→</a>', faq_k="FAQ", how_k="So läuft es", cmp_k="Vergleich", who_k="Für wen"),
+            mid_btn="Kostenlose Analyse anfordern", app="https://app.getmarketing.team", tool_btn="Marketingplan erstellen", tool_facts="Kostenlos · in Sekunden fertig", tool_dare='Lieber machen lassen? <a href="https://app.getmarketing.team">Kostenlose Website-Analyse anfordern&nbsp;→</a>', faq_k="FAQ", how_k="So läuft es", cmp_k="Vergleich", who_k="Für wen"),
 }
 _HOME = {}
 
@@ -340,7 +340,7 @@ def render_section(h2, blocks, lang, faq, idx):
 
 def mid_cta(lang):
     L = LP[lang]; t = T[lang]
-    return f'<section class="lp-mid"><div class="wrap reveal"><div><h2>{L["mid_h"]}</h2><p>{L["mid_p"]}</p></div><a href="#start" class="btn-hero">{L["mid_btn"]} →</a></div></section>'
+    return f'<section class="lp-mid"><div class="wrap reveal"><div><h2>{L["mid_h"]}</h2><p>{L["mid_p"]}</p></div><a href="https://app.getmarketing.team" class="btn-hero">{L["mid_btn"]} →</a></div></section>'
 
 MKT = {
  "en": dict(tag="Market scan", ex="Example", site="yourcompany.com", region="Germany", scanning="Scanning your market",
@@ -423,7 +423,7 @@ def build_page(p, pages):
     facts = L["facts"]
     H = home_parts(lang)
     tool = p["slug"] in TOOL_PAGES
-    form = f'<form class="hero-url" action="#start" data-lead-prefill><input type="text" name="website" inputmode="url" autocomplete="url" placeholder="{L["ph"]}" aria-label="Website"><button type="submit" class="btn-hero">{esc(btn)}</button></form>'
+    form = f'<form class="hero-url" action="https://app.getmarketing.team" method="get" data-app-start><input type="text" name="website" inputmode="url" autocomplete="url" placeholder="{L["ph"]}" aria-label="Website"><button type="submit" class="btn-hero">{esc(btn)}</button></form>'
     app_btn = f'<a href="{L["app"]}" class="btn-hero lp-app-btn">{esc(L["tool_btn"])} →</a>'
     hero_action = app_btn if tool else form
     dare = L["tool_dare"] if tool else L["dare"]
@@ -459,7 +459,7 @@ def build_page(p, pages):
 <script defer src="/dash-demo.js?v=2"></script>
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>
-<script defer src="/analytics.js?v=2"></script>
+<script defer src="/analytics.js?v=3"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
 <body class="lp">
@@ -632,7 +632,7 @@ def build_blog(p):
 <link rel="stylesheet" href="/blog.css?v=1" />
 {ld_html}
 <script defer src="/site.js?v=6"></script>
-<script defer src="/analytics.js?v=2"></script>
+<script defer src="/analytics.js?v=3"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
 <body class="blog">

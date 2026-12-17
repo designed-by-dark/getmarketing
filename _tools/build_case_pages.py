@@ -96,7 +96,7 @@ def more(case, lang):
 
 def action(lang):
     t = T[lang]
-    return f'<a href="#start" class="btn-hero">{t["btn"]}</a>'
+    return f'<a href="https://app.getmarketing.team" class="btn-hero">{t["btn"]}</a>'
 
 
 def build():

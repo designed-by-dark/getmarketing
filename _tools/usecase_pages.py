@@ -68,7 +68,7 @@ def usecase(key, lang):
     tl_h = "So läuft es ab dem ersten&nbsp;Tag" if lang == "de" else "How it runs from day&nbsp;one"
     steps = f'<section class="ent-sec" id="stages"><div class="wrap">{E.head(tl_h)}<div class="tl reveal">{tl}</div><p class="tl-note">{c["tl_note"]}</p></div></section>'
     cta = (f'<section class="ent-sec"><div class="wrap"><div class="ent-cta reveal"><div><h2>{c["cta_h"]}</h2><p>{c["cta_p"]}</p></div>'
-           f'<a href="#start" class="btn-hero" data-interest="{c["interest"]}">{c["btn"]}</a></div></div></section>')
+           f'<a href="https://app.getmarketing.team" class="btn-hero" data-interest="{c["interest"]}">{c["btn"]}</a></div></div></section>')
     cmp = S.table(c["cmp_h"], c["cmp_head"], c["cmp"], k=c["cmp_k"])
     body = "\n\n".join([E.ENT_CSS, UC_CSS, find, workflows, proof(c, lang), steps, cta, cmp,
                         S.faq_section(lang, c["faq"], sec_id="faq"), topic_links.for_usecase(key, lang), "{LEAD}", interest_script(c["interest"])])

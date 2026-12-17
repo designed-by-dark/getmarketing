@@ -199,7 +199,7 @@ def page(lang, key, title, desc, h1, sub, action, dare, body, ld, alt_lang_url, 
 {EXTRA_CSS}
 <script defer src="/site.js?v=6"></script>
 <script defer src="/home.js?v=10"></script>
-<script defer src="/analytics.js?v=2"></script>
+<script defer src="/analytics.js?v=3"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
 <body class="lp">
@@ -235,7 +235,7 @@ def form(lang, btn, facts=None):
     ph = "yourcompany.com" if lang == "en" else "deinefirma.de"
     lbl = "Your website" if lang == "en" else "Deine Website"
     facts = facts or ("Free, with real search data for your&nbsp;website" if lang == "en" else "Kostenlos, mit echten Suchdaten zu deiner&nbsp;Website")
-    return (f'<form class="hero-url" action="#start" data-lead-prefill><input type="text" name="website" inputmode="url" autocomplete="url" placeholder="{ph}" aria-label="{lbl}">'
+    return (f'<form class="hero-url" action="https://app.getmarketing.team" method="get" data-app-start><input type="text" name="website" inputmode="url" autocomplete="url" placeholder="{ph}" aria-label="{lbl}">'
             f'<button type="submit" class="btn-hero">{btn}</button></form><p class="hero-facts">{facts}</p>')
 
 
@@ -420,7 +420,7 @@ def support(lang):
              "Questions about GetMarketing? Write to us on WhatsApp or by email, and a person answers. Plus answers to common questions about changes, billing and cancelling.",
              '<span class="hl">Support</span>',
              "Questions about GetMarketing, a page, your plan or an invoice? Message us on WhatsApp or by email. It comes straight to&nbsp;Darya.",
-             action, 'Not a customer yet? <a href="#start">Get your free website analysis&nbsp;→</a>',
+             action, 'Not a customer yet? <a href="https://app.getmarketing.team">Get your free website analysis&nbsp;→</a>',
              body, [faq_ld(lang, faq_items)], PATHS["support"]["de"])
     else:
         items = [("WhatsApp", "Kurze&nbsp;Fragen", "Der schnellste Weg für kurze Fragen, Screenshots und alles, was sich in ein paar Zeilen beantworten&nbsp;lässt.", wa),
@@ -442,7 +442,7 @@ def support(lang):
              "Fragen zu GetMarketing? Schreib uns per WhatsApp oder E-Mail, ein Mensch antwortet. Dazu Antworten auf häufige Fragen zu Änderungen, Rechnungen und Kündigung.",
              '<span class="hl">Support</span>',
              "Fragen zu GetMarketing, einer Seite, deinem Tarif oder einer Rechnung? Schreib uns per WhatsApp oder E-Mail. Die Nachricht geht direkt an&nbsp;Darya.",
-             action, 'Noch kein Kunde? <a href="#start">Kostenlose Website-Analyse holen&nbsp;→</a>',
+             action, 'Noch kein Kunde? <a href="https://app.getmarketing.team">Kostenlose Website-Analyse holen&nbsp;→</a>',
              body, [faq_ld(lang, faq_items)], PATHS["support"]["en"])
 
 

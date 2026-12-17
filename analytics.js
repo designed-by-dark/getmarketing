@@ -141,6 +141,22 @@
     }
   }
 
+  function wireAppForms() {
+    var forms = document.querySelectorAll('form[action*="app.getmarketing.team"]');
+    for (var i = 0; i < forms.length; i++) {
+      forms[i].addEventListener('submit', function (ev) {
+        if (!window.amplitude) return;
+        var btn = ev.currentTarget.querySelector('button');
+        window.amplitude.track('Signup Started', {
+          cta_text: btn ? (btn.textContent || '').trim().slice(0, 80) : 'website form',
+          cta_href: ev.currentTarget.getAttribute('action'),
+          page_path: location.pathname
+        });
+        if (typeof window.amplitude.flush === 'function') window.amplitude.flush();
+      });
+    }
+  }
+
   function wireAskAiLinks() {
     var links = document.querySelectorAll('a[href*="chatgpt.com"]');
     for (var i = 0; i < links.length; i++) {
@@ -165,6 +181,7 @@
     loadAmplitude();   // trackLandingPageView() runs after Amplitude finishes init
     loadLeadfeeder();
     wireSignupLinks();
+    wireAppForms();
     wireAskAiLinks();
   }
 

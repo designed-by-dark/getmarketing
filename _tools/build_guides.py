@@ -84,7 +84,7 @@ def build():
                   {"@type": "ListItem", "position": i + 1, "name": n, "url": SITE + u} for i, (u, n) in enumerate(items)]}}
         plan = "/marketing-plan-generator/" if lang == "en" else "/marketingplan-erstellen/"
         S.page(lang, "guides", t["title"], t["desc"], t["h1"], t["sub"],
-               f'<a href="#start" class="btn-hero">{t["btn"]}</a>', f'<a href="{plan}">{t["dare"]}</a>',
+               f'<a href="https://app.getmarketing.team" class="btn-hero">{t["btn"]}</a>', f'<a href="{plan}">{t["dare"]}</a>',
                "\n\n".join(secs),
                ['<script type="application/ld+json">\n' + json.dumps(ld, ensure_ascii=False, indent=1) + "\n</script>"],
                HUB[other])
