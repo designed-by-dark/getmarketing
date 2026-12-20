@@ -28,8 +28,8 @@ IMG = {
     "/press/creatives-takeover-ep05.jpg": ("/press/creatives-takeover-ep05.webp", 1280, 720),
     "/case-studies/img/lovelaice.png": ("/case-studies/img/lovelaice.webp", 680, 119),
 }
-for slug, (w, h) in {"special-machinery": (730, 500), "b2b-software": (970, 314), "first-aid-school": (980, 316),
-                     "agency-lead-generation": (1000, 316), "jewelry-online-shop": (934, 496), "cooking-school": (516, 454),
+for slug, (w, h) in {"special-machinery": (730, 500), "b2b-software": (970, 314), "course-provider": (980, 316),
+                     "jewelry-online-shop": (934, 496), "cooking-school": (516, 454),
                      "investment-school": (516, 454)}.items():
     IMG[f"/case-studies/img/{slug}.jpg"] = (f"/case-studies/img/{slug}.webp", w, h)
 ALT_DARYA = {"en": "Darya Kablash, founder of GetMarketing", "de": "Darya Kablash, Gründerin von GetMarketing"}
