@@ -61,7 +61,7 @@ CSS = """<style>
 
 SHOTS = {  # slug: (width, height, source tool)
  "special-machinery": (730, 500, "SISTRIX"), "b2b-software": (970, 314, "Google Search Console"),
- "first-aid-school": (980, 316, "Google Search Console"), "agency-lead-generation": (1000, 316, "Google Search Console"),
+ "course-provider": (980, 316, "Google Search Console"),
  "jewelry-online-shop": (934, 496, "Semrush"), "cooking-school": (516, 454, "Google Search Console"),
  "investment-school": (516, 454, "Google Search Console")}
 SHOT_CAP = {"en": "Screenshot from {tool}, client details removed.", "de": "Screenshot aus {tool}, Kundendaten entfernt."}

@@ -18,8 +18,8 @@ CASE_BASE = {"en": "/case-studies/", "de": "/de/referenzen/"}
 TOPIC = {
  "ai-cmo": (["virtual-cmo", "ai-marketing-agency", "done-for-you-marketing", "marketing-plan-generator"], "b2b", "special-machinery"),
  "virtual-cmo": (["ai-cmo", "done-for-you-marketing", "ai-marketing-agency", "marketing-for-small-businesses"], "startups", "b2b-software"),
- "ai-marketing-manager": (["ai-cmo", "ai-marketing-automation", "ai-in-marketing", "marketing-for-small-businesses"], "b2b", "first-aid-school"),
- "ai-marketing-agency": (["done-for-you-marketing", "ai-cmo", "virtual-cmo", "b2b-lead-generation"], "agencies", "agency-lead-generation"),
+ "ai-marketing-manager": (["ai-cmo", "ai-marketing-automation", "ai-in-marketing", "marketing-for-small-businesses"], "b2b", "course-provider"),
+ "ai-marketing-agency": (["done-for-you-marketing", "ai-cmo", "virtual-cmo", "b2b-lead-generation"], "agencies", "ai-software-startup"),
  "done-for-you-marketing": (["ai-marketing-agency", "virtual-cmo", "marketing-for-small-businesses", "ai-marketing-manager"], "ecommerce", "cooking-school"),
  "ai-in-marketing": (["ai-marketing-automation", "ai-blog-writing", "ai-seo-tool", "does-google-penalize-ai-content"], "startups", "ai-software-startup"),
  "ai-marketing-automation": (["marketing-automation", "automate-seo", "ai-marketing-manager", "ai-in-marketing"], "ecommerce", "jewelry-online-shop"),
@@ -28,10 +28,10 @@ TOPIC = {
  "automate-seo": (["ai-seo-tool", "ai-marketing-automation", "ai-blog-writing", "does-google-penalize-ai-content"], "ecommerce", "special-machinery"),
  "ai-blog-writing": (["does-google-penalize-ai-content", "automate-seo", "ai-seo-tool", "ai-in-marketing"], "startups", "investment-school"),
  "marketing-for-saas": (["b2b-lead-generation-strategies", "marketing-automation", "ai-cmo", "b2b-linkedin-lead-generation"], "startups", "ai-software-startup"),
- "marketing-for-small-businesses": (["done-for-you-marketing", "ai-marketing-manager", "virtual-cmo", "marketing-plan-generator"], "b2b", "first-aid-school"),
+ "marketing-for-small-businesses": (["done-for-you-marketing", "ai-marketing-manager", "virtual-cmo", "marketing-plan-generator"], "b2b", "course-provider"),
  "b2b-lead-generation": (["b2b-lead-generation-strategies", "b2b-linkedin-lead-generation", "marketing-automation", "ai-marketing-agency"], "b2b", "special-machinery"),
  "b2b-lead-generation-strategies": (["b2b-lead-generation", "b2b-linkedin-lead-generation", "marketing-for-saas", "ai-cmo"], "b2b", "b2b-software"),
- "b2b-linkedin-lead-generation": (["b2b-lead-generation", "b2b-lead-generation-strategies", "ai-marketing-agency", "marketing-for-saas"], "agencies", "agency-lead-generation"),
+ "b2b-linkedin-lead-generation": (["b2b-lead-generation", "b2b-lead-generation-strategies", "ai-marketing-agency", "marketing-for-saas"], "agencies", "ai-software-startup"),
  "does-google-penalize-ai-content": (["ai-blog-writing", "automate-seo", "ai-seo-tool", "ai-in-marketing"], "ecommerce", "jewelry-online-shop"),
 }
 # use case key -> topics (EN slugs)
@@ -47,8 +47,7 @@ CASE = {
  "special-machinery": ["b2b-lead-generation", "ai-cmo", "automate-seo"],
  "b2b-software": ["marketing-for-saas", "b2b-lead-generation-strategies", "marketing-automation"],
  "ai-software-startup": ["marketing-for-saas", "ai-in-marketing", "virtual-cmo"],
- "agency-lead-generation": ["ai-marketing-agency", "b2b-linkedin-lead-generation", "done-for-you-marketing"],
- "first-aid-school": ["marketing-for-small-businesses", "ai-marketing-manager", "done-for-you-marketing"],
+ "course-provider": ["marketing-for-small-businesses", "ai-marketing-manager", "done-for-you-marketing"],
  "cooking-school": ["marketing-for-small-businesses", "done-for-you-marketing", "ai-blog-writing"],
  "investment-school": ["ai-blog-writing", "ai-marketing-manager", "ai-in-marketing"],
 }
