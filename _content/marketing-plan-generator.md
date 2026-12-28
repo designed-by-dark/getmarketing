@@ -32,7 +32,7 @@ A plan only helps if someone carries it out. That is usually where marketing sta
 - a visibility diagnosis of your website with Search Console data
 - technical fixes before new content (redirects, titles, duplicates)
 - pages and guides, published only after your approval
-- LinkedIn drafts for management, which you post yourself
+- LinkedIn drafts for management, published after your approval
 - alerts when visibility drops, and a monthly report on enquiries
 
 ## What makes a good marketing plan?

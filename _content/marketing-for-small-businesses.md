@@ -62,7 +62,7 @@ GetMarketing is built for small businesses without a marketing team:
 - **Visibility check** of your website with real search data: where are you found, where not, and what is costing you visibility?
 - **Technical fixes,** for example redirects, titles and duplicates
 - **New pages and guides** for your customers' searches, published after your approval
-- **Content for AI answers** and LinkedIn drafts that you post yourself
+- **Content for AI answers** and LinkedIn posts, published after your approval
 - **A monthly report:** what went live, what ranks, which enquiries came in
 
 It costs €249 per month per domain and you can cancel monthly. Your content stays online. If you'd rather have a dedicated contact, Enterprise gives you a boutique agency on the same system.

@@ -26,7 +26,7 @@ Use one rule of thumb. Outsource work that follows a method and can be checked a
 | Drafting pages and guides | Yes | Review | You supply the facts and check them |
 | Offer, pricing and positioning | | Yes | These decisions shape all other work |
 | Customer conversations and sales | | Yes | Trust is built by your own people |
-| LinkedIn posts | Drafts | Posting | Posts carry your name and your voice |
+| LinkedIn posts | Yes | Approval | Posts carry your name and your voice |
 | Monthly reporting | Yes | Reading it | You need to see what the work brings |
 
 If you need someone to set the direction itself, that is a leadership role. The page on the [virtual CMO](/virtual-cmo/) compares the options for that layer.

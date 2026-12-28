@@ -32,7 +32,7 @@ Ein Plan hilft nur, wenn ihn jemand umsetzt. Genau daran scheitert Marketing in 
 - Sichtbarkeits-Diagnose deiner Website mit Daten aus der Search Console
 - Technische Fixes vor neuem Content: Weiterleitungen, Titles, Dubletten
 - Seiten und Ratgeber, erst nach deiner Freigabe veröffentlicht
-- LinkedIn-Entwürfe für die Geschäftsführung, die du selbst postest
+- LinkedIn-Entwürfe für die Geschäftsführung, veröffentlicht nach deiner Freigabe
 - Alarm bei Sichtbarkeitsverlust und ein Monatsbericht mit den Anfragen
 
 ## Was macht einen guten Marketingplan aus?

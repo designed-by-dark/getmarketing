@@ -43,7 +43,7 @@ Each of these workflows used to need someone to remember it. With agents they ru
 
 **3. Rejected work stays offline.** A rejected draft or fix does not go live. A short reason, such as "we never quote delivery times", helps the next draft fit better.
 
-**4. Approved work goes live.** Pages and guides are published to your shop or CMS. LinkedIn drafts stay drafts, because you post them yourself.
+**4. Approved work goes live.** Pages and guides are published to your shop or CMS. LinkedIn posts are published through your connected account at the planned time.
 
 **5. The result is measured.** Monitoring tracks each published page, and the monthly report shows what it brought.
 
@@ -59,7 +59,7 @@ Without automation, a drop like this often goes unnoticed until someone asks why
 
 ## What stays with you
 
-Some decisions should never run on autopilot. Prices, offers and discounts stay with you. So do statements about your company, legal claims and anything you would not want quoted back to you. You also keep posting on LinkedIn yourself, because a personal profile only works with a real person behind it.
+Some decisions should never run on autopilot. Prices, offers and discounts stay with you. So do statements about your company, legal claims and anything you would not want quoted back to you. You also approve every LinkedIn post yourself, because a personal profile only works with a real person behind it.
 
 This split is also why automating marketing with AI is affordable for a small company. You spend minutes a week on approvals. The agents spend the hours on analysis, drafting and checking. If you want to see how the same idea works for SEO alone, read the page on how to [automate SEO](/automate-seo/).
 
@@ -76,7 +76,7 @@ Anything that sets prices, makes offers or makes legal or company statements. Th
 The draft is not published, and nothing on your site changes. A short note on why you rejected it helps the next drafts match what you want.
 
 **Do AI agents publish directly to my CMS or shop?**
-Only after your approval. Approved pages and guides are published to your shop or CMS. LinkedIn drafts are never posted for you.
+Only after your approval. Approved pages and guides are published to your shop or CMS. Approved LinkedIn posts go out through your connected account.
 
 **Can AI marketing automation connect to my email tool or CRM?**
 The standard plan focuses on visibility: Google, AI answers and LinkedIn. Email flows, CRM workflows and custom automation are handled by the Enterprise team, which works on the same system.

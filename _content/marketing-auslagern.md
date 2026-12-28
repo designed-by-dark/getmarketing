@@ -26,7 +26,7 @@ Eine einfache Faustregel hilft. Gib Arbeit ab, die einer Methode folgt und sich 
 | Seiten und Ratgeber entwerfen | Ja | Prüfen | Du lieferst die Fakten und kontrollierst sie |
 | Angebot, Preise und Positionierung | | Ja | Diese Entscheidungen prägen alles andere |
 | Kundengespräche und Vertrieb | | Ja | Vertrauen entsteht über deine Leute |
-| LinkedIn-Beiträge | Entwürfe | Posten | Beiträge tragen deinen Namen |
+| LinkedIn-Beiträge | Ja | Freigabe | Beiträge tragen deinen Namen |
 | Monatsbericht | Ja | Lesen | Du musst sehen, was die Arbeit bringt |
 
 Brauchst du jemanden, der die Richtung selbst vorgibt, geht es um eine Führungsrolle. Die Seite zum [virtuellen CMO](/virtueller-cmo/) vergleicht die Modelle für diese Ebene.
@@ -49,7 +49,7 @@ Eine saubere Übergabe dauert ein paar Wochen und erspart dir später monatelang
 
 Angenommen, ein Maschinenbauer mit 40 Mitarbeitenden wird im Netz fast nur über seinen Firmennamen gefunden. Die Marketingabteilung bestand bisher aus einer Teilzeitkraft, die in Rente geht. Die Geschäftsführung will die Marketingabteilung auslagern, aber das Fachwissen der Ingenieure soll in die Texte einfließen.
 
-Die Aufteilung sieht so aus. Der Dienstleister übernimmt das Monitoring, die technischen Fixes, neue Seiten zu Suchanfragen mit Kaufabsicht und den Monatsbericht. Die Geschäftsführung entscheidet über Schwerpunkte und gibt jede Seite frei. Ein Ingenieur prüft die technischen Angaben in jedem Entwurf. LinkedIn-Entwürfe gehen an den Vertriebsleiter, der sie selbst postet.
+Die Aufteilung sieht so aus. Der Dienstleister übernimmt das Monitoring, die technischen Fixes, neue Seiten zu Suchanfragen mit Kaufabsicht und den Monatsbericht. Die Geschäftsführung entscheidet über Schwerpunkte und gibt jede Seite frei. Ein Ingenieur prüft die technischen Angaben in jedem Entwurf. LinkedIn-Entwürfe gehen an den Vertriebsleiter, der sie freigibt.
 
 Damit bleibt das Wissen im Haus, und die wiederkehrende Arbeit liegt draußen. Wie die Methode in diesem Umfeld wirkt, zeigt die [Referenz Sondermaschinenbau](/de/referenzen/sondermaschinen/) mit +96 % Sichtbarkeit und Platz 1 für das wichtigste Produkt-Keyword. Mehr zum Vorgehen im Mittelstand findest du in der Lösung für den [B2B-Mittelstand](/de/loesungen/b2b-mittelstand/).
 

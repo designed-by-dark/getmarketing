@@ -1,5 +1,5 @@
 TITLE: LinkedIn-Leadgenerierung im B2B: der Leitfaden
-DESCRIPTION: So gewinnst du B2B-Leads über LinkedIn: Profil, Content, Ansprache, Lead Gen Forms, Messung und typische Fehler, ohne automatisch zu posten.
+DESCRIPTION: So gewinnst du B2B-Leads über LinkedIn: Profil, Content, Ansprache, Lead Gen Forms, Messung und typische Fehler, ohne Spam-Bots.
 
 # LinkedIn-Leadgenerierung im B2B: LinkedIn als Pipeline-Motor
 
@@ -45,7 +45,7 @@ Ein paar Fehler kosten still und leise Ergebnisse. Der häufigste ist, schon in 
 
 All das konsequent umzusetzen, ist ein Vollzeitjob, und genau Beständigkeit belohnt LinkedIn. KI hilft beim aufwendigen Teil: Themen finden, Beiträge in deiner Stimme entwerfen und dein vorhandenes Fachwissen in einen stetigen Rhythmus bringen.
 
-Vorsicht bei vollständiger Automatisierung. Automatisches Posten, Auto-Kommentare und Massen-Vernetzungstools riskieren geringere Reichweite und Kontosperren, und Käufer erkennen KI-klingende Nachrichten schnell. Das sicherere Modell: Die KI entwirft, ein Mensch postet.
+Vorsicht bei vollständiger Automatisierung. Ungeprüfte KI-Beiträge, Auto-Kommentare und Massen-Vernetzungstools riskieren geringere Reichweite und Kontosperren, und Käufer erkennen KI-klingende Nachrichten schnell. Das sicherere Modell: Die KI entwirft, ein Mensch gibt frei.
 
 ## LinkedIn-Entwürfe mit GetMarketing, verbunden mit der Suche
 
@@ -53,7 +53,7 @@ GetMarketing behandelt LinkedIn als einen Teil davon, gefunden zu werden, zusamm
 
 - **Entwürfe für Gründer und Geschäftsführung** in deiner Stimme, aufgebaut auf deinen Onboarding-Antworten und Unterlagen
 - **Themen aus echter Nachfrage:** was deine Käufer suchen und fragen, keine generische Thought Leadership
-- **Du postest selbst.** Es gibt kein automatisches Posten und damit kein Bot-Risiko.
+- **Du gibst jeden Beitrag frei.** Freigegebene Beiträge erscheinen zum geplanten Termin über dein verbundenes LinkedIn-Konto.
 - **Dieselben Themen werden zu Seiten auf deiner Website,** sodass ein Stück Fachwissen auf LinkedIn, bei Google und in KI-Antworten wirkt
 - **Ein Monatsbericht** darüber, was live ging und welche Anfragen kamen
 

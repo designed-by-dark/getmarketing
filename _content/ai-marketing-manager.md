@@ -35,7 +35,7 @@ GetMarketing works through this list every week and brings you the results to ap
 - **Page updates.** Pages that lose positions get refreshed titles, current facts and better internal links.
 - **Technical fixes.** Redirects after a relaunch, category pages that replace indexed filter URLs, titles, duplicates and internal links.
 - **AI answers.** Content is structured so that ChatGPT, Perplexity and Google AI Overviews can cite it.
-- **LinkedIn drafts.** Posts for you or your management that you publish yourself.
+- **LinkedIn drafts.** Posts for you or your management, published after you approve them.
 - **Monthly report.** What went live, what ranks and which enquiries came in.
 
 What stays with you is the approval round and the knowledge only you have, such as a new product, a price change or a customer story you are allowed to tell.
@@ -48,7 +48,7 @@ What stays with you is the approval round and the knowledge only you have, such 
 
 **3. Wednesday: update.** The slipping guide gets a refreshed title, a section with current figures from your materials and links from two related pages. The draft waits for your approval.
 
-**4. Thursday: LinkedIn.** Two LinkedIn drafts on the same topic are ready for the managing director, written from your onboarding answers. You post them when it suits you.
+**4. Thursday: LinkedIn.** Two LinkedIn drafts on the same topic are ready for the managing director, written from your onboarding answers. Once approved, they are published at the planned time.
 
 **5. Friday: approve.** You go through the queue, approve the update, edit one LinkedIn draft and reject a topic that does not fit your offer. Approved pages go live in your CMS the same day.
 
@@ -82,7 +82,7 @@ You spend the time of one approval round: reading drafts, editing where needed a
 Yes, that is the main use. It works from your website data and onboarding answers, so there is no team to brief and no tool to learn.
 
 **Are my LinkedIn posts published automatically?**
-No. GetMarketing prepares drafts in your voice and you post them yourself. That keeps your account safe from the reach and ban problems automated posting can cause.
+Only after your approval. GetMarketing prepares drafts in your voice. You approve or edit them, and they are published at the planned time through the account you connected.
 
 **What happens if a page loses rankings in the middle of the week?**
 You get an alert with the likely cause, and an update for that page goes into the next approval round.

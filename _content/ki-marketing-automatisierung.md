@@ -43,7 +43,7 @@ Früher musste jemand an jede dieser Aufgaben denken. Mit KI-Agenten fürs Marke
 
 **3. Abgelehntes bleibt offline.** Ein abgelehnter Entwurf geht nicht live. Eine kurze Begründung wie „wir nennen keine Lieferzeiten" hilft, damit der nächste Entwurf besser passt.
 
-**4. Freigegebenes geht live.** Seiten und Ratgeber werden in deinem Shop oder CMS veröffentlicht. LinkedIn-Entwürfe bleiben Entwürfe, denn posten tust du selbst.
+**4. Freigegebenes geht live.** Seiten und Ratgeber werden in deinem Shop oder CMS veröffentlicht. LinkedIn-Posts erscheinen zum geplanten Termin über dein verbundenes Konto.
 
 **5. Die Wirkung wird gemessen.** Das Monitoring verfolgt jede neue Seite, und der Monatsbericht zeigt, was sie gebracht hat.
 
@@ -59,7 +59,7 @@ Deine Arbeit daran liegt bei einer Viertelstunde. Recherche, Entwurf, Struktur u
 
 ## Was bei dir bleibt
 
-Manche Entscheidungen gehören nie in einen Automaten. Preise, Angebote und Rabatte entscheidest du. Dasselbe gilt für Aussagen über dein Unternehmen, rechtliche Angaben und alles, was du nicht zitiert sehen willst. Auf LinkedIn postest du ebenfalls selbst, weil ein persönliches Profil nur mit einem echten Menschen dahinter funktioniert.
+Manche Entscheidungen gehören nie in einen Automaten. Preise, Angebote und Rabatte entscheidest du. Dasselbe gilt für Aussagen über dein Unternehmen, rechtliche Angaben und alles, was du nicht zitiert sehen willst. Auch jeden LinkedIn-Post gibst du selbst frei, weil ein persönliches Profil nur mit einem echten Menschen dahinter funktioniert.
 
 Diese Aufteilung macht KI-Marketing-Automatisierung auch für kleine Firmen bezahlbar. Du verbringst pro Woche wenige Minuten mit Freigaben, die Agenten die Stunden mit Analyse, Entwürfen und Prüfung. Wie das nur für die Suchmaschinenoptimierung aussieht, beschreibt die Seite [SEO automatisieren](/seo-automatisieren/). Einen Überblick, für welche Aufgaben sich KI generell eignet, bietet die Seite zu [KI im Marketing](/marketing-ki/).
 
@@ -76,7 +76,7 @@ Alles, was Preise festlegt, Angebote macht oder rechtliche Aussagen trifft. Das 
 Der Entwurf wird nicht veröffentlicht, und an deiner Website ändert sich nichts. Eine kurze Notiz zum Grund hilft, dass die nächsten Entwürfe besser passen.
 
 **Veröffentlichen die Agenten direkt in meinem Shop oder CMS?**
-Erst nach deiner Freigabe. Freigegebene Seiten und Ratgeber landen in deinem Shop oder CMS. LinkedIn-Beiträge postest du immer selbst.
+Erst nach deiner Freigabe. Freigegebene Seiten und Ratgeber landen in deinem Shop oder CMS. Freigegebene LinkedIn-Beiträge erscheinen über dein verbundenes Konto.
 
 **Lässt sich das mit meinem E-Mail-Tool oder CRM verbinden?**
 Das Standardpaket konzentriert sich auf Sichtbarkeit bei Google, in KI-Antworten und auf LinkedIn. E-Mail-Strecken, CRM-Workflows und individuelle Automatisierung setzt das Enterprise-Team auf demselben System um.

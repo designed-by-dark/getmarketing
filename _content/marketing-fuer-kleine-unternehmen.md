@@ -62,7 +62,7 @@ GetMarketing ist für kleine Unternehmen ohne Marketingteam gebaut:
 - **Sichtbarkeits-Check** deiner Website mit echten Suchdaten: Wo wirst du gefunden, wo nicht, und was kostet dich Sichtbarkeit?
 - **Technische Fixes,** zum Beispiel Weiterleitungen, Titles und Dubletten
 - **Neue Seiten und Ratgeber** für die Suchanfragen deiner Kunden, nach deiner Freigabe veröffentlicht
-- **Inhalte für KI-Antworten** und LinkedIn-Entwürfe, die du selbst postest
+- **Inhalte für KI-Antworten** und LinkedIn-Posts, veröffentlicht nach deiner Freigabe
 - **Ein Monatsbericht:** was live ging, was rankt, welche Anfragen kamen
 
 Das kostet 249 € im Monat pro Domain und ist monatlich kündbar. Deine Inhalte bleiben online. Wer lieber eine feste Ansprechperson möchte, bekommt bei Enterprise eine Boutique-Agentur auf demselben System.

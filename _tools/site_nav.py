@@ -16,7 +16,7 @@ from usecase_content import ORDER, SLUG, BASE, MENU
 from guides_data import HUB, HUB_LABEL, CLUSTERS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-NAV_JS_VERSION = 4
+NAV_JS_VERSION = 5
 SKIP = {"angebot", "intern", ".git", "_tools", "_content"}
 
 L = {

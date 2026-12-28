@@ -110,7 +110,7 @@ GetMarketing focuses on the part of lead generation that compounds: inbound thro
 - **Diagnosis:** how much traffic comes only from your brand name, where you lost visibility and on which buying searches your competitors win
 - **Fixes:** the technical problems that stop good pages from ranking
 - **Pages that capture demand:** industry, use-case and comparison pages plus guides, published after your approval
-- **LinkedIn drafts** for leadership that you post yourself
+- **LinkedIn drafts** for leadership, published after your approval
 - **A monthly report** with enquiries, not just traffic
 
 It costs €249 per month per domain and you can cancel monthly. Need outbound, email nurturing or a dedicated contact? Our Enterprise team works like a boutique agency on the same system.

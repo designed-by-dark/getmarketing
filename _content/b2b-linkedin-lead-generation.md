@@ -1,5 +1,5 @@
 TITLE: LinkedIn Lead Generation for B2B: Complete Guide
-DESCRIPTION: How to generate B2B leads on LinkedIn: profile, content, outreach, Lead Gen Forms, measurement and common mistakes, without automated posting.
+DESCRIPTION: How to generate B2B leads on LinkedIn: profile, content, outreach, Lead Gen Forms, measurement and common mistakes, without spam bots.
 
 # B2B LinkedIn lead generation: turn LinkedIn into a pipeline
 
@@ -45,7 +45,7 @@ A few mistakes quietly kill results. Pitching in the first message, before you b
 
 Doing all of this consistently is a full-time job, and consistency is what LinkedIn rewards. AI helps with the slow part: finding topics, drafting posts in your voice and turning your existing expertise into a steady rhythm.
 
-Be careful with full automation. Automated posting, auto-comments and bulk connection tools risk reduced reach and account restrictions, and buyers notice AI-sounding messages quickly. The safer model: AI drafts, a human posts.
+Be careful with full automation. Unreviewed AI posts, auto-comments and bulk connection tools risk reduced reach and account restrictions, and buyers notice AI-sounding messages quickly. The safer model: AI drafts, a human approves.
 
 ## LinkedIn drafts with GetMarketing, connected to search
 
@@ -53,7 +53,7 @@ GetMarketing treats LinkedIn as one part of being found, together with Google an
 
 - **Drafts for founders and management** in your voice, built from your onboarding answers and materials
 - **Topics from real demand:** what your buyers search for and ask, not generic thought leadership
-- **You post them yourself.** There is no automated posting, so no bot risk.
+- **You approve every post.** Approved posts are published through your connected LinkedIn account at the planned time.
 - **The same topics become pages on your website,** so one piece of expertise works on LinkedIn, Google and in AI answers
 - **A monthly report** on what went live and which enquiries came in
 

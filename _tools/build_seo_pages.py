@@ -456,7 +456,7 @@ def build_page(p, pages):
 <link rel="stylesheet" href="/landing.css?v=4" />
 {ld_html}
 <script defer src="/content-calendar.js?v=9"></script>
-<script defer src="/dash-demo.js?v=2"></script>
+<script defer src="/dash-demo.js?v=3"></script>
 <script defer src="/site.js?v=8"></script>
 <script defer src="/home.js?v=11"></script>
 <script defer src="/analytics.js?v=4"></script>

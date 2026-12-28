@@ -83,11 +83,11 @@
     },
     {
       id: 'review', name: t('Content Review', 'Content-Prüfung'),
-      lead: t('You write nothing yourself, you only approve. Every draft first passes automatic checks for facts, brand and SEO. Then you read it and approve it with one click. Pages go live in your CMS, LinkedIn posts you copy and post yourself.',
-              'Du schreibst nichts selbst, du gibst nur frei. Jeder Entwurf läuft zuerst durch automatische Prüfungen für Fakten, Marke und SEO. Dann liest du ihn und gibst ihn mit einem Klick frei. Seiten gehen in deinem CMS live, LinkedIn-Posts kopierst und postest du selbst.'),
+      lead: t('You write nothing yourself, you only approve. Every draft first passes automatic checks for facts, brand and SEO. Then you read it and approve it with one click. Pages go live in your CMS, LinkedIn posts go out through your connected account.',
+              'Du schreibst nichts selbst, du gibst nur frei. Jeder Entwurf läuft zuerst durch automatische Prüfungen für Fakten, Marke und SEO. Dann liest du ihn und gibst ihn mit einem Klick frei. Seiten gehen in deinem CMS live, LinkedIn-Posts gehen über dein verbundenes Konto raus.'),
       pts: [t('Try it: approve the drafts on the left', 'Probier es aus: Gib die Entwürfe frei'),
             t('Ask for changes in plain words, the system revises and learns from it', 'Änderungen in normalen Worten, das System überarbeitet und lernt daraus'),
-            t('Nothing is posted on LinkedIn automatically', 'Auf LinkedIn wird nichts automatisch gepostet')],
+            t('Nothing is posted on LinkedIn without your approval', 'Auf LinkedIn wird nichts ohne deine Freigabe gepostet')],
       html: function () {
         var R = [
           ['blog', t('CNC milling: process and costs', 'CNC-Fräsen: Verfahren und Kosten'), t('What drives the price of a milled part, how long a batch takes and when turning is the better choice. With a cost table for typical materials.', 'Was den Preis eines Frästeils bestimmt, wie lange eine Serie dauert und wann Drehen die bessere Wahl ist. Mit Kostentabelle für typische Werkstoffe.'), t('Tue 09:00', 'Di 09:00')],
@@ -265,7 +265,7 @@
       var card = a.closest('.dv-rv');
       card.classList.add('done');
       var when = a.getAttribute('data-when');
-      card.querySelector('.dv-rv-a').innerHTML = '<span class="dv-done">✓ ' + (when ? t('Approved · goes live ', 'Freigegeben · geht live ') + when : t('Approved · ready to copy and post', 'Freigegeben · bereit zum Kopieren und Posten')) + '</span>';
+      card.querySelector('.dv-rv-a').innerHTML = '<span class="dv-done">✓ ' + (when ? t('Approved · goes live ', 'Freigegeben · geht live ') + when : t('Approved · scheduled for LinkedIn', 'Freigegeben · für LinkedIn eingeplant')) + '</span>';
       card.querySelector('.dv-rv-note').hidden = true;
       pending = Math.max(0, pending - 1);
       setCount();

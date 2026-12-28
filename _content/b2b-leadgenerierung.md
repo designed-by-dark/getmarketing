@@ -110,7 +110,7 @@ GetMarketing konzentriert sich auf den Teil der Leadgenerierung, der sich aufbau
 - **Diagnose:** wie viel Traffic nur über deinen Markennamen kommt, wo du Sichtbarkeit verloren hast und bei welchen Kaufsuchen deine Wettbewerber gewinnen
 - **Fixes:** die technischen Probleme, die gute Seiten am Ranken hindern
 - **Seiten, die Nachfrage abholen:** Branchen-, Anwendungs- und Vergleichsseiten sowie Ratgeber, nach deiner Freigabe veröffentlicht
-- **LinkedIn-Entwürfe** für die Geschäftsführung, die du selbst postest
+- **LinkedIn-Entwürfe** für die Geschäftsführung, veröffentlicht nach deiner Freigabe
 - **Ein Monatsbericht** mit Anfragen, nicht nur mit Traffic
 
 Das kostet 249 € im Monat pro Domain und ist monatlich kündbar. Du brauchst Outbound, E-Mail-Nurturing oder eine feste Ansprechperson? Unser Enterprise-Team arbeitet wie eine Boutique-Agentur auf demselben System.

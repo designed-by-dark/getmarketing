@@ -35,7 +35,7 @@ GetMarketing arbeitet diese Liste jede Woche ab und legt dir die Ergebnisse zur 
 - **Seitenpflege.** Seiten, die Positionen verlieren, bekommen neue Titles, aktuelle Fakten und bessere interne Links.
 - **Technische Fixes.** Weiterleitungen nach einem Relaunch, Kategorieseiten für indexierte Filter-URLs, Titles, Dubletten und interne Links.
 - **KI-Antworten.** Inhalte werden so aufgebaut, dass ChatGPT, Perplexity und die KI-Übersicht von Google sie zitieren können.
-- **LinkedIn-Entwürfe.** Beiträge für dich oder die Geschäftsführung, die du selbst postest.
+- **LinkedIn-Entwürfe.** Beiträge für dich oder die Geschäftsführung, veröffentlicht nach deiner Freigabe.
 - **Monatsbericht.** Was live ging, was rankt und welche Anfragen kamen.
 
 Bei dir bleiben die Freigaberunde und das Wissen, das nur du hast, etwa ein neues Produkt, eine Preisänderung oder eine Kundengeschichte, die du erzählen darfst.
@@ -48,7 +48,7 @@ Bei dir bleiben die Freigaberunde und das Wissen, das nur du hast, etwa ein neue
 
 **3. Mittwoch: pflegen.** Der Ratgeber bekommt den Link von der Kategorieseite zurück, einen aktualisierten Title und einen Abschnitt zu den neuen Produkten. Der Entwurf wartet auf deine Freigabe.
 
-**4. Donnerstag: LinkedIn.** Zwei LinkedIn-Entwürfe zum selben Thema liegen für die Geschäftsführung bereit, geschrieben aus deinen Onboarding-Antworten. Du postest sie, wann es dir passt.
+**4. Donnerstag: LinkedIn.** Zwei LinkedIn-Entwürfe zum selben Thema liegen für die Geschäftsführung bereit, geschrieben aus deinen Onboarding-Antworten. Nach der Freigabe erscheinen sie zum geplanten Termin.
 
 **5. Freitag: freigeben.** Du gehst die Warteschlange durch, gibst die Aktualisierung frei, änderst einen LinkedIn-Entwurf und lehnst ein Thema ab, das nicht zu deinem Angebot passt. Freigegebene Seiten gehen noch am selben Tag in deinem CMS live.
 
@@ -82,7 +82,7 @@ So viel wie eine Freigaberunde: Entwürfe lesen, bei Bedarf ändern und ablehnen
 Ja, das ist der Hauptfall. Er arbeitet mit deinen Website-Daten und deinen Onboarding-Antworten. Du musst also kein Team briefen und kein Tool lernen.
 
 **Werden meine LinkedIn-Beiträge automatisch veröffentlicht?**
-Nein. GetMarketing bereitet Entwürfe in deiner Stimme vor, und du postest sie selbst. So bleibt dein Konto frei von den Reichweiten- und Sperrproblemen, die automatisches Posten verursachen kann.
+Erst nach deiner Freigabe. GetMarketing bereitet Entwürfe in deiner Stimme vor. Du gibst sie frei oder änderst sie, und sie erscheinen zum geplanten Termin über das Konto, das du verbunden hast.
 
 **Was passiert, wenn eine Seite mitten in der Woche Rankings verliert?**
 Du bekommst einen Alarm mit der wahrscheinlichen Ursache, und eine Aktualisierung dieser Seite kommt in die nächste Freigaberunde.

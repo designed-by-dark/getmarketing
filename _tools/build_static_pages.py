@@ -85,14 +85,13 @@ PRICE_CSS = """<style>
   .px-ent .px-ent-foot .btn-hero { text-decoration: none; }
   @media (max-width: 900px) { .px-ent { grid-template-columns: 1fr; } }
   /* scope: what stays out, as equal tiles without check marks */
-  .px-scope { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+  .px-scope { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
   .px-scope > div { display: flex; flex-direction: column; gap: 8px; background: #fff; border-radius: 20px; padding: 24px 22px; box-shadow: var(--card-shadow); }
   .px-scope small { align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8A8F8B;
                     border: 1px solid #DADCD7; border-radius: 6px; padding: 3px 8px; }
   .px-scope b { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; color: var(--black); margin-top: 6px; }
   .px-scope p { font-size: 15px; line-height: 1.6; color: #4A504C; text-wrap: pretty; }
-  @media (max-width: 1000px) { .px-scope { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 560px) { .px-scope { grid-template-columns: 1fr; } }
+  @media (max-width: 800px) { .px-scope { grid-template-columns: 1fr; } }
   /* price ladder: three equal tiles, from the most expensive option to ours */
   .px-ladder { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .px-ladder > div { display: flex; flex-direction: column; gap: 6px; background: #fff; border-radius: 22px; padding: 28px 26px; box-shadow: var(--card-shadow); }
@@ -279,7 +278,7 @@ def pricing(lang):
                 "<strong>A plan of actions</strong>: technical fixes, new pages and posts, each with the searches it can bring and a priority",
                 "<strong>Technical fixes</strong> through your CMS: redirects, category pages, titles, meta descriptions, duplicates",
                 "<strong>New pages and guides</strong>, written for you and published in your shop or CMS after you approve them",
-                "<strong>Content for AI answers</strong> (GEO) and LinkedIn drafts for your management",
+                "<strong>Content for AI answers</strong> (GEO) and LinkedIn posts for your management, scheduled and published after you approve them",
                 "<strong>An alert</strong> as soon as your visibility drops, and a <strong>monthly report</strong>: what went live, what ranks, which enquiries came in",
                 "<strong>Your part:</strong> approve. You write nothing yourself"]), k="Software"),
             ent_band("Enterprise", "Or we build it for&nbsp;you",
@@ -293,8 +292,7 @@ def pricing(lang):
                 "Not included", [
                 ("Video", "No client has asked for it, and a video stops working long before a page that&nbsp;ranks."),
                 ("Paid ads", "Ads need your budget and account access. With Enterprise they are an&nbsp;add-on."),
-                ("Theme code", "You get a ready brief for your developer, or we do it with&nbsp;Enterprise."),
-                ("Posting for you", "You copy each LinkedIn post and publish it yourself, so there is no bot&nbsp;risk.")]),
+                ("Theme code", "You get a ready brief for your developer, or we do it with&nbsp;Enterprise.")]),
             ladder("Context", "What €249 a month&nbsp;replaces", "Three ways to get the same work done, from the most expensive to&nbsp;ours.", [
                 ("Agency", "€2,000–7,000<br>a month", "Often juniors do the work, and it is hard to trace what it&nbsp;brought."),
                 ("Enterprise", "from €750<br>a month", "Built for your company, with a named person who owns the&nbsp;result."),
@@ -322,7 +320,7 @@ def pricing(lang):
                 "<strong>Ein Maßnahmenplan</strong>: technische Fixes, neue Seiten und Beiträge, jeweils mit den Suchen, die sie bringen können, und einer Priorität",
                 "<strong>Technische Fixes</strong> über dein CMS: Weiterleitungen, Kategorieseiten, Titles, Meta-Beschreibungen, Dubletten",
                 "<strong>Neue Seiten und Ratgeber</strong>, für dich geschrieben und nach deiner Freigabe in deinem Shop oder CMS veröffentlicht",
-                "<strong>Inhalte für KI-Antworten</strong> (GEO) und LinkedIn-Entwürfe für die Geschäftsführung",
+                "<strong>Inhalte für KI-Antworten</strong> (GEO) und LinkedIn-Posts für die Geschäftsführung, nach deiner Freigabe geplant und veröffentlicht",
                 "<strong>Ein Alarm</strong>, sobald deine Sichtbarkeit sinkt, und ein <strong>Monatsbericht</strong>: was live ging, was rankt, welche Anfragen kamen",
                 "<strong>Dein Teil:</strong> freigeben. Du schreibst nichts selbst"]), k="Software"),
             ent_band("Enterprise", "Oder wir bauen es für&nbsp;euch",
@@ -336,8 +334,7 @@ def pricing(lang):
                 "Nicht enthalten", [
                 ("Video", "Kein Kunde hat danach gefragt, und ein Video wirkt viel kürzer als eine Seite, die&nbsp;rankt."),
                 ("Werbung", "Werbung braucht dein Budget und Zugriff auf deine Konten. Bei Enterprise gibt es sie als&nbsp;Add-on."),
-                ("Theme-Code", "Du bekommst eine fertige Anleitung für deinen Entwickler, oder wir setzen es bei Enterprise&nbsp;um."),
-                ("Posten für dich", "Du kopierst jeden LinkedIn-Post und veröffentlichst ihn selbst, so gibt es kein&nbsp;Bot-Risiko.")]),
+                ("Theme-Code", "Du bekommst eine fertige Anleitung für deinen Entwickler, oder wir setzen es bei Enterprise&nbsp;um.")]),
             ladder("Einordnung", "Was 249 € im Monat&nbsp;ersetzen", "Drei Wege, dieselbe Arbeit erledigt zu bekommen, vom teuersten bis zu&nbsp;unserem.", [
                 ("Agentur", "2.000–7.000&nbsp;€<br>im Monat", "Oft machen Junioren die Arbeit, und was sie gebracht hat, ist schwer&nbsp;nachzuvollziehen."),
                 ("Enterprise", "ab 750&nbsp;€<br>im Monat", "Gebaut für euer Unternehmen, mit einer festen Person, die für das Ergebnis&nbsp;geradesteht."),
