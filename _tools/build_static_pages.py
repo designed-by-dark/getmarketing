@@ -40,9 +40,9 @@ def ul(items, cls="lp-checks"):
     return f'<ul class="{cls}">' + "".join(f"<li>{i}</li>" for i in items) + "</ul>"
 
 
-def split(h2, body, k="", flip=False, sid=""):
+def split(h2, body, k="", flip=False, sid="", lead=""):
     return (f'<section class="lp-sec lp-split{" lp-flip" if flip else ""}"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}><div class="wrap lp-split-grid">'
-            f'<div class="lp-split-head reveal">{f"<span class={chr(34)}lp-k{chr(34)}>{k}</span>" if k else ""}<h2>{h2}</h2></div>'
+            f'<div class="lp-split-head reveal">{f"<span class={chr(34)}lp-k{chr(34)}>{k}</span>" if k else ""}<h2>{h2}</h2>{f"<p class={chr(34)}px-lead{chr(34)}>{lead}</p>" if lead else ""}</div>'
             f'<div class="lp-split-body reveal">{body}</div></div></section>')
 
 
@@ -84,14 +84,7 @@ PRICE_CSS = """<style>
   .px-ent .px-ent-foot p { font-size: 15px; color: rgba(255,255,255,.7); margin: 0; }
   .px-ent .px-ent-foot .btn-hero { text-decoration: none; }
   @media (max-width: 900px) { .px-ent { grid-template-columns: 1fr; } }
-  /* scope: what stays out, as equal tiles without check marks */
-  .px-scope { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
-  .px-scope > div { display: flex; flex-direction: column; gap: 8px; background: #fff; border-radius: 20px; padding: 24px 22px; box-shadow: var(--card-shadow); }
-  .px-scope small { align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8A8F8B;
-                    border: 1px solid #DADCD7; border-radius: 6px; padding: 3px 8px; }
-  .px-scope b { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; color: var(--black); margin-top: 6px; }
-  .px-scope p { font-size: 15px; line-height: 1.6; color: #4A504C; text-wrap: pretty; }
-  @media (max-width: 800px) { .px-scope { grid-template-columns: 1fr; } }
+  .px-lead { margin-top: 18px; max-width: 38ch; font-size: 17px; line-height: 1.6; color: #4A504C; text-wrap: pretty; }
   /* price ladder: three equal tiles, from the most expensive option to ours */
   .px-ladder { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .px-ladder > div { display: flex; flex-direction: column; gap: 6px; background: #fff; border-radius: 22px; padding: 28px 26px; box-shadow: var(--card-shadow); }
@@ -111,12 +104,6 @@ def ent_band(k, h2, p, points, foot, btn, href):
     li = "".join(f"<li><b>{t}</b>{d}</li>" for t, d in points)
     return (f'<section class="lp-sec"><div class="wrap"><div class="px-ent reveal"><div><span class="lp-k">{k}</span><h2>{h2}</h2><p>{p}</p></div>'
             f'<ul>{li}</ul><div class="px-ent-foot"><p>{foot}</p><a class="btn-hero" href="{href}">{btn}&nbsp;→</a></div></div></div></section>')
-
-
-def scope(k, h2, sub, label, items):
-    tiles = "".join(f"<div><small>{label}</small><b>{t}</b><p>{d}</p></div>" for t, d in items)
-    return (f'<section class="lp-sec"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">{k}</span><h2>{h2}</h2>'
-            f'<p class="sec-sub">{sub}</p></div><div class="px-scope reveal">{tiles}</div></div></section>')
 
 
 def ladder(k, h2, sub, items, note):
@@ -280,19 +267,14 @@ def pricing(lang):
                 "<strong>New pages and guides</strong>, written for you and published in your shop or CMS after you approve them",
                 "<strong>Content for AI answers</strong> (GEO) and LinkedIn posts for your management, scheduled and published after you approve them",
                 "<strong>An alert</strong> as soon as your visibility drops, and a <strong>monthly report</strong>: what went live, what ranks, which enquiries came in",
-                "<strong>Your part:</strong> approve. You write nothing yourself"]), k="Software"),
+                "<strong>Your part:</strong> approve. You write nothing yourself"]), k="Software",
+                lead="The work that brings enquiries comes first. In our projects, most of them came through Google, AI answers and LinkedIn, so your plan focuses&nbsp;there."),
             ent_band("Enterprise", "Or we build it for&nbsp;you",
                 "Enterprise is marketing built for your company. We look at how you work and set up the marketing automation around your own processes, from content to ads. A named person runs it and owns the&nbsp;result.",
                 [("Built around how you work", "Your approvals, your tools, your brands and&nbsp;markets."),
                  ("Technical work included", "Theme code, page speed and robots.txt, plus Google Ads and Shopping as an&nbsp;add-on."),
                  ("A person on every text", "Your contact checks each text before it reaches&nbsp;you.")],
                 "Starts with a free diagnosis. Sprint from €990, then from €750 a month per&nbsp;domain.", "Get an offer", "/enterprise/"),
-            scope("Focus", "What we leave out on&nbsp;purpose",
-                "GetMarketing covers Google, AI answers and LinkedIn. In our projects these channels brought most of the enquiries, the Pareto principle in practice: about 20% of the possible channels for about 80% of the result. The rest stays out, so you have fewer decisions to&nbsp;make.",
-                "Not included", [
-                ("Video", "No client has asked for it, and a video stops working long before a page that&nbsp;ranks."),
-                ("Paid ads", "Ads need your budget and account access. With Enterprise they are an&nbsp;add-on."),
-                ("Theme code", "You get a ready brief for your developer, or we do it with&nbsp;Enterprise.")]),
             ladder("Context", "What €249 a month&nbsp;replaces", "Three ways to get the same work done, from the most expensive to&nbsp;ours.", [
                 ("Agency", "€2,000–7,000<br>a month", "Often juniors do the work, and it is hard to trace what it&nbsp;brought."),
                 ("Enterprise", "from €750<br>a month", "Built for your company, with a named person who owns the&nbsp;result."),
@@ -322,19 +304,14 @@ def pricing(lang):
                 "<strong>Neue Seiten und Ratgeber</strong>, für dich geschrieben und nach deiner Freigabe in deinem Shop oder CMS veröffentlicht",
                 "<strong>Inhalte für KI-Antworten</strong> (GEO) und LinkedIn-Posts für die Geschäftsführung, nach deiner Freigabe geplant und veröffentlicht",
                 "<strong>Ein Alarm</strong>, sobald deine Sichtbarkeit sinkt, und ein <strong>Monatsbericht</strong>: was live ging, was rankt, welche Anfragen kamen",
-                "<strong>Dein Teil:</strong> freigeben. Du schreibst nichts selbst"]), k="Software"),
+                "<strong>Dein Teil:</strong> freigeben. Du schreibst nichts selbst"]), k="Software",
+                lead="Zuerst kommt, was Anfragen bringt. In unseren Projekten kamen die meisten über Google, KI-Antworten und LinkedIn, deshalb liegt der Fokus in deinem Plan genau&nbsp;dort."),
             ent_band("Enterprise", "Oder wir bauen es für&nbsp;euch",
                 "Enterprise ist Marketing, gebaut für euer Unternehmen. Wir schauen uns an, wie ihr arbeitet, und richten die Marketing-Automatisierung um eure eigenen Abläufe ein, vom Content bis zur Werbung. Eine feste Person betreut alles und ist für das Ergebnis&nbsp;verantwortlich.",
                 [("Gebaut um eure Abläufe", "Eure Freigaben, eure Tools, eure Marken und&nbsp;Märkte."),
                  ("Technik inklusive", "Theme-Code, Ladezeit und robots.txt, dazu Google Ads und Shopping als&nbsp;Add-on."),
                  ("Ein Mensch prüft jeden Text", "Eure Ansprechperson prüft jeden Text, bevor er bei euch&nbsp;ankommt.")],
                 "Beginnt mit einer kostenlosen Diagnose. Sprint ab 990 €, danach ab 750 € im Monat pro&nbsp;Domain.", "Angebot anfordern", "/de/enterprise/"),
-            scope("Fokus", "Was wir bewusst weglassen",
-                "GetMarketing deckt Google, KI-Antworten und LinkedIn ab. In unseren Projekten kamen über diese Kanäle die meisten Anfragen, das Pareto-Prinzip in der Praxis: rund 20 % der möglichen Kanäle für rund 80 % des Ergebnisses. Der Rest bleibt draußen, damit du weniger entscheiden&nbsp;musst.",
-                "Nicht enthalten", [
-                ("Video", "Kein Kunde hat danach gefragt, und ein Video wirkt viel kürzer als eine Seite, die&nbsp;rankt."),
-                ("Werbung", "Werbung braucht dein Budget und Zugriff auf deine Konten. Bei Enterprise gibt es sie als&nbsp;Add-on."),
-                ("Theme-Code", "Du bekommst eine fertige Anleitung für deinen Entwickler, oder wir setzen es bei Enterprise&nbsp;um.")]),
             ladder("Einordnung", "Was 249 € im Monat&nbsp;ersetzen", "Drei Wege, dieselbe Arbeit erledigt zu bekommen, vom teuersten bis zu&nbsp;unserem.", [
                 ("Agentur", "2.000–7.000&nbsp;€<br>im Monat", "Oft machen Junioren die Arbeit, und was sie gebracht hat, ist schwer&nbsp;nachzuvollziehen."),
                 ("Enterprise", "ab 750&nbsp;€<br>im Monat", "Gebaut für euer Unternehmen, mit einer festen Person, die für das Ergebnis&nbsp;geradesteht."),
