@@ -525,8 +525,11 @@ li, summary, .ft-col a, .sp-rel-grid b { text-wrap: balance; }
 .lead-section .lf-field input:hover, .lead-section .lf-field select:hover { border-color: #C9CCC7; }
 .lead-section .lf-field input:focus, .lead-section .lf-field select:focus { outline: none; background: #fff; border-color: var(--forest); box-shadow: 0 0 0 4px rgba(27,67,50,.12); }
 .lead-section .lf-field.full input { font-size: 17px; padding: 16px; }
-.lead-section .lf-submit { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 22px; padding: 17px 22px; border-radius: 14px; background: var(--lime); color: var(--lime-ink); font-weight: 700; font-size: 17px; box-shadow: 0 16px 34px -16px rgba(120,170,40,.8); transition: transform .15s, background .15s; }
+.lead-section .lf-submit { box-sizing: border-box; text-decoration: none; text-align: center; display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 22px; padding: 17px 22px; border-radius: 14px; background: var(--lime); color: var(--lime-ink); font-weight: 700; font-size: 17px; box-shadow: 0 16px 34px -16px rgba(120,170,40,.8); transition: transform .15s, background .15s; }
 .lead-section .lf-submit:hover { background: #D4F77A; transform: translateY(-1px); }
+.lead-steps { list-style: none; counter-reset: step; padding: 0; margin: 0; display: grid; gap: 14px; }
+.lead-steps li { counter-increment: step; display: flex; align-items: center; gap: 12px; font-size: 16px; line-height: 1.45; color: #3B403D; }
+.lead-steps li::before { content: counter(step); flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: #EEF3EA; color: var(--forest); font-size: 14px; font-weight: 700; }
 .lf-trust { list-style: none; padding: 0; margin: 14px 0 0; display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: #4B524E; }
 .lf-trust li { position: relative; padding-left: 18px; }
 .lf-trust li::before { content: "✓"; position: absolute; left: 0; color: var(--forest); font-weight: 700; }

@@ -69,19 +69,6 @@
     }
   }
 
-  /* ---- Hero: website field fills the lead form and jumps to it ---- */
-  document.querySelectorAll('form[data-lead-prefill]').forEach(function (f) {
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var v = f.querySelector('input[name="website"]').value.trim();
-      var lead = document.getElementById('lead-form');
-      var target = document.getElementById('start');
-      if (lead && v) { var w = lead.querySelector('input[name="website"]'); if (w) w.value = v; }
-      if (target) target.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
-      if (lead) { var next = lead.querySelector(v ? 'input[name="name"]' : 'input[name="website"]'); if (next) setTimeout(function () { next.focus({ preventScroll: true }); }, still ? 0 : 600); }
-    });
-  });
-
   /* ---- Cycle ring: dot, trailing arc and active step share one clock ---- */
   var dot = document.getElementById('cyDot'), arc = document.getElementById('cyArc');
   if (dot && !still) {

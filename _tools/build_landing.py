@@ -193,8 +193,8 @@ def build(slug, d):
 <link rel="stylesheet" href="/landing.css?v=4" />
 <link rel="stylesheet" href="/lx.css?v=8" />
 {ld_html}
-<script defer src="/site.js?v=6"></script>
-<script defer src="/home.js?v=10"></script>
+<script defer src="/site.js?v=7"></script>
+<script defer src="/home.js?v=11"></script>
 <script defer src="/lx.js?v=1"></script>
 <script defer src="/analytics.js?v=2"></script>
 <script defer src="/nav-menu.js?v=3"></script>
