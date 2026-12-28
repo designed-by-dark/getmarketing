@@ -192,7 +192,6 @@ META = {
 LEAD_H2 = {
  # EN
  "/pricing/": ("See what €249 a month would fix", "on your website."),
- "/enterprise/": ("Show us your marketing, and we show you", "what to automate."),
  "/support/": ("Not a customer yet? Find out what your website", "is missing."),
  "/partners/": ("Check what your own website", "could bring in."),
  "/press/": ("Curious how it works? Test it", "on your own site."),
@@ -230,7 +229,6 @@ LEAD_H2 = {
  "/virtual-cmo/": ("Get a virtual CMO's first look at", "your website."),
  # DE
  "/de/preise/": ("Sieh, was 249 € im Monat auf deiner Website", "beheben würden."),
- "/de/enterprise/": ("Zeig uns dein Marketing, wir zeigen dir,", "was sich automatisieren lässt."),
  "/de/support/": ("Noch kein Kunde? Finde heraus, was deiner Website", "fehlt."),
  "/de/partners/": ("Prüf, was deine eigene Website", "bringen könnte."),
  "/de/presse/": ("Neugierig, wie es funktioniert? Teste es", "mit deiner Website."),

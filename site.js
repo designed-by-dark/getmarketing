@@ -1,6 +1,4 @@
-/* Shared on every page: scroll reveal and the lead form.
-   Lead form: set LEAD_ENDPOINT to a webhook URL (e.g. n8n) to submit in the background;
-   while it is empty, the form opens a prefilled email to darya@getmarketing.team instead. */
+/* Shared on every page: video player, scroll reveal, reviews strip and the WhatsApp button. */
 /* Click-to-load YouTube player: <div class="player" data-yt="ID" data-title="..."><button class="player-btn">…</button></div>.
    Nothing is requested from YouTube until the visitor clicks play. */
 (function () {
@@ -28,34 +26,36 @@
   } else {
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
   }
+})();
 
-  var LEAD_ENDPOINT = '';
-  var form = document.getElementById('lead-form'); if (!form) return;
-  var T = JSON.parse(form.getAttribute('data-t'));
-  var status = form.querySelector('.lf-status'), btn = form.querySelector('.lf-submit');
-  document.querySelectorAll('[data-interest]').forEach(function (a) {
-    a.addEventListener('click', function () { var s = form.querySelector('select[name=interest]'); if (s) s.value = a.getAttribute('data-interest'); });
-  });
-  function say(msg, cls) { status.textContent = msg; status.className = 'lf-status ' + (cls || ''); }
-  function track() { try { if (window.gtag) window.gtag('event', 'generate_lead', { form: 'free_analysis', page: location.pathname }); } catch (e) {} }
+/* Enterprise enquiry form (built in _tools/enterprise_page.py). The website is static, so sending opens a prefilled
+   email; the same text can go out on WhatsApp if the visitor has no email program. */
+(function () {
+  var form = document.getElementById('enquiry-form'); if (!form) return;
+  var T = JSON.parse(form.getAttribute('data-t')), status = form.querySelector('.lf-status');
+  function say(msg, cls) { status.textContent = msg; status.className = 'lf-status ' + cls; }
+  function track() {
+    var page = location.pathname;
+    try { if (window.gtag) window.gtag('event', 'generate_lead', { form: 'enterprise_enquiry', page: page }); } catch (e) {}
+    try { if (window.amplitude && window.amplitude.track) window.amplitude.track('Enterprise Enquiry Submitted', { page_path: page }); } catch (e) {}
+  }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var d = {}; new FormData(form).forEach(function (v, k) { d[k] = String(v).trim(); });
-    if (d.fax) { say(T.ok, 'ok'); form.reset(); return; }
-    if (!d.website || !d.name || !d.email) { say(T.missing, 'err'); return; }
+    if (!d.company || !d.name || !d.email) { say(T.missing, 'err'); return; }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) { say(T.email, 'err'); return; }
-    delete d.fax; d.lang = document.documentElement.lang; d.page = location.pathname; d.sent_at = new Date().toISOString();
-    function mailFallback() {
-      var body = T.mailIntro + '\n\n' + T.lWebsite + ': ' + d.website + '\n' + T.lName + ': ' + d.name + '\n' + T.lEmail + ': ' + d.email + '\n' + T.lPhone + ': ' + (d.phone || '-') + '\n' + T.lInterest + ': ' + d.interest + '\nPage: ' + d.page;
-      location.href = 'mailto:darya@getmarketing.team?subject=' + encodeURIComponent(T.subject + ' ' + d.website) + '&body=' + encodeURIComponent(body);
-      say(T.mailOpened, 'ok'); track();
-    }
-    if (!LEAD_ENDPOINT) { mailFallback(); return; }
-    btn.disabled = true; say(T.sending);
-    fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); say(T.ok, 'ok'); form.reset(); track(); })
-      .catch(function () { mailFallback(); })
-      .then(function () { btn.disabled = false; });
+    var body = T.intro + '\n\n' + T.company + ': ' + d.company + '\n' + T.name + ': ' + d.name + '\n' + T.mail + ': ' + d.email +
+      (d.phone ? '\n' + T.phone + ': ' + d.phone : '') + (d.message ? '\n\n' + T.message + ':\n' + d.message : '');
+    say(T.opened + ' ', 'ok');
+    var a = document.createElement('a');
+    a.href = 'https://wa.me/491603030242?text=' + encodeURIComponent(body);
+    a.target = '_blank'; a.rel = 'noopener'; a.textContent = T.wa;
+    a.addEventListener('click', function () { /* same enquiry, so no second lead */
+      try { if (window.gtag) window.gtag('event', 'whatsapp_click', { form: 'enterprise_enquiry', page: location.pathname }); } catch (e) {}
+    });
+    status.appendChild(a);
+    track();
+    location.href = 'mailto:darya@getmarketing.team?subject=' + encodeURIComponent(T.subject + ' ' + d.company) + '&body=' + encodeURIComponent(body);
   });
 })();
 

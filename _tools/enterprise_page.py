@@ -2,7 +2,7 @@
 
 Called from build_static_pages.enterprise(lang). Copy lives here, layout CSS in ENT_CSS.
 """
-import re
+import html, json, re
 import build_static_pages as S
 
 ENT_CSS = """<style>
@@ -268,7 +268,61 @@ def reviews(lang):
     return m.group(0) if m else ""
 
 
-def build(lang, faq_items, pre):
+# Enquiry form. This is a real enquiry to Darya, separate from the website analysis in the app. Logic: site.js.
+FORM = {
+ "en": dict(id="enquiry", eyebrow="Enterprise enquiry", h='Show us your marketing, and we show you <em>what to&nbsp;automate.</em>',
+    intro="Tell us briefly what your company needs. We talk for 30 minutes, and after the free diagnosis you get a fixed&nbsp;offer.",
+    gets=["<b>30 minutes</b> about your setup and your&nbsp;goals", "<b>A free diagnosis</b> of what could run on its&nbsp;own", "<b>A fixed offer</b> for your&nbsp;company"],
+    who="<b>Darya Kablash</b>, founder<br>Your enquiry comes straight to&nbsp;me.", head="Send an&nbsp;enquiry",
+    company="Company or website", ph="yourcompany.com", name="Name", email="Email", phone="Phone", opt="(optional)", msg="What takes up most of your team’s time?",
+    btn="Send enquiry", consent='We only use your details to answer your enquiry. More in our <a href="/privacy/">privacy policy</a>.',
+    t=dict(missing="Please fill in company, name and email.", email="Please check your email address.", subject="Enterprise enquiry:", intro="Hi Darya, I have an enquiry about GetMarketing Enterprise.",
+           opened="Your email program opens with your enquiry. Please press send there.", wa="Nothing opened? Send it on WhatsApp", company="Company", name="Name", mail="Email", phone="Phone", message="Message")),
+ "de": dict(id="anfrage", eyebrow="Enterprise-Anfrage", h='Zeig uns dein Marketing, wir zeigen dir, <em>was sich automatisieren&nbsp;lässt.</em>',
+    intro="Schreib uns kurz, was dein Unternehmen braucht. Wir sprechen 30 Minuten, und nach der kostenlosen Diagnose bekommst du ein festes&nbsp;Angebot.",
+    gets=["<b>30 Minuten</b> über euer Setup und eure&nbsp;Ziele", "<b>Eine kostenlose Diagnose</b>, was allein laufen&nbsp;könnte", "<b>Ein festes Angebot</b> für dein&nbsp;Unternehmen"],
+    who="<b>Darya Kablash</b>, Gründerin<br>Deine Anfrage landet direkt bei&nbsp;mir.", head="Anfrage&nbsp;senden",
+    company="Firma oder Website", ph="deinefirma.de", name="Name", email="E-Mail", phone="Telefon", opt="(optional)", msg="Was kostet euer Team am meisten Zeit?",
+    btn="Anfrage senden", consent='Wir nutzen deine Angaben nur, um deine Anfrage zu beantworten. Mehr in der <a href="/de/datenschutz/">Datenschutzerklärung</a>.',
+    t=dict(missing="Bitte Firma, Name und E-Mail ausfüllen.", email="Bitte prüfe deine E-Mail-Adresse.", subject="Enterprise-Anfrage:", intro="Hallo Darya, ich habe eine Anfrage zu GetMarketing Enterprise.",
+           opened="Dein E-Mail-Programm öffnet sich mit deiner Anfrage. Bitte dort auf Senden klicken.", wa="Es öffnet sich nichts? Per WhatsApp senden", company="Firma", name="Name", mail="E-Mail", phone="Telefon", message="Nachricht")),
+}
+
+
+def enquiry(lang):
+    f = FORM[lang]
+    gets = "".join(f"<li>{x}</li>" for x in f["gets"])
+    opt = f'<em>{f["opt"]}</em>'
+    data = html.escape(json.dumps(f["t"], ensure_ascii=False), quote=True)
+    return f'''<section id="{f["id"]}" class="lead-section">
+  <div class="wrap lead-panel">
+    <div class="lead-copy reveal">
+      <span class="eyebrow">{f["eyebrow"]}</span>
+      <h2>{f["h"]}</h2>
+      <p class="intro">{f["intro"]}</p>
+      <ul class="lead-gets">{gets}</ul>
+      <div class="lead-who"><img src="/img/darya-128.webp" alt="Darya Kablash" width="52" height="52" /><p>{f["who"]}</p></div>
+    </div>
+    <div class="lead-form-card">
+      <div class="lf-head"><h3>{f["head"]}</h3></div>
+      <form id="enquiry-form" novalidate data-t="{data}">
+        <div class="lf-grid">
+          <label class="lf-field full"><span>{f["company"]}</span><input type="text" name="company" placeholder="{f["ph"]}" autocomplete="organization" required></label>
+          <label class="lf-field"><span>{f["name"]}</span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="lf-field"><span>{f["email"]}</span><input type="email" name="email" autocomplete="email" required></label>
+          <label class="lf-field full"><span>{f["phone"]} {opt}</span><input type="tel" name="phone" autocomplete="tel"></label>
+          <label class="lf-field full"><span>{f["msg"]} {opt}</span><textarea name="message" rows="3" maxlength="1000"></textarea></label>
+        </div>
+        <button type="submit" class="lf-submit">{f["btn"]} <span aria-hidden="true">→</span></button>
+        <p class="lf-consent">{f["consent"]}</p>
+        <p class="lf-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>'''
+
+
+def build(lang, faq_items):
     c = C[lang]
     stats = "".join(f"<div><b>{n}</b><span>{l}</span></div>" for n, l in c["stats"])
     grid = "".join(f'<line x1="{x}" y1="0" x2="{x}" y2="360"/>' for x in range(0, 1001, 91))
@@ -290,13 +344,13 @@ def build(lang, faq_items, pre):
     tl = "".join(f'<div class="tl-step"><i>{n}</i><h3>{t}</h3><p class="tl-p">{p}</p>{S.ul(li, "")}</div>' for n, t, p, li in c["tl"])
     steps = f'<section class="ent-sec" id="stages"><div class="wrap">{head(c["tl_h"])}<div class="tl reveal">{tl}</div><p class="tl-note">{c["tl_note"]}</p></div></section>'
     cta = (f'<section class="ent-sec"><div class="wrap"><div class="ent-cta reveal"><div><h2>{c["cta_h"]}</h2><p>{c["cta_p"]}</p></div>'
-           f'<a href="#start" class="btn-hero" data-interest="enterprise">{c["btn"]}</a></div></div></section>')
+           f'<a href="#{FORM[lang]["id"]}" class="btn-hero">{c["btn"]}</a></div></div></section>')
     it = S.split(c["it_h"], S.ul(c["it"]) + f'<p><a href="javascript:window.print()">{c["print_"]}</a></p>', k=c["it_k"], flip=True, sid="it")
     cmp = S.table(c["cmp_h"], c["cmp_head"], c["cmp"], k=c["cmp_k"])
     body = "\n\n".join([ENT_CSS, workflows, quality, proof, steps, cta,
                         '<div style="height:40px"></div>', it, cmp,
-                        S.faq_section(lang, faq_items, sec_id="enterprise-faq"), "{LEAD}", pre])
+                        S.faq_section(lang, faq_items, sec_id="enterprise-faq"), enquiry(lang)])
     other = "de" if lang == "en" else "en"
     S.page(lang, "enterprise", c["title"], c["desc"], c["h1"], c["sub"],
-           f'<a href="#start" class="btn-hero" data-interest="enterprise">{c["btn"]}</a>',
+           f'<a href="#{FORM[lang]["id"]}" class="btn-hero">{c["btn"]}</a>',
            c["dare"], body, [S.faq_ld(lang, faq_items)], S.PATHS["enterprise"][other], hero_extra=hero_widgets(c))

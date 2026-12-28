@@ -457,9 +457,9 @@ def build_page(p, pages):
 {ld_html}
 <script defer src="/content-calendar.js?v=9"></script>
 <script defer src="/dash-demo.js?v=2"></script>
-<script defer src="/site.js?v=6"></script>
-<script defer src="/home.js?v=10"></script>
-<script defer src="/analytics.js?v=2"></script>
+<script defer src="/site.js?v=7"></script>
+<script defer src="/home.js?v=11"></script>
+<script defer src="/analytics.js?v=3"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
 <body class="lp">
@@ -631,8 +631,8 @@ def build_blog(p):
 <link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/blog.css?v=1" />
 {ld_html}
-<script defer src="/site.js?v=6"></script>
-<script defer src="/analytics.js?v=2"></script>
+<script defer src="/site.js?v=7"></script>
+<script defer src="/analytics.js?v=3"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
 <body class="blog">
