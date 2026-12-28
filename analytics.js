@@ -171,12 +171,19 @@
   // Kept in sessionStorage, so it ends with the browser tab. Sent along with an
   // Enterprise enquiry (site.js) to show how the visitor found us.
   var VISIT_KEY = 'gm_visit';
+  // Set when the visitor accepts the banner that mentions this. Older consents do not cover it.
+  var VISIT_CONSENT_KEY = 'gm_visit_consent';
+
+  function visitAllowed() {
+    try { return getConsent() === 'granted' && localStorage.getItem(VISIT_CONSENT_KEY) === '1'; } catch (e) { return false; }
+  }
 
   function readVisit() {
     try { return JSON.parse(sessionStorage.getItem(VISIT_KEY)); } catch (e) { return null; }
   }
 
   function recordVisit() {
+    if (!visitAllowed()) return;
     var v = readVisit();
     if (!v || !Array.isArray(v.pages)) {
       var ref = '', q = new URLSearchParams(location.search), utm = [];
@@ -200,7 +207,7 @@
 
   // Flat text fields for the enquiry email, or null without consent.
   window.gmVisit = function () {
-    var v = getConsent() === 'granted' ? readVisit() : null;
+    var v = visitAllowed() ? readVisit() : null;
     if (!v || !Array.isArray(v.pages)) return null;
     return {
       source: v.ref || '',
@@ -254,8 +261,8 @@
     wrap.innerHTML =
       '<p>' +
       (isDe
-        ? 'Wir nutzen Analyse- und Tracking-Tools (Google Tag Manager, Google Analytics, Amplitude, Leadfeeder), um unsere Website zu verbessern – nur mit Ihrer Einwilligung. Mehr in unserer <a href="' + privacyHref + '">Datenschutzerklärung</a>.'
-        : 'We use analytics and tracking tools (Google Tag Manager, Google Analytics, Amplitude, Leadfeeder) to improve our website – only with your consent. See our <a href="' + privacyHref + '">privacy policy</a>.') +
+        ? 'Wir nutzen Analyse- und Tracking-Tools (Google Tag Manager, Google Analytics, Amplitude, Leadfeeder), um unsere Website zu verbessern – nur mit Ihrer Einwilligung. Wenn Sie uns eine Anfrage senden, sehen wir dann auch, wie Sie zu uns gefunden und welche Seiten Sie besucht haben. Mehr in unserer <a href="' + privacyHref + '">Datenschutzerklärung</a>.'
+        : 'We use analytics and tracking tools (Google Tag Manager, Google Analytics, Amplitude, Leadfeeder) to improve our website – only with your consent. If you send us an enquiry, we then also see how you found us and which pages you visited. See our <a href="' + privacyHref + '">privacy policy</a>.') +
       '</p><div class="gm-row">' +
       '<button class="gm-accept" type="button">' + (isDe ? 'Akzeptieren' : 'Accept') + '</button>' +
       '<button class="gm-decline" type="button">' + (isDe ? 'Ablehnen' : 'Decline') + '</button>' +
@@ -264,12 +271,13 @@
 
     wrap.querySelector('.gm-accept').addEventListener('click', function () {
       setConsent('granted');
+      try { localStorage.setItem(VISIT_CONSENT_KEY, '1'); } catch (e) {}
       wrap.parentNode && wrap.parentNode.removeChild(wrap);
       enableAnalytics();
     });
     wrap.querySelector('.gm-decline').addEventListener('click', function () {
       setConsent('denied');
-      try { sessionStorage.removeItem(VISIT_KEY); } catch (e) {}
+      try { sessionStorage.removeItem(VISIT_KEY); localStorage.removeItem(VISIT_CONSENT_KEY); } catch (e) {}
       wrap.parentNode && wrap.parentNode.removeChild(wrap);
     });
   }
