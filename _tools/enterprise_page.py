@@ -275,17 +275,19 @@ FORM = {
     gets=["<b>30 minutes</b> about your setup and your&nbsp;goals", "<b>A free diagnosis</b> of what could run on its&nbsp;own", "<b>A fixed offer</b> for your&nbsp;company"],
     who="<b>Darya Kablash</b>, founder<br>Your enquiry comes straight to&nbsp;me.", head="Send an&nbsp;enquiry",
     company="Company or website", ph="yourcompany.com", name="Name", email="Email", phone="Phone", opt="(optional)", msg="What takes up most of your team’s time?",
-    btn="Send enquiry", consent='We only use your details to answer your enquiry. More in our <a href="/privacy/">privacy policy</a>.',
+    btn="Send enquiry", consent='We only use your details to answer your enquiry. If you accepted analytics, we also send how you found us and which pages you visited. More in our <a href="/privacy/">privacy policy</a>.',
     t=dict(missing="Please fill in company, name and email.", email="Please check your email address.", subject="Enterprise enquiry:", intro="Hi Darya, I have an enquiry about GetMarketing Enterprise.",
-           opened="Your email program opens with your enquiry. Please press send there.", wa="Nothing opened? Send it on WhatsApp", company="Company", name="Name", mail="Email", phone="Phone", message="Message")),
+           sending="Sending…", ok="Thank you! Your enquiry has arrived. I will get back to you by email.",
+           failed="That did not work. Please send your enquiry another way:", byMail="By email", byWa="On WhatsApp", company="Company", name="Name", mail="Email", phone="Phone", message="Message")),
  "de": dict(id="anfrage", eyebrow="Enterprise-Anfrage", h='Zeig uns dein Marketing, wir zeigen dir, <em>was sich automatisieren&nbsp;lässt.</em>',
     intro="Schreib uns kurz, was dein Unternehmen braucht. Wir sprechen 30 Minuten, und nach der kostenlosen Diagnose bekommst du ein festes&nbsp;Angebot.",
     gets=["<b>30 Minuten</b> über euer Setup und eure&nbsp;Ziele", "<b>Eine kostenlose Diagnose</b>, was allein laufen&nbsp;könnte", "<b>Ein festes Angebot</b> für dein&nbsp;Unternehmen"],
     who="<b>Darya Kablash</b>, Gründerin<br>Deine Anfrage landet direkt bei&nbsp;mir.", head="Anfrage&nbsp;senden",
     company="Firma oder Website", ph="deinefirma.de", name="Name", email="E-Mail", phone="Telefon", opt="(optional)", msg="Was kostet euer Team am meisten Zeit?",
-    btn="Anfrage senden", consent='Wir nutzen deine Angaben nur, um deine Anfrage zu beantworten. Mehr in der <a href="/de/datenschutz/">Datenschutzerklärung</a>.',
+    btn="Anfrage senden", consent='Wir nutzen deine Angaben nur, um deine Anfrage zu beantworten. Hast du der Analyse zugestimmt, senden wir mit, wie du zu uns gefunden und welche Seiten du besucht hast. Mehr in der <a href="/de/datenschutz/">Datenschutzerklärung</a>.',
     t=dict(missing="Bitte Firma, Name und E-Mail ausfüllen.", email="Bitte prüfe deine E-Mail-Adresse.", subject="Enterprise-Anfrage:", intro="Hallo Darya, ich habe eine Anfrage zu GetMarketing Enterprise.",
-           opened="Dein E-Mail-Programm öffnet sich mit deiner Anfrage. Bitte dort auf Senden klicken.", wa="Es öffnet sich nichts? Per WhatsApp senden", company="Firma", name="Name", mail="E-Mail", phone="Telefon", message="Nachricht")),
+           sending="Wird gesendet…", ok="Danke! Deine Anfrage ist angekommen. Ich melde mich per E-Mail bei dir.",
+           failed="Das hat leider nicht geklappt. Bitte schick deine Anfrage auf einem anderen Weg:", byMail="Per E-Mail", byWa="Per WhatsApp", company="Firma", name="Name", mail="E-Mail", phone="Telefon", message="Nachricht")),
 }
 
 
@@ -307,10 +309,11 @@ def enquiry(lang):
       <div class="lf-head"><h3>{f["head"]}</h3></div>
       <form id="enquiry-form" novalidate data-t="{data}">
         <div class="lf-grid">
-          <label class="lf-field full"><span>{f["company"]}</span><input type="text" name="company" placeholder="{f["ph"]}" autocomplete="organization" required></label>
-          <label class="lf-field"><span>{f["name"]}</span><input type="text" name="name" autocomplete="name" required></label>
-          <label class="lf-field"><span>{f["email"]}</span><input type="email" name="email" autocomplete="email" required></label>
-          <label class="lf-field full"><span>{f["phone"]} {opt}</span><input type="tel" name="phone" autocomplete="tel"></label>
+          <label class="lf-field full"><span>{f["company"]}</span><input type="text" name="company" maxlength="200" placeholder="{f["ph"]}" autocomplete="organization" required></label>
+          <label class="lf-field"><span>{f["name"]}</span><input type="text" name="name" maxlength="200" autocomplete="name" required></label>
+          <label class="lf-field"><span>{f["email"]}</span><input type="email" name="email" maxlength="200" autocomplete="email" required></label>
+          <label class="lf-field full"><span>{f["phone"]} {opt}</span><input type="tel" name="phone" maxlength="60" autocomplete="tel"></label>
+          <label class="lf-hp" aria-hidden="true">Fax<input type="text" name="fax" tabindex="-1" autocomplete="off"></label>
           <label class="lf-field full"><span>{f["msg"]} {opt}</span><textarea name="message" rows="3" maxlength="1000"></textarea></label>
         </div>
         <button type="submit" class="lf-submit">{f["btn"]} <span aria-hidden="true">→</span></button>

@@ -167,8 +167,54 @@
     return host === 'getmarketing.team' || /\.getmarketing\.team$/.test(host);
   }
 
+  // ---- This visit (only after consent) -------------------------------------
+  // Kept in sessionStorage, so it ends with the browser tab. Sent along with an
+  // Enterprise enquiry (site.js) to show how the visitor found us.
+  var VISIT_KEY = 'gm_visit';
+
+  function readVisit() {
+    try { return JSON.parse(sessionStorage.getItem(VISIT_KEY)); } catch (e) { return null; }
+  }
+
+  function recordVisit() {
+    var v = readVisit();
+    if (!v || !Array.isArray(v.pages)) {
+      var ref = '', q = new URLSearchParams(location.search), utm = [];
+      try {
+        var r = new URL(document.referrer);
+        if (!/(^|\.)getmarketing\.team$/.test(r.hostname)) ref = r.hostname + (r.pathname === '/' ? '' : r.pathname);
+      } catch (e) {}
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'ref'].forEach(function (k) {
+        if (q.get(k)) utm.push(k.replace('utm_', '') + '=' + q.get(k).slice(0, 80));
+      });
+      if (q.get('gclid')) utm.push('Google Ads');
+      if (q.get('fbclid')) utm.push('Facebook/Instagram');
+      if (q.get('li_fat_id')) utm.push('LinkedIn Ads');
+      if (q.get('msclkid')) utm.push('Microsoft Ads');
+      v = { ref: ref.slice(0, 200), campaign: utm.join(', ').slice(0, 480), start: Date.now(), pages: [] };
+    }
+    if (v.pages[v.pages.length - 1] !== location.pathname) v.pages.push(location.pathname);
+    if (v.pages.length > 20) v.pages.splice(1, 1); // keep the entry page and the latest ones
+    try { sessionStorage.setItem(VISIT_KEY, JSON.stringify(v)); } catch (e) {}
+  }
+
+  // Flat text fields for the enquiry email, or null without consent.
+  window.gmVisit = function () {
+    var v = getConsent() === 'granted' ? readVisit() : null;
+    if (!v || !Array.isArray(v.pages)) return null;
+    return {
+      source: v.ref || '',
+      campaign: v.campaign || '',
+      landing: v.pages[0] || '',
+      pages: v.pages.join(' > ').slice(0, 1500),
+      minutes: String(Math.max(1, Math.round((Date.now() - v.start) / 60000))),
+      device: (window.matchMedia('(max-width: 760px)').matches ? 'Handy' : 'Desktop/Tablet') + ', ' + (navigator.language || '')
+    };
+  };
+
   function enableAnalytics() {
     if (!isLiveHost()) return;
+    recordVisit();
     loadGTM();
     loadGA();
     loadAmplitude();   // trackLandingPageView() runs after Amplitude finishes init
@@ -223,6 +269,7 @@
     });
     wrap.querySelector('.gm-decline').addEventListener('click', function () {
       setConsent('denied');
+      try { sessionStorage.removeItem(VISIT_KEY); } catch (e) {}
       wrap.parentNode && wrap.parentNode.removeChild(wrap);
     });
   }

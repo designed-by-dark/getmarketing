@@ -28,34 +28,49 @@
   }
 })();
 
-/* Enterprise enquiry form (built in _tools/enterprise_page.py). The website is static, so sending opens a prefilled
-   email; the same text can go out on WhatsApp if the visitor has no email program. */
+/* Enterprise enquiry form (built in _tools/enterprise_page.py). Sends to the n8n workflow "GetMarketing: Enterprise-Anfragen",
+   which emails the enquiry to Darya. If that fails, the visitor can send the same text by email or WhatsApp. */
 (function () {
+  var ENDPOINT = 'https://start-berlin.app.n8n.cloud/webhook/getmarketing-enterprise-anfrage';
   var form = document.getElementById('enquiry-form'); if (!form) return;
-  var T = JSON.parse(form.getAttribute('data-t')), status = form.querySelector('.lf-status');
-  function say(msg, cls) { status.textContent = msg; status.className = 'lf-status ' + cls; }
+  var T = JSON.parse(form.getAttribute('data-t')), status = form.querySelector('.lf-status'), btn = form.querySelector('.lf-submit');
+  function say(msg, cls) { status.textContent = msg; status.className = 'lf-status ' + (cls || ''); }
+  function link(href, text) {
+    var a = document.createElement('a');
+    a.href = href; a.textContent = text;
+    if (/^https/.test(href)) { a.target = '_blank'; a.rel = 'noopener'; }
+    status.appendChild(document.createTextNode(' ')); status.appendChild(a);
+  }
   function track() {
     var page = location.pathname;
     try { if (window.gtag) window.gtag('event', 'generate_lead', { form: 'enterprise_enquiry', page: page }); } catch (e) {}
     try { if (window.amplitude && window.amplitude.track) window.amplitude.track('Enterprise Enquiry Submitted', { page_path: page }); } catch (e) {}
   }
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var d = {}; new FormData(form).forEach(function (v, k) { d[k] = String(v).trim(); });
-    if (!d.company || !d.name || !d.email) { say(T.missing, 'err'); return; }
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) { say(T.email, 'err'); return; }
+  function failed(d) {
     var body = T.intro + '\n\n' + T.company + ': ' + d.company + '\n' + T.name + ': ' + d.name + '\n' + T.mail + ': ' + d.email +
       (d.phone ? '\n' + T.phone + ': ' + d.phone : '') + (d.message ? '\n\n' + T.message + ':\n' + d.message : '');
-    say(T.opened + ' ', 'ok');
-    var a = document.createElement('a');
-    a.href = 'https://wa.me/491603030242?text=' + encodeURIComponent(body);
-    a.target = '_blank'; a.rel = 'noopener'; a.textContent = T.wa;
-    a.addEventListener('click', function () { /* same enquiry, so no second lead */
-      try { if (window.gtag) window.gtag('event', 'whatsapp_click', { form: 'enterprise_enquiry', page: location.pathname }); } catch (e) {}
-    });
-    status.appendChild(a);
-    track();
-    location.href = 'mailto:darya@getmarketing.team?subject=' + encodeURIComponent(T.subject + ' ' + d.company) + '&body=' + encodeURIComponent(body);
+    say(T.failed, 'err');
+    link('mailto:darya@getmarketing.team?subject=' + encodeURIComponent(T.subject + ' ' + d.company) + '&body=' + encodeURIComponent(body), T.byMail);
+    link('https://wa.me/491603030242?text=' + encodeURIComponent(body), T.byWa);
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (btn.disabled) return;
+    var d = {}; new FormData(form).forEach(function (v, k) { d[k] = String(v).trim(); });
+    if (d.fax) { say(T.ok, 'ok'); form.reset(); return; } /* hidden field, only bots fill it */
+    if (!d.company || !d.name || !d.email) { say(T.missing, 'err'); return; }
+    if (!/^[^@\s,;<>"]+@[^@\s,;<>"]+\.[^@\s,;<>"]+$/.test(d.email)) { say(T.email, 'err'); return; }
+    delete d.fax; d.page = location.pathname;
+    var visit = window.gmVisit && window.gmVisit(); /* only if the visitor accepted analytics, see analytics.js */
+    if (visit) for (var k in visit) d['visit_' + k] = visit[k];
+    btn.disabled = true; say(T.sending);
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 20000);
+    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d), signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (r) { if (!r || r.ok !== true) throw new Error('not confirmed'); say(T.ok, 'ok'); form.reset(); track(); })
+      .catch(function () { failed(d); })
+      .then(function () { clearTimeout(timer); btn.disabled = false; });
   });
 })();
 
