@@ -199,7 +199,7 @@ def page(lang, key, title, desc, h1, sub, action, dare, body, ld, alt_lang_url, 
 {EXTRA_CSS}
 <script defer src="/site.js?v=7"></script>
 <script defer src="/home.js?v=11"></script>
-<script defer src="/analytics.js?v=2"></script>
+<script defer src="/analytics.js?v=3"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
 <body class="lp">
@@ -359,7 +359,6 @@ def pricing(lang):
 # ======================================================================
 def enterprise(lang):
     en = lang == "en"
-    pre = '<script>document.addEventListener("DOMContentLoaded",function(){var s=document.querySelector("#lead-form select[name=interest]");if(s)s.value="enterprise";});</script>'
     if en:
         faq_items = [
             ("How is Enterprise different from the €249 plan?", "It runs on the same system. With the software, the system does the work and checks quality automatically, and you approve. With Enterprise, a named person checks every text, takes on the technical work, including theme code and page speed, and is responsible for the&nbsp;result."),
@@ -369,7 +368,7 @@ def enterprise(lang):
             ("Do you also run ads?", "Yes, Google Ads and Google Shopping are available as an add-on in Enterprise. They are not part of the&nbsp;software."),
             ("Who is behind it?", "Darya Kablash, with more than 8 years in B2B marketing in the DACH region and over 55 completed projects. Every Enterprise client works with her directly, not with&nbsp;juniors.")]
         import enterprise_page
-        enterprise_page.build(lang, faq_items, pre)
+        enterprise_page.build(lang, faq_items)
     else:
         faq_items = [
             ("Was ist bei Enterprise anders als im Tarif für 249 €?", "Es läuft auf demselben System. In der Software macht das System die Arbeit und prüft die Qualität automatisch, und du gibst frei. Bei Enterprise prüft eine feste Person jeden Text, übernimmt die technische Arbeit, auch Theme-Code und Ladezeit, und ist für das Ergebnis&nbsp;verantwortlich."),
@@ -379,7 +378,7 @@ def enterprise(lang):
             ("Schaltet ihr auch Werbung?", "Ja, Google Ads und Google Shopping gibt es bei Enterprise als Add-on. In der Software sind sie nicht&nbsp;enthalten."),
             ("Wer steckt dahinter?", "Darya Kablash, mit mehr als 8 Jahren B2B-Marketing im DACH-Raum und über 55 abgeschlossenen Projekten. Jeder Enterprise-Kunde arbeitet direkt mit ihr, nicht mit&nbsp;Junioren.")]
         import enterprise_page
-        enterprise_page.build(lang, faq_items, pre)
+        enterprise_page.build(lang, faq_items)
 
 
 # ======================================================================

@@ -28,6 +28,37 @@
   }
 })();
 
+/* Enterprise enquiry form (built in _tools/enterprise_page.py). The website is static, so sending opens a prefilled
+   email; the same text can go out on WhatsApp if the visitor has no email program. */
+(function () {
+  var form = document.getElementById('enquiry-form'); if (!form) return;
+  var T = JSON.parse(form.getAttribute('data-t')), status = form.querySelector('.lf-status');
+  function say(msg, cls) { status.textContent = msg; status.className = 'lf-status ' + cls; }
+  function track() {
+    var page = location.pathname;
+    try { if (window.gtag) window.gtag('event', 'generate_lead', { form: 'enterprise_enquiry', page: page }); } catch (e) {}
+    try { if (window.amplitude && window.amplitude.track) window.amplitude.track('Enterprise Enquiry Submitted', { page_path: page }); } catch (e) {}
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = {}; new FormData(form).forEach(function (v, k) { d[k] = String(v).trim(); });
+    if (!d.company || !d.name || !d.email) { say(T.missing, 'err'); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) { say(T.email, 'err'); return; }
+    var body = T.intro + '\n\n' + T.company + ': ' + d.company + '\n' + T.name + ': ' + d.name + '\n' + T.mail + ': ' + d.email +
+      (d.phone ? '\n' + T.phone + ': ' + d.phone : '') + (d.message ? '\n\n' + T.message + ':\n' + d.message : '');
+    say(T.opened + ' ', 'ok');
+    var a = document.createElement('a');
+    a.href = 'https://wa.me/491603030242?text=' + encodeURIComponent(body);
+    a.target = '_blank'; a.rel = 'noopener'; a.textContent = T.wa;
+    a.addEventListener('click', function () { /* same enquiry, so no second lead */
+      try { if (window.gtag) window.gtag('event', 'whatsapp_click', { form: 'enterprise_enquiry', page: location.pathname }); } catch (e) {}
+    });
+    status.appendChild(a);
+    track();
+    location.href = 'mailto:darya@getmarketing.team?subject=' + encodeURIComponent(T.subject + ' ' + d.company) + '&body=' + encodeURIComponent(body);
+  });
+})();
+
 /* Reviews strip: start with the first review (Nicholas) centered, and only start moving once the strip is on screen. */
 (function () {
   var vp = document.querySelector('.rv-viewport'), track = vp && vp.querySelector('.rv-track');

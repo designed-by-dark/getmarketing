@@ -6,7 +6,8 @@
  *
  * Funnel events emitted here (acquisition part of the funnel):
  *   - "Landing Page Viewed"  (on every page load, once consented)
- *   - "Signup Started"       (on click of any app.getmarketing.team CTA)
+ *   - "Signup Started"       (on click of any app.getmarketing.team CTA; GA4: analysis_start)
+ *   - "Enterprise Enquiry Submitted" (enquiry form, sent from site.js; GA4: generate_lead)
  * Signup Completed / Onboarding * / Dashboard * live in the app
  * (app.getmarketing.team) and must be instrumented there, reusing the same
  * Amplitude project so the shared deviceId connects anonymous and known users.
@@ -125,10 +126,18 @@
   }
 
   function wireSignupLinks() {
+    if (window.__gmLinksWired) return; // the banner can be reopened, count each click once
+    window.__gmLinksWired = true;
     var links = document.querySelectorAll('a[href*="app.getmarketing.team"]');
     for (var i = 0; i < links.length; i++) {
       links[i].addEventListener('click', function (ev) {
         var el = ev.currentTarget;
+        if (window.gtag) {
+          window.gtag('event', 'analysis_start', {
+            cta_text: (el.textContent || '').trim().slice(0, 80),
+            page: location.pathname
+          });
+        }
         if (!window.amplitude) return;
         window.amplitude.track('Signup Started', {
           cta_text: (el.textContent || '').trim().slice(0, 80),
