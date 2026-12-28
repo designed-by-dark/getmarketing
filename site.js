@@ -28,10 +28,10 @@
   }
 })();
 
-/* Enterprise enquiry form (built in _tools/enterprise_page.py). Sends to the n8n workflow "GetMarketing: Enterprise-Anfragen",
-   which emails the enquiry to Darya. If that fails, the visitor can send the same text by email or WhatsApp. */
+/* Enterprise enquiry form (built in _tools/enterprise_page.py). Sends to our app (getmarketing-app,
+   server/src/website-enquiry.ts), which emails the enquiry to the team inbox. If that fails, the visitor can send the same text by email or WhatsApp. */
 (function () {
-  var ENDPOINT = 'https://start-berlin.app.n8n.cloud/webhook/getmarketing-enterprise-anfrage';
+  var ENDPOINT = 'https://app.getmarketing.team/api/website-anfrage';
   var form = document.getElementById('enquiry-form'); if (!form) return;
   var T = JSON.parse(form.getAttribute('data-t')), status = form.querySelector('.lf-status'), btn = form.querySelector('.lf-submit');
   function say(msg, cls) { status.textContent = msg; status.className = 'lf-status ' + (cls || ''); }
