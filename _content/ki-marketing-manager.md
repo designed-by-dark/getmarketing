@@ -33,7 +33,7 @@ GetMarketing arbeitet diese Liste jede Woche ab und legt dir die Ergebnisse zur 
 - **Briefings.** Themen kommen aus Suchanfragen mit Kaufabsicht, bei denen Wettbewerber vorne liegen, und aus Fragen, die Kunden vor dem Kauf stellen.
 - **Seiten und Ratgeber.** Entwürfe entstehen in deiner Tonalität und gehen nach Freigabe in deinem Shop oder CMS live.
 - **Seitenpflege.** Seiten, die Positionen verlieren, bekommen neue Titles, aktuelle Fakten und bessere interne Links.
-- **Technische Fixes.** Weiterleitungen nach einem Relaunch, Kategorieseiten für indexierte Filter-URLs, Titles, Dubletten und interne Links.
+- **Technische Fixes.** Weiterleitungen nach einem Relaunch, Titles, Dubletten und interne Links.
 - **KI-Antworten.** Inhalte werden so aufgebaut, dass ChatGPT, Perplexity und die KI-Übersicht von Google sie zitieren können.
 - **LinkedIn-Entwürfe.** Beiträge für dich oder die Geschäftsführung, veröffentlicht nach deiner Freigabe.
 - **Monatsbericht.** Was live ging, was rankt und welche Anfragen kamen.
@@ -68,7 +68,7 @@ Ergebnisse brauchen meist drei bis sechs Monate, weil Rankings auf Seiten aufbau
 
 ## Für welche Firmen das passt
 
-Ein KI-Marketing-Manager passt zu Inhabern und Geschäftsführerinnen, die wissen, dass Marketing jede Woche passieren sollte, und sehen, wie es hinter die Kundenarbeit rutscht. Ebenso passt er zu Shops, deren Kategorieseiten und Ratgeber gepflegt werden müssen, zu B2B-Firmen, deren Fachwissen bei Google unsichtbar ist, und zu Teams, in denen eine Person Marketing neben Vertrieb oder Betrieb macht. Wenn du lieber eine feste Person willst, arbeitet Enterprise auf demselben System und beginnt mit einer kostenlosen Diagnose.
+Ein KI-Marketing-Manager passt zu Inhabern und Geschäftsführerinnen, die wissen, dass Marketing jede Woche passieren sollte, und sehen, wie es hinter die Kundenarbeit rutscht. Ebenso passt er zu Shops, die laufend neue Ratgeber brauchen, zu B2B-Firmen, deren Fachwissen bei Google unsichtbar ist, und zu Teams, in denen eine Person Marketing neben Vertrieb oder Betrieb macht. Wenn du lieber eine feste Person willst, arbeitet Enterprise auf demselben System und beginnt mit einer kostenlosen Diagnose.
 
 ## Häufige Fragen
 

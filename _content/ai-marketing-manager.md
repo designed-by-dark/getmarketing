@@ -33,7 +33,7 @@ GetMarketing works through this list every week and brings you the results to ap
 - **Content briefs.** Topics come from buying-intent searches that competitors win and from questions customers ask before they buy.
 - **Pages and guides.** Drafts are written in your tone and published to your shop or CMS after approval.
 - **Page updates.** Pages that lose positions get refreshed titles, current facts and better internal links.
-- **Technical fixes.** Redirects after a relaunch, category pages that replace indexed filter URLs, titles, duplicates and internal links.
+- **Technical fixes.** Redirects after a relaunch, titles, duplicates and internal links.
 - **AI answers.** Content is structured so that ChatGPT, Perplexity and Google AI Overviews can cite it.
 - **LinkedIn drafts.** Posts for you or your management, published after you approve them.
 - **Monthly report.** What went live, what ranks and which enquiries came in.
@@ -68,7 +68,7 @@ Results usually take three to six months, because rankings build on pages that h
 
 ## Which companies it suits
 
-It suits owners and managing directors who know marketing should happen every week and see it slip behind customer work. It suits shops that need category pages and guides maintained, B2B companies whose expertise is invisible on Google, and teams where one person does marketing next to sales or operations. If you would rather have a dedicated person, Enterprise works on the same system and starts with a free diagnosis.
+It suits owners and managing directors who know marketing should happen every week and see it slip behind customer work. It suits shops that need new guides all the time, B2B companies whose expertise is invisible on Google, and teams where one person does marketing next to sales or operations. If you would rather have a dedicated person, Enterprise works on the same system and starts with a free diagnosis.
 
 ## Frequently asked questions
 
