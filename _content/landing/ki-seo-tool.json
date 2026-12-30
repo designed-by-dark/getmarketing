@@ -247,7 +247,7 @@
   },
   {
    "q": "Funktioniert es mit meinem CMS?",
-   "a": "GetMarketing veröffentlicht direkt in WordPress, Shopify, Webflow, TYPO3, Wix und selbst gehostete Websites. Für jedes andere CMS bekommst du jede Seite als HTML oder Markdown zum Einfügen. Theme-Code und Ladezeit kommen als Briefing für deinen Entwickler, oder [Enterprise](/de/enterprise/) übernimmt das für dich."
+   "a": "GetMarketing veröffentlicht direkt in WordPress, TYPO3 und Shopify. Webflow, GitHub und Wix sind in Vorbereitung. Für jedes andere CMS bekommst du jede Seite als HTML oder Markdown zum Einfügen. Theme-Code und Ladezeit kommen als Briefing für deinen Entwickler, oder [Enterprise](/de/enterprise/) übernimmt das für dich."
   },
   {
    "q": "Wie schnell sehe ich Ergebnisse?",

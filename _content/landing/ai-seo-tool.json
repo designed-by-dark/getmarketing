@@ -247,7 +247,7 @@
   },
   {
    "q": "Does it work with my CMS?",
-   "a": "GetMarketing publishes directly to WordPress, Shopify, Webflow, TYPO3, Wix and self-hosted websites. For any other CMS you get every page as HTML or Markdown to paste in. Theme code and page speed come as a brief for your developer, or [Enterprise](/enterprise/) handles them for you."
+   "a": "GetMarketing publishes directly to WordPress, TYPO3 and Shopify. Webflow, GitHub and Wix are in preparation. For any other CMS you get every page as HTML or Markdown to paste in. Theme code and page speed come as a brief for your developer, or [Enterprise](/enterprise/) handles them for you."
   },
   {
    "q": "How soon will I see results?",

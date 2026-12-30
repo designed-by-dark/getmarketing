@@ -10,14 +10,14 @@ LEAD = {
   who="<b>Darya Kablash</b>, founder<br>Your request comes straight to&nbsp;me.",
   form_h="Get your free analysis", step="Takes 30 seconds",
   btn="Send me my free analysis", trust=["Free", "No obligation"],
-  alt='Not ready to talk? <a href="/marketing-plan-generator/">Generate your marketing plan in seconds&nbsp;→</a>'),
+  alt='Not ready to talk? <a href="/marketing-plan-generator/">Generate your marketing plan in around 10 minutes&nbsp;→</a>'),
 "de": dict(eyebrow="Kostenlose Website-Analyse", h2="Finde heraus, was deine Website <em>Anfragen kostet.</em>",
   intro="Schick uns deine Website. Du bekommst deine Sichtbarkeits-Analyse mit echten Suchdaten und ein konkretes Angebot für dein&nbsp;Unternehmen.",
   gets=[("Sichtbarkeits-Check", "mit echten Google-Suchdaten"), ("Deine größten Lecks", "sortiert danach, wie viele Anfragen sie kosten"), ("Ein konkretes Angebot", "mit den Seiten, die dir Anfragen&nbsp;bringen")],
   who="<b>Darya Kablash</b>, Gründerin<br>Deine Anfrage landet direkt bei&nbsp;mir.",
   form_h="Hol dir deine kostenlose Analyse", step="Dauert 30 Sekunden",
   btn="Analyse kostenlos anfordern", trust=["Kostenlos", "Unverbindlich"],
-  alt='Noch nicht bereit für ein Gespräch? <a href="/marketingplan-erstellen/">Erstelle deinen Marketingplan in Sekunden&nbsp;→</a>'),
+  alt='Noch nicht bereit für ein Gespräch? <a href="/marketingplan-erstellen/">Erstelle deinen Marketingplan in rund 10 Minuten&nbsp;→</a>'),
 }
 
 def lead_section(old, lang):
