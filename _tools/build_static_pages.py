@@ -254,6 +254,9 @@ def pricing(lang):
     f = FAQ[lang]
     if en:
         faq_items = [
+            ('What happens after the first week?', 'It carries on automatically. On day 8 we charge €230 for the rest of the first month, and from day 31 it is €249 a month. If you cancel by the end of day 7, you only pay the €19. The first week is available once per company.'),
+            ('Which languages do you write in?', 'In the language of your website, as long as it uses Latin script. For languages other than English, German and French, we remind you before approval to have the text read by someone who speaks the language well.'),
+            ('How do you make sure the texts are correct?', 'Every number is compared with the facts you confirmed and with sources before you approve. If we are missing something, we ask you once a week, all in one go.'),
             ("I have several shops or brands. What do I pay?", "One plan per domain, all in one cockpit. Three shops cost 3 × €249 a month. There is no separate multi-brand&nbsp;plan."),
             ("Is there a setup fee?", "No. Onboarding is part of the first&nbsp;month."),
             ("What does Enterprise cost exactly?", "It starts with a free diagnosis. A foundation sprint costs from €990 one time, ongoing work from €750 a month per domain, with a minimum of 3 months and monthly after that. After the diagnosis you get a fixed offer. <a href=\"/enterprise/\">More about Enterprise</a>."),
@@ -263,7 +266,7 @@ def pricing(lang):
             split("What the €249 plan&nbsp;includes", ul([
                 "<strong>A visibility check</strong> of your website with real search data: losses, brand share, technical errors and the demand you are not reaching",
                 "<strong>A plan of actions</strong>: technical fixes, new pages and posts, each with the searches it can bring and a priority",
-                "<strong>Technical fixes</strong> through your CMS: redirects, category pages, titles, meta descriptions, duplicates",
+                "<strong>Technical fixes</strong> through your CMS: redirects, titles, meta descriptions, duplicates, each with before and after",
                 "<strong>New pages and guides</strong>, written for you and published in your shop or CMS after you approve them",
                 "<strong>Content for AI answers</strong> (GEO) and LinkedIn posts for your management, scheduled and published after you approve them",
                 "<strong>An alert</strong> as soon as your visibility drops, and a <strong>monthly report</strong>: what went live, what ranks, which enquiries came in",
@@ -279,7 +282,7 @@ def pricing(lang):
                 ("Agency", "€2,000–7,000<br>a month", "Often juniors do the work, and it is hard to trace what it&nbsp;brought."),
                 ("Enterprise", "from €750<br>a month", "Built for your company, with a named person who owns the&nbsp;result."),
                 ("GetMarketing", "€249<br>a month", "The full system for one website. It does the work, you&nbsp;approve.")],
-                "You pay per website. There are no credits and no seat prices, so more users and approvals cost nothing&nbsp;extra."),
+                "You pay per website. There are no credits, and approvals cost nothing extra."),
             faq_section(lang, faq_items, sec_id="pricing-faq"),
             "{LEAD}"])
         page(lang, "pricing", "Pricing · GetMarketing",
@@ -291,6 +294,9 @@ def pricing(lang):
              body, [offer_ld(lang), faq_ld(lang, faq_items)], PATHS["pricing"]["de"])
     else:
         faq_items = [
+            ('Was passiert nach der Startwoche?', 'Es läuft von selbst weiter. An Tag 8 buchen wir 230 € für den Rest des ersten Monats ab, ab Tag 31 sind es 249 € im Monat. Kündigst du bis zum Ende von Tag 7, zahlst du nur die 19 €. Die Startwoche gibt es einmal pro Unternehmen.'),
+            ('In welchen Sprachen schreibt ihr?', 'In der Sprache deiner Website, solange sie lateinische Schrift nutzt. Bei Sprachen außer Deutsch, Englisch und Französisch zeigen wir dir vor der Freigabe einen Hinweis, dass jemand den Text lesen sollte, der die Sprache gut kann.'),
+            ('Woher wisst ihr, dass die Texte stimmen?', 'Jede Zahl wird vor deiner Freigabe mit deinen bestätigten Angaben und mit Quellen abgeglichen. Fehlt uns etwas, fragen wir dich einmal pro Woche gesammelt.'),
             ("Ich habe mehrere Shops oder Marken. Was zahle ich?", "Ein Tarif pro Domain, alles in einem Cockpit. Drei Shops kosten 3 × 249 € im Monat. Einen eigenen Tarif für mehrere Marken gibt es&nbsp;nicht."),
             ("Gibt es eine Einrichtungsgebühr?", "Nein. Das Onboarding ist im ersten Monat&nbsp;enthalten."),
             ("Was kostet Enterprise genau?", "Es beginnt mit einer kostenlosen Diagnose. Ein Fundament-Sprint kostet einmalig ab 990 €, die laufende Umsetzung ab 750 € im Monat pro Domain, mit 3 Monaten Mindestlaufzeit und danach monatlich kündbar. Nach der Diagnose bekommst du ein festes Angebot. <a href=\"/de/enterprise/\">Mehr zu Enterprise</a>."),
@@ -300,7 +306,7 @@ def pricing(lang):
             split("Was im Tarif für 249&nbsp;€ drin&nbsp;ist", ul([
                 "<strong>Ein Sichtbarkeits-Check</strong> deiner Website mit echten Suchdaten: Verluste, Anteil der Markensuchen, technische Fehler und die Nachfrage, die du nicht erreichst",
                 "<strong>Ein Maßnahmenplan</strong>: technische Fixes, neue Seiten und Beiträge, jeweils mit den Suchen, die sie bringen können, und einer Priorität",
-                "<strong>Technische Fixes</strong> über dein CMS: Weiterleitungen, Kategorieseiten, Titles, Meta-Beschreibungen, Dubletten",
+                "<strong>Technische Fixes</strong> über dein CMS: Weiterleitungen, Titles, Meta-Beschreibungen, Dubletten, jeweils mit Vorher und Nachher",
                 "<strong>Neue Seiten und Ratgeber</strong>, für dich geschrieben und nach deiner Freigabe in deinem Shop oder CMS veröffentlicht",
                 "<strong>Inhalte für KI-Antworten</strong> (GEO) und LinkedIn-Posts für die Geschäftsführung, nach deiner Freigabe geplant und veröffentlicht",
                 "<strong>Ein Alarm</strong>, sobald deine Sichtbarkeit sinkt, und ein <strong>Monatsbericht</strong>: was live ging, was rankt, welche Anfragen kamen",
@@ -316,7 +322,7 @@ def pricing(lang):
                 ("Agentur", "2.000–7.000&nbsp;€<br>im Monat", "Oft machen Junioren die Arbeit, und was sie gebracht hat, ist schwer&nbsp;nachzuvollziehen."),
                 ("Enterprise", "ab 750&nbsp;€<br>im Monat", "Gebaut für euer Unternehmen, mit einer festen Person, die für das Ergebnis&nbsp;geradesteht."),
                 ("GetMarketing", "249&nbsp;€<br>im Monat", "Das ganze System für eine Website. Es macht die Arbeit, du gibst&nbsp;frei.")],
-                "Du zahlst pro Website. Es gibt keine Credits und keine Preise pro Nutzer, weitere Nutzer und Freigaben kosten also nichts&nbsp;extra."),
+                "Du zahlst pro Website. Es gibt keine Credits, und Freigaben kosten nichts extra."),
             faq_section(lang, faq_items, sec_id="preise-faq"),
             "{LEAD}"])
         page(lang, "pricing", "Preise · GetMarketing",
@@ -375,12 +381,12 @@ def support(lang):
     wa = f'<a class="sup-link" href="{SUPPORT_WA}" target="_blank" rel="noopener">+49 160 3030242</a>'
     if en:
         items = [("WhatsApp", "Quick&nbsp;questions", "The fastest way for short questions, screenshots and anything that can be answered in a few&nbsp;lines.", wa),
-                 ("Email", "Everything with&nbsp;detail", "Billing, access, changes to your plan or anything that needs a longer answer or&nbsp;attachments.", mail),
+                 ("Email", "Everything with&nbsp;detail", "Access, changes to your plan or anything that needs a longer answer or&nbsp;attachments.", mail),
                  ("A person", "Darya answers&nbsp;herself", "Your message comes straight to the founder, not to a ticket queue or a&nbsp;chatbot.", "")]
         faq_items = [
             ("What should I write in my message?", "Your domain, what you wanted to do and what happened instead. A screenshot or the link to the page helps us answer in one go instead of asking&nbsp;back."),
             ("Something on my website looks wrong after a change. What now?", f"Every change shows before and after and can be undone with one click in your GetMarketing account. If you are unsure, send us the link to the page by <a href=\"{SUPPORT_WA}\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> or <a href=\"mailto:{SUPPORT_MAIL}\">email</a> and we will look at&nbsp;it."),
-            ("I need an invoice or want to change billing details.", f"Write to <a href=\"mailto:{SUPPORT_MAIL}\">{SUPPORT_MAIL}</a> with your domain and the details you need&nbsp;changed."),
+            ("I need an invoice or want to change billing details.", "You will find your invoices and billing details in the app under Account."),
             fq(lang, "Can I cancel, and what happens to my content?"), fq(lang, "Which systems does it work with?"), fq(lang, "When will I see results?"),
             ("How do you handle my data?", "We only use your details to answer your request and to run the service. Everything else is in our <a href=\"/privacy/\">privacy policy</a>.")]
         body = "\n\n".join([
@@ -397,12 +403,12 @@ def support(lang):
              body, [faq_ld(lang, faq_items)], PATHS["support"]["de"])
     else:
         items = [("WhatsApp", "Kurze&nbsp;Fragen", "Der schnellste Weg für kurze Fragen, Screenshots und alles, was sich in ein paar Zeilen beantworten&nbsp;lässt.", wa),
-                 ("E-Mail", "Alles mit&nbsp;Details", "Rechnungen, Zugänge, Änderungen am Tarif oder alles, was eine längere Antwort oder Anhänge&nbsp;braucht.", mail),
+                 ("E-Mail", "Alles mit&nbsp;Details", "Zugänge, Änderungen am Tarif oder alles, was eine längere Antwort oder Anhänge&nbsp;braucht.", mail),
                  ("Ein Mensch", "Darya antwortet&nbsp;selbst", "Deine Nachricht geht direkt an die Gründerin, nicht in ein Ticketsystem oder an einen&nbsp;Chatbot.", "")]
         faq_items = [
             ("Was sollte in meiner Nachricht stehen?", "Deine Domain, was du machen wolltest und was stattdessen passiert ist. Ein Screenshot oder der Link zur Seite hilft, damit wir gleich antworten können, statt&nbsp;nachzufragen."),
             ("Auf meiner Website sieht nach einer Änderung etwas falsch aus. Was jetzt?", f"Jede Änderung zeigt vorher und nachher und lässt sich in deinem GetMarketing-Konto mit einem Klick zurücknehmen. Wenn du unsicher bist, schick uns den Link zur Seite per <a href=\"{SUPPORT_WA}\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> oder <a href=\"mailto:{SUPPORT_MAIL}\">E-Mail</a>, und wir schauen es uns&nbsp;an."),
-            ("Ich brauche eine Rechnung oder möchte Rechnungsdaten ändern.", f"Schreib an <a href=\"mailto:{SUPPORT_MAIL}\">{SUPPORT_MAIL}</a> mit deiner Domain und den Angaben, die geändert werden&nbsp;sollen."),
+            ("Ich brauche eine Rechnung oder möchte Rechnungsdaten ändern.", "Rechnungen und Rechnungsdaten findest du in der App unter Konto."),
             fq(lang, "Can I cancel, and what happens to my content?"), fq(lang, "Which systems does it work with?"), fq(lang, "When will I see results?"),
             ("Wie geht ihr mit meinen Daten um?", "Wir nutzen deine Angaben nur, um deine Anfrage zu beantworten und den Dienst zu erbringen. Alles Weitere steht in unserer <a href=\"/de/datenschutz/\">Datenschutzerklärung</a>.")]
         body = "\n\n".join([
