@@ -49,7 +49,7 @@ A clean handover takes a few weeks and saves months of friction later. These are
 
 Picture an online shop with 15 employees. Six months ago it relaunched its website. Traffic fell and the person who handled marketing has left. The owner wants to outsource marketing but fears losing control again.
 
-Here is how the tasks split. The provider takes monitoring, the redirect clean-up, category pages that replace filter URLs, new buying guides and the monthly report. The owner keeps the product range decisions, approves each page and checks prices and delivery details in every draft. The warehouse lead answers two product questions a month for the guides.
+Here is how the tasks split. The provider takes monitoring, the redirect clean-up, new buying guides and the monthly report. The owner keeps the product range decisions, approves each page and checks prices and delivery details in every draft. The warehouse lead answers two product questions a month for the guides.
 
 After the handover, the owner spends a few hours a month on approvals. In return they can see every change and its effect in the report. The [use case for e-commerce](/use-cases/ecommerce/) and the [jewellery shop case study](/case-studies/jewelry-online-shop/) show this approach at scale: 383,000 organic visitors a month.
 
