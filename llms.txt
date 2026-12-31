@@ -1,0 +1,39 @@
+# GetMarketing
+
+> GetMarketing is an AI marketing team for companies without a marketing team. It researches what customers search for, writes guides and LinkedIn posts, fixes technical problems on the website and measures which pieces bring enquiries. The customer only approves.
+
+- For: small and mid-sized companies, online shops, startups, SaaS and B2B companies, mainly in Germany, Austria and Switzerland
+- Website and app: English and German. Texts are written in the language of the customer's website.
+- Price: €249 a month per domain, cancel monthly, or €2,490 a year. First week €19. Marketing plan and website analysis are free.
+- Enterprise with a named person: from €750 a month per domain, foundation sprint from €990
+- Publishes directly to WordPress, TYPO3 and Shopify. For any other CMS every page comes as HTML or Markdown.
+- Founder: Darya Kablash, 8+ years in digital marketing, 60+ projects
+
+## Product
+- [Home](https://getmarketing.team/): what GetMarketing does and how a week works
+- [Demo](https://getmarketing.team/demo/): a short tour of the dashboard without sign-up
+- [Pricing](https://getmarketing.team/pricing/): plans, comparison and who it is not for
+- [Enterprise](https://getmarketing.team/enterprise/): marketing automation built around a company
+- [Darya Kablash](https://getmarketing.team/author/darya-kablash/): founder, experience and projects
+- [Support](https://getmarketing.team/support/): contact and common questions
+
+## Case studies
+- [Lovelaice, AI software startup](https://getmarketing.team/case-studies/ai-software-startup/): +105% non-brand clicks in two months
+- [Online jewelry shop](https://getmarketing.team/case-studies/jewelry-online-shop/): 383,943 organic visitors a month
+- [Course provider](https://getmarketing.team/case-studies/course-provider/): about 200 courses sold a month through Google
+- [All case studies](https://getmarketing.team/case-studies/)
+
+## Guides
+- [All guides](https://getmarketing.team/guides/)
+- [AI CMO](https://getmarketing.team/ai-cmo/)
+- [Automate SEO](https://getmarketing.team/automate-seo/)
+- [Does Google penalise AI content?](https://getmarketing.team/does-google-penalize-ai-content/)
+- [Marketing for small businesses](https://getmarketing.team/marketing-for-small-businesses/)
+- [Marketing plan generator](https://getmarketing.team/marketing-plan-generator/)
+
+## Deutsch
+- [Startseite](https://getmarketing.team/de/)
+- [Demo](https://getmarketing.team/de/demo/)
+- [Preise](https://getmarketing.team/de/preise/)
+- [Referenzen](https://getmarketing.team/de/referenzen/)
+- [Ratgeber](https://getmarketing.team/de/ratgeber/)

@@ -3,7 +3,7 @@ DESCRIPTION: Generate a free marketing plan from your website: channel prioritie
 
 # Free AI marketing plan generator
 
-Enter your website and get a marketing plan built on real search data: what to focus on, which searches to win and what to publish in the next weeks. It's free. If you want it carried out, GetMarketing does that too.
+A marketing plan generator is a tool that turns your website and real search data into a plan: what to focus on, which searches to win and what to publish in the next weeks. It's free. If you want it carried out, GetMarketing does that too.
 
 [ Generate my marketing plan ]
 

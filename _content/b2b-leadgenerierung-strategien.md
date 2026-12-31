@@ -3,7 +3,7 @@ DESCRIPTION: Inbound gegen Outbound, 10 bewährte Strategien für B2B-Leadgeneri
 
 # Strategien für B2B-Leadgenerierung, die wirklich Pipeline aufbauen
 
-Jedes B2B-Unternehmen steht und fällt mit seiner Pipeline, und die Pipeline beginnt mit Leads. Trotzdem jagen die meisten Teams den falschen Leads hinterher oder erzeugen Leads, bei denen nie jemand nachfasst. Dieser Leitfaden zeigt die Strategien für B2B-Leadgenerierung, die verlässlich funktionieren, wie du die gewonnenen Leads qualifizierst und wie du misst, ob sich deine Leadgenerierung auszahlt. Egal ob du als Gründer alles selbst machst oder ein Marketingteam skalierst: Das sind die Strategien, die aus Fremden qualifizierte Leads machen und aus qualifizierten Leads Umsatz.
+Eine Strategie für B2B-Leadgenerierung ist ein fester Plan, wie passende Unternehmen dich finden und sich bei dir melden. Trotzdem jagen die meisten Teams den falschen Leads hinterher oder erzeugen Leads, bei denen nie jemand nachfasst. Dieser Leitfaden zeigt die Strategien für B2B-Leadgenerierung, die verlässlich funktionieren, wie du die gewonnenen Leads qualifizierst und wie du misst, ob sich deine Leadgenerierung auszahlt. Egal ob du als Gründer alles selbst machst oder ein Marketingteam skalierst: Das sind die Strategien, die aus Fremden qualifizierte Leads machen und aus qualifizierten Leads Umsatz.
 
 ## Was ist B2B-Leadgenerierung?
 

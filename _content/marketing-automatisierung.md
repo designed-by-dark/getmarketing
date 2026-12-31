@@ -3,7 +3,7 @@ DESCRIPTION: Marketing-Automatisierung erklärt: Trigger, Segmente, Workflows, L
 
 # Marketing-Automatisierung: Funktionsweise, Beispiele, Zeitpunkt
 
-Marketing-Automatisierung ist Software, die automatisch eine passende Nachricht verschickt oder eine Aufgabe anlegt, sobald ein Kontakt etwas Bestimmtes tut. Dieser Ratgeber richtet sich an kleine und mittlere Unternehmen, die die Bausteine verstehen, Beispiele sehen, die richtigen KPIs wählen und entscheiden wollen, ob sich der Aufbau schon lohnt.
+Marketing-Automatisierung ist eine Software, die automatisch eine passende Nachricht verschickt oder eine Aufgabe anlegt, sobald ein Kontakt etwas Bestimmtes tut. Dieser Ratgeber richtet sich an kleine und mittlere Unternehmen, die die Bausteine verstehen, Beispiele sehen, die richtigen KPIs wählen und entscheiden wollen, ob sich der Aufbau schon lohnt.
 
 [ Website kostenlos prüfen ] · Ratgeber · Beispiele und KPIs
 

@@ -3,7 +3,7 @@ DESCRIPTION: AI marketing automation with agents: monitoring, content, internal 
 
 # AI marketing automation: workflows that agents run and you approve
 
-AI marketing automation lets AI agents run the recurring work behind your visibility on Google, in AI answers and on LinkedIn. This page is for companies that want those workflows to run every week without a marketing department. It shows which workflows can run on their own, how the approval loop keeps you in control, and how GetMarketing sets it up.
+AI marketing automation is the use of AI agents for the recurring work behind your visibility on Google, in AI answers and on LinkedIn. This page is for companies that want those workflows to run every week without a marketing department. It shows which workflows can run on their own, how the approval loop keeps you in control, and how GetMarketing sets it up.
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 

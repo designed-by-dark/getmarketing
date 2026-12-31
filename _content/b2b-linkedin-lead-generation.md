@@ -3,7 +3,7 @@ DESCRIPTION: How to generate B2B leads on LinkedIn: profile, content, outreach, 
 
 # B2B LinkedIn lead generation: turn LinkedIn into a pipeline
 
-For B2B companies, LinkedIn is where the buyers are. Most B2B social leads come from LinkedIn, which is why generating B2B leads on LinkedIn has become the default way to reach decision-makers at scale. This guide covers how to use LinkedIn to generate leads, from optimizing your profile to outreach, LinkedIn Ads, and measurement, so you can build a steady flow of qualified prospects instead of chasing cold contacts. Whether you run a small team or handle sales yourself, these are the tactics that turn LinkedIn into a pipeline engine.
+B2B LinkedIn lead generation is the process of turning LinkedIn contacts into enquiries. Most B2B social leads come from LinkedIn, which is why generating B2B leads on LinkedIn has become the default way to reach decision-makers at scale. This guide covers how to use LinkedIn to generate leads, from optimizing your profile to outreach, LinkedIn Ads, and measurement, so you can build a steady flow of qualified prospects instead of chasing cold contacts. Whether you run a small team or handle sales yourself, these are the tactics that turn LinkedIn into a pipeline engine.
 
 ## Why LinkedIn is effective for B2B lead generation
 

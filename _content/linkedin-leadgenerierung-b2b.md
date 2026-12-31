@@ -3,7 +3,7 @@ DESCRIPTION: So gewinnst du B2B-Leads über LinkedIn: Profil, Content, Ansprache
 
 # LinkedIn-Leadgenerierung im B2B: LinkedIn als Pipeline-Motor
 
-Für B2B-Unternehmen ist LinkedIn der Ort, an dem die Käufer sind. Die meisten B2B-Leads aus sozialen Netzwerken kommen von LinkedIn, deshalb ist LinkedIn zum Standardweg geworden, Entscheider in großer Zahl zu erreichen. Dieser Leitfaden zeigt, wie du LinkedIn zur Leadgenerierung nutzt, vom optimierten Profil über die Ansprache und LinkedIn Ads bis zur Messung, damit du einen stetigen Strom qualifizierter Interessenten aufbaust, statt kalten Kontakten hinterherzulaufen. Ob du ein kleines Team führst oder den Vertrieb selbst machst: Das sind die Taktiken, die LinkedIn zum Motor deiner Pipeline machen.
+LinkedIn-Leadgenerierung ist der Prozess, mit dem B2B-Unternehmen aus Kontakten auf LinkedIn Anfragen machen. Die meisten B2B-Leads aus sozialen Netzwerken kommen von LinkedIn, deshalb ist LinkedIn zum Standardweg geworden, Entscheider in großer Zahl zu erreichen. Dieser Leitfaden zeigt, wie du LinkedIn zur Leadgenerierung nutzt, vom optimierten Profil über die Ansprache und LinkedIn Ads bis zur Messung, damit du einen stetigen Strom qualifizierter Interessenten aufbaust, statt kalten Kontakten hinterherzulaufen. Ob du ein kleines Team führst oder den Vertrieb selbst machst: Das sind die Taktiken, die LinkedIn zum Motor deiner Pipeline machen.
 
 ## Warum LinkedIn für B2B-Leadgenerierung so wirksam ist
 

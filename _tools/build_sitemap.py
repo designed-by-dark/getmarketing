@@ -5,14 +5,14 @@
 
 Every .html file that is indexable goes in: no "noindex" in its robots meta and a canonical
 that points to the page itself. Redirect stubs, offer pages (angebot/) and intern/ drop out
-on their own because they carry noindex. lastmod = date of the file's last git commit,
-or today for files with uncommitted changes. Builders call run() at the end, so a new page
+on their own because they carry noindex. lastmod = date of the last change to the page's own text. Builders call run() at the end, so a new page
 is in the sitemap as soon as it is built.
 """
-import pathlib, re, subprocess, datetime, sys
+import collections, pathlib, re, subprocess, datetime, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://getmarketing.team"
+SMALL = 40
 SKIP = {".git", "_tools", "_content", "node_modules"}
 # homepages and hubs first, the rest alphabetically
 FIRST = ["/", "/de/", "/pricing/", "/de/preise/", "/guides/", "/de/ratgeber/", "/use-cases/", "/de/loesungen/", "/case-studies/", "/de/referenzen/"]
@@ -41,13 +41,27 @@ def indexable():
     return out
 
 
+def words(doc):
+    """The page's own text: no menu, footer, scripts or markup."""
+    doc = re.sub(r'<section[^>]*\bid="start"[\s\S]*?</section>', " ", doc)  # shared sign-up block
+    doc = re.sub(r"<(script|style|nav|footer|svg)\b[\s\S]*?</\1>", " ", doc.split("<body", 1)[-1])
+    return re.sub(r"(\s|&nbsp;|\u00a0)+", " ", re.sub(r"<[^>]+>", " ", doc)).split()
+
+
 def lastmod(p, today):
+    """Date of the last real edit: the oldest commit whose text still differs from today's by no more than
+    SMALL words. Menu, footer, design, a removed label or a reworded sentence do not make a page new."""
     rel = p.relative_to(ROOT).as_posix()
-    dirty = subprocess.run(["git", "status", "--porcelain", "--", rel], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-    if dirty:
-        return today
-    d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-    return d or today
+    git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True).stdout
+    now = collections.Counter(words(p.read_text(encoding="utf-8")))
+    date = today
+    for line in git("log", "--format=%h %cs", "--", rel).splitlines():
+        h, d = line.split()
+        old = collections.Counter(words(git("show", f"{h}:{rel}")))
+        if max((old - now).total(), (now - old).total()) > SMALL:
+            break
+        date = d
+    return date
 
 
 def run():

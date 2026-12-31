@@ -3,7 +3,7 @@ DESCRIPTION: B2B-Leadgenerierung erklärt: Prozess, MQL und SQL, wichtige Kanäl
 
 # B2B-Leadgenerierung: der komplette Leitfaden für planbar mehr Leads
 
-Jedes B2B-Unternehmen lebt von seiner Pipeline, und die Pipeline beginnt mit Leads. Trotzdem verlassen sich viele Firmen auf Zufall statt auf ein System und wundern sich, warum mal viele, mal gar keine Leads kommen. Dieser Leitfaden zeigt, wie moderne Leadgenerierung im B2B funktioniert: von der Definition über die wichtigsten Kanäle bis zu den Kosten pro Lead, der Qualifizierung und den Tools, die alles zusammenhalten. Am Ende weißt du, wie du aus anonymem Traffic hochwertige Leads machst und wie du diese Leads sauber an den Vertrieb übergibst, damit aus Interessenten planbar Kunden werden.
+B2B-Leadgenerierung ist der Prozess, mit dem du passende Unternehmen findest und aus ihnen Anfragen machst. Trotzdem verlassen sich viele Firmen auf Zufall statt auf ein System und wundern sich, warum mal viele, mal gar keine Leads kommen. Dieser Leitfaden zeigt, wie moderne Leadgenerierung im B2B funktioniert: von der Definition über die wichtigsten Kanäle bis zu den Kosten pro Lead, der Qualifizierung und den Tools, die alles zusammenhalten. Am Ende weißt du, wie du aus anonymem Traffic hochwertige Leads machst und wie du diese Leads sauber an den Vertrieb übergibst, damit aus Interessenten planbar Kunden werden.
 
 ## Was ist B2B-Leadgenerierung?
 

@@ -3,7 +3,7 @@ DESCRIPTION: Marketing für kleine Unternehmen: Zielgruppe, Positionierung, Webs
 
 # Marketing für kleine Unternehmen: Strategien, Kanäle, Budget
 
-Marketing für kleine Unternehmen entscheidet darüber, ob dich potenzielle Kunden finden oder bei der Konkurrenz landen. Viele kleine Unternehmen glauben, gutes Marketing sei teuer und kompliziert. Das stimmt nicht: Marketing muss nicht teuer sein, wenn du weißt, welche Kanäle zu deiner Zielgruppe passen. Dieser Leitfaden zeigt Schritt für Schritt, wie du als Kleinunternehmer eine wirksame Strategie aufbaust, mit oder ohne großes Budget.
+Marketing für kleine Unternehmen ist die Arbeit, die dafür sorgt, dass potenzielle Kunden dich finden, bevor sie bei der Konkurrenz landen. Viele kleine Unternehmen glauben, gutes Marketing sei teuer und kompliziert. Das stimmt nicht: Marketing muss nicht teuer sein, wenn du weißt, welche Kanäle zu deiner Zielgruppe passen. Dieser Leitfaden zeigt Schritt für Schritt, wie du als Kleinunternehmer eine wirksame Strategie aufbaust, mit oder ohne großes Budget.
 
 ## Was ist Marketing für Kleinunternehmen?
 

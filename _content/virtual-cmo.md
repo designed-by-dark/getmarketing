@@ -3,7 +3,7 @@ DESCRIPTION: Virtual CMO, fractional CMO, interim CMO, agency or AI: what each m
 
 # Virtual CMO: five ways to get marketing leadership part-time
 
-A virtual CMO gives a company senior marketing leadership without a permanent executive on the payroll. The term covers several models that work very differently: virtual and fractional CMOs, interim CMOs, agencies and AI-based virtual CMOs. This page compares what each costs, what it delivers in the first 90 days and which company stage it fits.
+A virtual CMO is a senior marketing lead who works for a company without being a permanent executive on the payroll. The term covers several models that work very differently: virtual and fractional CMOs, interim CMOs, agencies and AI-based virtual CMOs. This page compares what each costs, what it delivers in the first 90 days and which company stage it fits.
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 

@@ -18,12 +18,12 @@ T = {
  "en": dict(title="Marketing Guides: AI, SEO and B2B Leads | GetMarketing",
             desc="Guides on AI marketing teams, SEO, marketing automation and B2B lead generation for small and mid-sized companies without a marketing team.",
             h1="Marketing guides for companies without a marketing team",
-            sub="Everything we have written about AI in marketing, SEO, automation and B2B leads, sorted by topic.",
+            sub="This is a library of everything we have written about AI in marketing, SEO, automation and B2B leads, sorted by topic.",
             btn="Get my free analysis", dare="Or start with the free marketing plan generator."),
  "de": dict(title="Marketing-Ratgeber: KI, SEO und B2B-Leads | GetMarketing",
             desc="Ratgeber zu KI-Marketingteams, SEO, Marketing-Automatisierung und B2B-Leadgenerierung für kleine und mittlere Unternehmen ohne Marketingteam.",
             h1="Marketing-Ratgeber für Unternehmen ohne Marketingteam",
-            sub="Alles, was wir zu KI im Marketing, SEO, Automatisierung und B2B-Leads geschrieben haben, nach Thema sortiert.",
+            sub="Das ist eine Sammlung von allem, was wir zu KI im Marketing, SEO, Automatisierung und B2B-Leads geschrieben haben, nach Thema sortiert.",
             btn="Kostenlose Analyse anfordern", dare="Oder starte mit dem kostenlosen Marketingplan-Generator."),
 }
 CSS = """<style>
