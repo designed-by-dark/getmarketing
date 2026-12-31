@@ -166,7 +166,7 @@
       else { x = r.left - G - W < G && r.left > 230 ? G : vw - W - 2 * G; y = vh - H - 2 * G; if (x === G) { W = Math.min(W, r.left - 2 * G); card.style.width = W + 'px'; y = Math.max(M.top + G, 0); } }
     }
     hole.style.cssText = 'top:' + top + 'px;left:' + l + 'px;width:' + w + 'px;height:' + (bot - top) + 'px;border-radius:' + (parseFloat(getComputedStyle(el).borderTopLeftRadius) + pad) + 'px';
-    card.style.left = x + 'px'; card.style.top = y + 'px';
+    card.classList.toggle('slim', W < 335); card.style.left = x + 'px'; card.style.top = y + 'px';
   }
   function step(i) {
     at = Math.max(0, Math.min(T.length - 1, i));
