@@ -169,13 +169,19 @@
 
   // ---- This visit (only after consent) -------------------------------------
   // Kept in sessionStorage, so it ends with the browser tab. Sent along with an
-  // Enterprise enquiry (site.js) to show how the visitor found us.
+  // Enterprise enquiry (site.js), and source/medium/campaign are added to links to
+  // the app (tagAppLink), to show how the visitor found us.
   var VISIT_KEY = 'gm_visit';
   // Set when the visitor accepts the banner that mentions this. Older consents do not cover it.
+  // '1' = the banner named enquiries only, '2' = enquiries and sign-ups in the app.
   var VISIT_CONSENT_KEY = 'gm_visit_consent';
 
   function visitAllowed() {
-    try { return getConsent() === 'granted' && localStorage.getItem(VISIT_CONSENT_KEY) === '1'; } catch (e) { return false; }
+    try { return getConsent() === 'granted' && /^[12]$/.test(localStorage.getItem(VISIT_CONSENT_KEY) || ''); } catch (e) { return false; }
+  }
+
+  function signupSourceAllowed() {
+    try { return getConsent() === 'granted' && localStorage.getItem(VISIT_CONSENT_KEY) === '2'; } catch (e) { return false; }
   }
 
   function readVisit() {
@@ -198,7 +204,12 @@
       if (q.get('fbclid')) utm.push('Facebook/Instagram');
       if (q.get('li_fat_id')) utm.push('LinkedIn Ads');
       if (q.get('msclkid')) utm.push('Microsoft Ads');
-      v = { ref: ref.slice(0, 200), campaign: utm.join(', ').slice(0, 480), start: Date.now(), pages: [] };
+      var link = {};
+      ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) {
+        var value = (q.get(k) || '').trim();
+        if (value && !/@|%40/.test(value)) link[k] = value.slice(0, 80); // never pass on an e-mail address
+      });
+      v = { ref: ref.slice(0, 200), campaign: utm.join(', ').slice(0, 480), utm: link, start: Date.now(), pages: [] };
     }
     if (v.pages[v.pages.length - 1] !== location.pathname) v.pages.push(location.pathname);
     if (v.pages.length > 20) v.pages.splice(1, 1); // keep the entry page and the latest ones
@@ -218,6 +229,33 @@
       device: (window.matchMedia('(max-width: 760px)').matches ? 'Handy' : 'Desktop/Tablet') + ', ' + (navigator.language || '')
     };
   };
+
+  // ---- Source of a sign-up: links to the app (only after consent) -----------
+  // The utm values of this visit, else the host of the website the visitor came from.
+  function signupSource() {
+    var v = signupSourceAllowed() ? readVisit() : null;
+    if (!v) return null;
+    var out = {}, utm = v.utm || {}, host = (v.ref || '').split('/')[0];
+    ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (utm[k]) out[k] = utm[k]; });
+    if (!out.utm_source && host) out.utm_source = host;
+    return out;
+  }
+
+  function tagAppLink(ev) {
+    var el = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (!el || el.protocol !== 'https:' || el.hostname !== 'app.getmarketing.team') return;
+    var source = signupSource();
+    if (!source || !Object.keys(source).length) return;
+    var before = el.getAttribute('href'), url = new URL(el.href);
+    if (/[?&]utm_/.test(url.search)) return; // the link names its own source
+    Object.keys(source).forEach(function (k) { url.searchParams.set(k, source[k]); });
+    el.setAttribute('href', url.href);
+    // Only this click carries the source: consent may be withdrawn before the next one.
+    setTimeout(function () { el.setAttribute('href', before); }, 0);
+  }
+  // On document, so links added later by a script (demo.js) are covered too.
+  document.addEventListener('click', tagAppLink);
+  document.addEventListener('auxclick', tagAppLink); // middle click: new tab
 
   function enableAnalytics() {
     if (!isLiveHost()) return;
@@ -261,8 +299,8 @@
     wrap.innerHTML =
       '<p>' +
       (isDe
-        ? 'Wir nutzen Analyse- und Tracking-Tools (Google Tag Manager, Google Analytics, Amplitude, Leadfeeder), um unsere Website zu verbessern – nur mit Ihrer Einwilligung. Wenn Sie uns eine Anfrage senden, sehen wir dann auch, wie Sie zu uns gefunden und welche Seiten Sie besucht haben. Mehr in unserer <a href="' + privacyHref + '">Datenschutzerklärung</a>.'
-        : 'We use analytics and tracking tools (Google Tag Manager, Google Analytics, Amplitude, Leadfeeder) to improve our website – only with your consent. If you send us an enquiry, we then also see how you found us and which pages you visited. See our <a href="' + privacyHref + '">privacy policy</a>.') +
+        ? 'Wir nutzen Analyse- und Tracking-Tools (Google Tag Manager, Google Analytics, Amplitude, Leadfeeder), um unsere Website zu verbessern – nur mit Ihrer Einwilligung. Wenn Sie uns eine Anfrage senden, sehen wir dann auch, wie Sie zu uns gefunden und welche Seiten Sie besucht haben. Wenn Sie sich registrieren, sehen wir, wie Sie zu uns gefunden haben. Mehr in unserer <a href="' + privacyHref + '">Datenschutzerklärung</a>.'
+        : 'We use analytics and tracking tools (Google Tag Manager, Google Analytics, Amplitude, Leadfeeder) to improve our website – only with your consent. If you send us an enquiry, we then also see how you found us and which pages you visited. If you sign up, we see how you found us. See our <a href="' + privacyHref + '">privacy policy</a>.') +
       '</p><div class="gm-row">' +
       '<button class="gm-accept" type="button">' + (isDe ? 'Akzeptieren' : 'Accept') + '</button>' +
       '<button class="gm-decline" type="button">' + (isDe ? 'Ablehnen' : 'Decline') + '</button>' +
@@ -271,7 +309,7 @@
 
     wrap.querySelector('.gm-accept').addEventListener('click', function () {
       setConsent('granted');
-      try { localStorage.setItem(VISIT_CONSENT_KEY, '1'); } catch (e) {}
+      try { localStorage.setItem(VISIT_CONSENT_KEY, '2'); } catch (e) {}
       wrap.parentNode && wrap.parentNode.removeChild(wrap);
       enableAnalytics();
     });
