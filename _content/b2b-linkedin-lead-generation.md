@@ -11,11 +11,11 @@ LinkedIn works for B2B because it is built around professional identity. Every p
 
 ## Optimize your LinkedIn profile and company page
 
-Before you generate leads, optimize the assets a prospect will check. Your LinkedIn profile is a landing page, not a resume: the headline should say who you help and how, and the about section should speak to your buyer's problem, not your job history. Optimize your company page too, since prospects visit it before they reply. A clear LinkedIn page with a strong description and regular LinkedIn posts signals that you are active and credible. Small changes to your profile and page lift reply rates across every other tactic in this guide.
+Before you generate leads, optimize the assets a prospect will check. Your LinkedIn profile is a landing page, not a resume: the headline should say who you help and how, and the about section should speak to your buyer's problem. Optimize your company page too, since prospects visit it before they reply. A clear LinkedIn page with a strong description and regular LinkedIn posts signals that you are active and credible. Small changes to your profile and page lift reply rates across every other tactic in this guide.
 
 ## Content that attracts B2B leads on LinkedIn
 
-Content is what warms prospects before you ever reach out. Share posts that solve real problems for your target audience: short lessons, contrarian takes, case snapshots, and practical how-tos. This kind of LinkedIn marketing builds trust at scale, so when you do send a connection request, the prospect already recognizes you. It also helps to join relevant LinkedIn Groups where your prospects gather and add value there. The best content to attract B2B leads on LinkedIn is specific and useful, not promotional. Post consistently, engage in the comments, and your visibility compounds, which is how you generate quality leads without paying for every one.
+Content is what warms prospects before you ever reach out. Share posts that solve real problems for your target audience: short lessons, contrarian takes, case snapshots, and practical how-tos. This kind of LinkedIn marketing builds trust at scale, so when you do send a connection request, the prospect already recognizes you. It also helps to join relevant LinkedIn Groups where your prospects gather and add value there. The best content to attract B2B leads on LinkedIn is specific and useful. Post consistently, engage in the comments, and your visibility compounds, which is how you generate quality leads without paying for every one.
 
 ## Find and connect with the right prospects
 
@@ -52,7 +52,7 @@ Be careful with full automation. Unreviewed AI posts, auto-comments and bulk con
 GetMarketing treats LinkedIn as one part of being found, together with Google and AI answers:
 
 - **Drafts for founders and management** in your voice, built from your onboarding answers and materials
-- **Topics from real demand:** what your buyers search for and ask, not generic thought leadership
+- **Topics from real demand:** what your buyers search for and ask
 - **You approve every post.** Approved posts are published through your connected LinkedIn account at the planned time.
 - **The same topics become pages on your website,** so one piece of expertise works on LinkedIn, Google and in AI answers
 - **A monthly report** on what went live and which enquiries came in

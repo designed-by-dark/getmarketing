@@ -7,7 +7,7 @@ Marketing für kleine Unternehmen ist die Arbeit, die dafür sorgt, dass potenzi
 
 ## Was ist Marketing für Kleinunternehmen?
 
-Marketing für Kleinunternehmen ist die Kombination aus Strategie, passenden Kanälen und Umsetzung, mit der ein kleines Unternehmen sichtbar wird und neue Kunden gewinnt. Es geht nicht darum, überall gleichzeitig präsent zu sein, sondern dort, wo deine Zielgruppe wirklich unterwegs ist. Genau darin liegt die Chance für lokale Unternehmen und kleine Teams: Mit Fokus schlägst du größere Wettbewerber, auch mit kleinen Budgets.
+Marketing für Kleinunternehmen ist die Kombination aus Strategie, passenden Kanälen und Umsetzung, mit der ein kleines Unternehmen sichtbar wird und neue Kunden gewinnt. Sei dort präsent, wo deine Zielgruppe wirklich unterwegs ist. Genau darin liegt die Chance für lokale Unternehmen und kleine Teams: Mit Fokus schlägst du größere Wettbewerber, auch mit kleinen Budgets.
 
 ## Warum sich Marketing für kleine Unternehmen lohnt
 
@@ -31,7 +31,7 @@ Mit Suchmaschinenoptimierung sorgst du dafür, dass dich Kunden über Google fin
 
 ## Schritt 5: Content und Social Media
 
-Über soziale Medien erreichst du deine Zielgruppe dort, wo sie ohnehin Zeit verbringt. Wähle bewusst die Plattform, die zu deinem Angebot passt, statt auf allen verschiedenen Plattformen gleichzeitig zu senden. Für viele B2B-Anbieter ist LinkedIn ideal, für visuelle Angebote eher Instagram oder TikTok. Erstelle regelmäßig ansprechende Social-Media-Posts, teile visuelle Inhalte wie Infografiken und interagiere mit deiner Community, statt nur zu posten. Social Media Marketing lebt vom Dialog, nicht von der reinen Reichweite.
+Über soziale Medien erreichst du deine Zielgruppe dort, wo sie ohnehin Zeit verbringt. Wähle bewusst die Plattform, die zu deinem Angebot passt, statt auf allen verschiedenen Plattformen gleichzeitig zu senden. Für viele B2B-Anbieter ist LinkedIn ideal, für visuelle Angebote eher Instagram oder TikTok. Erstelle regelmäßig ansprechende Social-Media-Posts, teile visuelle Inhalte wie Infografiken und interagiere mit deiner Community, statt nur zu posten. Social Media Marketing lebt vom Dialog.
 
 ## Schritt 6: E-Mail-Marketing und Kundenbindung
 

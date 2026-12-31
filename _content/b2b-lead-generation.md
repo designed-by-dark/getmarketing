@@ -7,7 +7,7 @@ B2B lead generation is the process of finding companies that fit your offer and 
 
 ## What is B2B lead generation?
 
-B2B lead generation is the process of attracting prospects and turning them into leads: contacts who show interest in your offer by sharing their contact details. A lead is a prospect you are allowed to contact. B2B lead generation differs from consumer business because the buying decision takes longer, several decision-makers are involved and lead quality matters more than sheer volume. The goal is not as many contacts as possible, but the right potential customers for your company who actually buy.
+B2B lead generation is the process of attracting prospects and turning them into leads: contacts who show interest in your offer by sharing their contact details. A lead is a prospect you are allowed to contact. B2B lead generation differs from consumer business because the buying decision takes longer, several decision-makers are involved and lead quality matters more than sheer volume. The goal is to reach the potential customers who actually buy.
 
 ## Why lead generation matters so much
 
@@ -75,11 +75,11 @@ Most visitors leave without filling in a form. Tools that identify website leads
 
 ## What does a B2B lead cost?
 
-Cost per lead varies widely by channel, industry and quality. A simple website contact can cost a few euros, a qualified meeting with a decision-maker easily several hundred. What matters is not the price per lead alone, but the ratio of cost, lead quality and the likelihood of it becoming a customer. Outbound channels often deliver faster but at higher cost, while organic lead generation takes longer and becomes cheaper in the long run. Always calculate the real cost per lead across the whole funnel, not just click costs. Only then can you see which channel generates leads profitably in B2B.
+Cost per lead varies widely by channel, industry and quality. A simple website contact can cost a few euros, a qualified meeting with a decision-maker easily several hundred. What matters is the ratio of cost, lead quality and the likelihood of the lead becoming a customer. Outbound channels often deliver faster but at higher cost, while organic lead generation takes longer and becomes cheaper in the long run. Always calculate the real cost per lead across the whole funnel. Only then can you see which channel generates leads profitably in B2B.
 
 ## Buying B2B leads: when it makes sense
 
-Bought leads can fill a pipeline in the short term but carry risks. Check the source and freshness of the data, GDPR compliance and whether the bought leads really fit your audience. Buying a list of addresses isn't lead generation, it's a list. Bought leads work best as a complement to your own channels, never as the only source of new leads.
+Bought leads can fill a pipeline in the short term but carry risks. Check the source and freshness of the data, GDPR compliance and whether the bought leads really fit your audience. A bought list of addresses is only a list until someone on it wants to talk to you. Bought leads work best as a complement to your own channels, never as the only source of new leads.
 
 ## Challenges and how to avoid wasted reach
 
@@ -111,7 +111,7 @@ GetMarketing focuses on the part of lead generation that compounds: inbound thro
 - **Fixes:** the technical problems that stop good pages from ranking
 - **Pages that capture demand:** industry, use-case and comparison pages plus guides, published after your approval
 - **LinkedIn drafts** for leadership, published after your approval
-- **A monthly report** with enquiries, not just traffic
+- **A monthly report** that counts enquiries
 
 It costs €249 per month per domain and you can cancel monthly. Need outbound, email nurturing or a dedicated contact? Our Enterprise team works like a boutique agency on the same system.
 

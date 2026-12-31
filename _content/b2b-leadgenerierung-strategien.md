@@ -7,7 +7,7 @@ Eine Strategie für B2B-Leadgenerierung ist ein fester Plan, wie passende Untern
 
 ## Was ist B2B-Leadgenerierung?
 
-B2B-Leadgenerierung ist der Prozess, geschäftliche Interessenten anzuziehen und in Leads zu verwandeln, also in Kontakte, die Interesse an deinem Produkt oder deiner Dienstleistung gezeigt haben. Ein Lead ist jeder Interessent, der dir erlaubt nachzufassen, meist indem er seine Kontaktdaten teilt. B2B unterscheidet sich von B2C, weil die Aufträge größer sind, die Verkaufszyklen länger und mehrere Entscheider beteiligt sind. Deshalb zählt die Qualität der Leads weit mehr als ihre Menge. Das Ziel sind nicht einfach mehr Leads, sondern die richtigen für dein Unternehmen.
+B2B-Leadgenerierung ist der Prozess, geschäftliche Interessenten anzuziehen und in Leads zu verwandeln, also in Kontakte, die Interesse an deinem Produkt oder deiner Dienstleistung gezeigt haben. Ein Lead ist jeder Interessent, der dir erlaubt nachzufassen, meist indem er seine Kontaktdaten teilt. B2B unterscheidet sich von B2C, weil die Aufträge größer sind, die Verkaufszyklen länger und mehrere Entscheider beteiligt sind. Deshalb zählt die Qualität der Leads weit mehr als ihre Menge. Das Ziel sind Leads, die zu deinem Unternehmen passen.
 
 ## Warum B2B-Leadgenerierung wichtig ist
 
@@ -79,7 +79,7 @@ Moderne Leadgenerierung setzt zunehmend auf KI und Automatisierung, um Interesse
 
 ## Mehrere Strategien zu einem System verbinden
 
-Keine einzelne Taktik gewinnt allein. Die am schnellsten wachsenden B2B-Unternehmen verbinden mehrere Strategien zu einer zusammenhängenden Leadgenerierung, in der Content die Anzeigen speist, Anzeigen die E-Mails und E-Mails den Vertrieb. Ein einzelner Kanal ist anfällig, ein System baut sich auf. Es geht nicht darum, alles zu machen, sondern die wenigen gewählten Strategien zusammenwirken zu lassen.
+Keine einzelne Taktik gewinnt allein. Die am schnellsten wachsenden B2B-Unternehmen verbinden mehrere Strategien zu einer zusammenhängenden Leadgenerierung, in der Content die Anzeigen speist, Anzeigen die E-Mails und E-Mails den Vertrieb. Ein einzelner Kanal ist anfällig, ein System baut sich auf. Wähl wenige Strategien aus und stimm sie aufeinander ab.
 
 ## So qualifizierst und bewertest du deine Leads
 
@@ -103,7 +103,7 @@ GetMarketing konzentriert sich auf den Teil der Leadgenerierung, der sich aufbau
 - **Fixes:** die technischen Probleme, die gute Seiten am Ranken hindern
 - **Seiten, die Nachfrage abholen:** Anwendungs-, Branchen- und Vergleichsseiten sowie Ratgeber, nach deiner Freigabe veröffentlicht
 - **LinkedIn-Entwürfe** für Gründer und Geschäftsführung, veröffentlicht nach deiner Freigabe
-- **Ein Monatsbericht** in Anfragen, nicht nur in Traffic
+- **Ein Monatsbericht** der Anfragen zählt
 
 Das kostet 249 € im Monat pro Domain und ist monatlich kündbar. Du brauchst Outbound, E-Mail-Nurturing oder eine feste Person, die das Ergebnis verantwortet? Unser Enterprise-Team arbeitet wie eine Boutique-Agentur auf demselben System.
 

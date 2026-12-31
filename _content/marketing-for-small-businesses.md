@@ -7,7 +7,7 @@ Marketing for small businesses is everything that helps potential customers find
 
 ## What is marketing for small businesses?
 
-Marketing for small businesses is the combination of strategy, the right channels and execution that makes a small company visible and wins new customers. It is not about being everywhere at once, but about being where your audience really is. That is exactly the opportunity for local businesses and small teams: with focus, you beat bigger competitors, even on a small budget.
+Marketing for small businesses is the combination of strategy, the right channels and execution that makes a small company visible and wins new customers. Be where your audience really is. That is exactly the opportunity for local businesses and small teams: with focus, you beat bigger competitors, even on a small budget.
 
 ## Why marketing pays off for small businesses
 
@@ -31,7 +31,7 @@ Search engine optimisation makes sure customers find you on Google without payin
 
 ## Step 5: Content and social media
 
-Social media lets you reach your audience where they already spend time. Pick the platform that fits your offer instead of broadcasting on every platform at once. For many B2B providers LinkedIn is ideal, for visual offers Instagram or TikTok tend to work better. Create engaging posts regularly, share visual content such as infographics and interact with your community instead of only posting. Social media marketing lives on dialogue, not pure reach.
+Social media lets you reach your audience where they already spend time. Pick the platform that fits your offer instead of broadcasting on every platform at once. For many B2B providers LinkedIn is ideal, for visual offers Instagram or TikTok tend to work better. Create engaging posts regularly, share visual content such as infographics and interact with your community instead of only posting. Social media marketing lives on dialogue.
 
 ## Step 6: Email marketing and customer loyalty
 

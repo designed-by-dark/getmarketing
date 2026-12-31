@@ -37,7 +37,7 @@ A plan only helps if someone carries it out. That is usually where marketing sta
 
 ## What makes a good marketing plan?
 
-- **Based on data, not templates.** Real search demand and real competitors.
+- **Based on real data.** Real search demand and real competitors.
 - **Prioritised.** Three things done well beat ten things started.
 - **Concrete.** Named pages and posts, not "do more content".
 - **Measurable.** A baseline and a few KPIs that matter for enquiries.

@@ -7,7 +7,7 @@ B2B-Leadgenerierung ist der Prozess, mit dem du passende Unternehmen findest und
 
 ## Was ist B2B-Leadgenerierung?
 
-Leadgenerierung, im Englischen auch B2B Lead Generation genannt, ist der Prozess, Interessenten anzuziehen und in Leads zu verwandeln, also in Kontakte, die ihr Interesse an deinem Angebot durch die Freigabe ihrer Kontaktdaten zeigen. Ein Lead ist somit ein Interessent, den du kontaktieren darfst. Leadgenerierung im B2B unterscheidet sich vom Endkundengeschäft, weil die Kaufentscheidung länger dauert, mehrere Entscheider beteiligt sind und die Qualität der Leads wichtiger ist als die reine Menge. Das Ziel sind nicht möglichst viele Kontakte, sondern die richtigen potenziellen Kunden für dein Unternehmen, die auch tatsächlich kaufen.
+Leadgenerierung, im Englischen auch B2B Lead Generation genannt, ist der Prozess, Interessenten anzuziehen und in Leads zu verwandeln, also in Kontakte, die ihr Interesse an deinem Angebot durch die Freigabe ihrer Kontaktdaten zeigen. Ein Lead ist somit ein Interessent, den du kontaktieren darfst. Leadgenerierung im B2B unterscheidet sich vom Endkundengeschäft, weil die Kaufentscheidung länger dauert, mehrere Entscheider beteiligt sind und die Qualität der Leads wichtiger ist als die reine Menge. Das Ziel sind potenzielle Kunden, die am Ende auch wirklich kaufen.
 
 ## Warum Leadgenerierung so wichtig ist
 
@@ -43,7 +43,7 @@ Ein sauberes Lead Management und ein abgestimmter Funnel zwischen Marketing und 
 
 ## Die wichtigsten Methoden und Kanäle
 
-Diese Kanäle liefern verlässlich neue Leads. Du brauchst nicht alle, sondern die zwei oder drei Kanäle, die zu deiner Zielgruppe passen. Zusammen bilden sie deine digitale Leadgenerierung.
+Diese Kanäle liefern verlässlich neue Leads. Zwei oder drei Kanäle, die zu deiner Zielgruppe passen, reichen. Zusammen bilden sie deine digitale Leadgenerierung.
 
 ### SEO und Content Marketing
 
@@ -75,11 +75,11 @@ Die meisten Besucher gehen, ohne ein Formular auszufüllen. Tools, die Website L
 
 ## Was kostet ein B2B-Lead?
 
-Die Kosten pro Lead (Cost per Lead) schwanken stark, je nach Kanal, Branche und Qualität. Ein einfacher Website-Kontakt kann wenige Euro kosten, ein qualifizierter Entscheider-Termin schnell mehrere Hundert. Entscheidend ist nicht der Preis pro Lead allein, sondern das Verhältnis aus Kosten, Lead-Qualität und der Wahrscheinlichkeit, dass daraus ein Kunde wird. Outbound-Kanäle liefern oft schneller, aber teurer, während die organische Leadgenerierung länger braucht und dafür langfristig günstiger wird. Rechne immer den echten Cost per Lead über den gesamten Funnel, nicht nur die reinen Klickkosten. Nur so erkennst du, welcher Kanal im B2B-Bereich wirklich rentabel Leads generiert.
+Die Kosten pro Lead (Cost per Lead) schwanken stark, je nach Kanal, Branche und Qualität. Ein einfacher Website-Kontakt kann wenige Euro kosten, ein qualifizierter Entscheider-Termin schnell mehrere Hundert. Entscheidend ist das Verhältnis aus Kosten, Lead-Qualität und der Wahrscheinlichkeit, dass daraus ein Kunde wird. Outbound-Kanäle liefern oft schneller, aber teurer, während die organische Leadgenerierung länger braucht und dafür langfristig günstiger wird. Rechne immer den echten Cost per Lead über den gesamten Funnel. Nur so erkennst du, welcher Kanal im B2B-Bereich wirklich rentabel Leads generiert.
 
 ## B2B-Leads kaufen: wann es sich lohnt
 
-Gekaufte Leads können eine Pipeline kurzfristig füllen, bergen aber Risiken. Achte auf Herkunft und Aktualität der Daten, auf DSGVO-Konformität und darauf, ob die gekauften Leads wirklich zu deiner Zielgruppe passen. Ein reiner Adresskauf ist keine Leadgenerierung, sondern eine Liste. Am besten funktionieren gekaufte Leads als Ergänzung zu eigenen Kanälen, nie als alleinige Quelle für neue Leads.
+Gekaufte Leads können eine Pipeline kurzfristig füllen, bergen aber Risiken. Achte auf Herkunft und Aktualität der Daten, auf DSGVO-Konformität und darauf, ob die gekauften Leads wirklich zu deiner Zielgruppe passen. Gekaufte Adressen sind erst einmal nur eine Liste. Am besten funktionieren gekaufte Leads als Ergänzung zu eigenen Kanälen, nie als alleinige Quelle für neue Leads.
 
 ## Herausforderungen und wie du Streuverluste vermeidest
 
@@ -111,7 +111,7 @@ GetMarketing konzentriert sich auf den Teil der Leadgenerierung, der sich aufbau
 - **Fixes:** die technischen Probleme, die gute Seiten am Ranken hindern
 - **Seiten, die Nachfrage abholen:** Branchen-, Anwendungs- und Vergleichsseiten sowie Ratgeber, nach deiner Freigabe veröffentlicht
 - **LinkedIn-Entwürfe** für die Geschäftsführung, veröffentlicht nach deiner Freigabe
-- **Ein Monatsbericht** mit Anfragen, nicht nur mit Traffic
+- **Ein Monatsbericht** der Anfragen zählt
 
 Das kostet 249 € im Monat pro Domain und ist monatlich kündbar. Du brauchst Outbound, E-Mail-Nurturing oder eine feste Ansprechperson? Unser Enterprise-Team arbeitet wie eine Boutique-Agentur auf demselben System.
 
