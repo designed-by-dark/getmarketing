@@ -69,13 +69,6 @@
   pills.forEach(function (p) { p.addEventListener('click', function () { topics(p.getAttribute('data-k')); }); });
   topics('industrie');
 
-  var posts = [].slice.call(root.querySelectorAll('.cr-f')), names = [].slice.call(root.querySelectorAll('.cr .rd-ind button')), post = 0;
-  function pickPost(i) {
-    post = i;
-    posts.forEach(function (p, k) { p.classList.toggle('on', k === i); p.inert = k !== i; });
-    names.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i); });
-  }
-  names.forEach(function (b, i) { b.addEventListener('click', function () { pickPost(i); }); });
   function slide(s, d) {
     var im = [].slice.call(s.children), mid = s.scrollLeft + s.clientWidth / 2, at = 0;
     var c = im.map(function (x) { return x.offsetLeft - s.offsetLeft + x.offsetWidth / 2; });
@@ -84,9 +77,7 @@
     if (s.scrollLeft > s.scrollWidth - s.clientWidth - 4) at = im.length - 1;
     s.scrollTo({ left: c[(at + d + im.length) % im.length] - s.clientWidth / 2, behavior: still ? 'auto' : 'smooth' });
   }
-  posts.forEach(function (p) {
+  root.querySelectorAll('.cr-f').forEach(function (p) {
     p.querySelectorAll('.li-m > button').forEach(function (b, i) { b.addEventListener('click', function () { slide(p.querySelector('.cr-s'), i ? 1 : -1); }); });
   });
-  pickPost(0);
-  setInterval(function () { if (cur === 2 && visible && !hover && !manual) pickPost((post + 1) % posts.length); }, 3000);
 })();
