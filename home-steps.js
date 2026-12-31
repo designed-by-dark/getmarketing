@@ -20,8 +20,14 @@
     bar(go);
     if (go) timer = setTimeout(function () { show((cur + 1) % tabs.length); }, HOLD);
   }
+  /* tab images load only once their tab is close to being shown */
+  function load(i) {
+    [].forEach.call(panels[i].querySelectorAll('img[data-src]'), function (m) { m.src = m.getAttribute('data-src'); m.removeAttribute('data-src'); });
+  }
   function show(i) {
     cur = i;
+    if (i) load(i);
+    if (visible) load((i + 1) % panels.length);
     tabs.forEach(function (t, j) { t.setAttribute('aria-selected', j === i); t.tabIndex = j === i ? 0 : -1; });
     panels.forEach(function (p, j) { p.classList.toggle('on', j === i); p.inert = j !== i; });
     plan();
@@ -37,7 +43,7 @@
   box.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hover = true; plan(); } });
   box.addEventListener('pointerleave', function () { if (hover) { hover = false; plan(); } });
   box.addEventListener('click', function () { manual = true; plan(); });
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[es.length - 1].isIntersecting; plan(); }, { threshold: .3 }).observe(root);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[es.length - 1].isIntersecting; if (visible) load((cur + 1) % panels.length); plan(); }, { threshold: .3 }).observe(root);
   show(0);
 
   /* DE: Google Ads via DataForSEO, Germany, 18 Oct 2026. EN: same source, United States, 31 Dec 2026. */
@@ -70,15 +76,16 @@
     names.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i); });
   }
   names.forEach(function (b, i) { b.addEventListener('click', function () { pickPost(i); }); });
-  function step(p, d) {
-    var s = p.querySelector('.cr-s'), n = s.children.length, at = Math.round(s.scrollLeft / s.clientWidth);
-    s.scrollTo({ left: ((at + d + n) % n) * s.clientWidth, behavior: still ? 'auto' : 'smooth' });
+  function slide(s, d) {
+    var im = [].slice.call(s.children), mid = s.scrollLeft + s.clientWidth / 2, at = 0;
+    var c = im.map(function (x) { return x.offsetLeft - s.offsetLeft + x.offsetWidth / 2; });
+    c.forEach(function (x, i) { if (Math.abs(x - mid) < Math.abs(c[at] - mid)) at = i; });
+    if (s.scrollLeft < 4) at = 0;
+    if (s.scrollLeft > s.scrollWidth - s.clientWidth - 4) at = im.length - 1;
+    s.scrollTo({ left: c[(at + d + im.length) % im.length] - s.clientWidth / 2, behavior: still ? 'auto' : 'smooth' });
   }
   posts.forEach(function (p) {
-    var s = p.querySelector('.cr-s'), c = p.querySelector('.cr-n span');
-    if (!p.querySelector('.cr-n')) return;
-    if (c) s.addEventListener('scroll', function () { c.textContent = (Math.round(s.scrollLeft / s.clientWidth) + 1) + ' / ' + s.children.length; }, { passive: true });
-    p.querySelectorAll('.cr-n button').forEach(function (b, i) { b.addEventListener('click', function () { step(p, i ? 1 : -1); }); });
+    p.querySelectorAll('.li-m > button').forEach(function (b, i) { b.addEventListener('click', function () { slide(p.querySelector('.cr-s'), i ? 1 : -1); }); });
   });
   pickPost(0);
   setInterval(function () { if (cur === 2 && visible && !hover && !manual) pickPost((post + 1) % posts.length); }, 3000);
