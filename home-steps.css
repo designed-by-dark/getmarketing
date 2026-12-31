@@ -41,10 +41,15 @@
 .gd-c ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 7px; color: #3D4146; }
 .gd-c li { display: flex; justify-content: space-between; gap: 10px; } .gd-c li::after { content: "✓"; color: #1F7A4D; font-weight: 700; }
 .gd-c em { display: block; margin-top: 14px; padding: 9px; border-radius: 10px; background: var(--forest); color: #fff; font-style: normal; font-weight: 600; text-align: center; }
-/* 3 carousel */
-.st-v.cr { display: grid; place-items: center; }
-.cr-f { position: relative; width: min(100%, 270px); padding: 13px 13px 11px; border-radius: 18px; background: #fff; box-shadow: 0 24px 60px -24px rgba(16,24,20,.45); }
-.cr-f > p { margin: 0 0 10px; font-size: 13px; line-height: 1.5; color: #3D4146; } .cr-f > p b { display: block; color: #111; }
+/* 3 posts */
+.st-v.cr { display: grid; grid-template-rows: auto 1fr; gap: 16px; }
+.cr .rd-ind { justify-content: center; }
+.cr .rd-ind button { border-color: rgba(27,67,50,.25); color: var(--forest); }
+.cr .rd-ind button[aria-pressed=true] { background: var(--forest); border-color: var(--forest); color: #fff; }
+.cr-f { grid-area: 2 / 1; align-self: center; justify-self: center; display: grid; grid-template-columns: minmax(0, 1fr) 232px; gap: 20px; width: min(100%, 540px); padding: 18px; border-radius: 18px; background: #fff; box-shadow: 0 24px 60px -24px rgba(16,24,20,.45); visibility: hidden; opacity: 0; transition: opacity .3s; }
+.st-p.on .cr-f.on { visibility: visible; opacity: 1; }
+.cr-x { font-size: 14px; line-height: 1.55; color: #3D4146; } .cr-x > b { display: block; margin-bottom: 10px; font-size: 15px; color: #111; } .cr-x p { margin: 0 0 10px; font-size: inherit; line-height: inherit; }
+.cr-m { min-width: 0; }
 .cr-s { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 10px; }
 .cr-s::-webkit-scrollbar { display: none; }
 .cr-s img { flex: 0 0 100%; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; scroll-snap-align: start; }
@@ -60,8 +65,13 @@
 .rt-r i.up { background: var(--lime); color: var(--lime-ink); } .rt-r i.no { background: #FBE9E3; color: #9A3B1B; }
 .rt-n { margin-top: 8px; padding: 14px 17px; border-radius: 13px; background: var(--forest); color: rgba(255,255,255,.86); font-size: 13.5px; line-height: 1.55; }
 .rt-n b { display: block; margin-bottom: 3px; color: #fff; font-size: 16.5px; }
-/* systems line */
-.st-cms { margin-top: 18px; text-align: center; font-size: 15px; color: rgba(255,255,255,.7); }
+.rt-h a { font-size: 14px; font-weight: 600; color: var(--forest); }
+.rt-k { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.rt-k > div { padding: 12px 13px 13px; border-radius: 12px; background: #fff; font-size: 12.5px; line-height: 1.35; color: #5E6661; }
+.rt-k > div:first-child { background: var(--lime); color: var(--lime-ink); }
+.rt-k b { display: block; margin-bottom: 3px; font-size: 25px; letter-spacing: -.04em; line-height: 1.1; color: var(--lime-ink); }
+/* system line */
+.st-cms { margin: 22px auto 0; max-width: 62ch; text-align: center; font-size: 17px; line-height: 1.5; color: rgba(255,255,255,.74); text-wrap: balance; }
 .st-cms b { color: #fff; font-weight: 600; }
 /* time */
 .tm { padding: 96px 0; }
@@ -95,3 +105,11 @@
   .tm { padding: 64px 0; } .tm-a, .tm-b { padding: 26px 20px; border-radius: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .rd-b::before { animation: none; } .st.js .st-p, .tm-b li span { transition: none; } }
+.hero-row .hero-row { flex-direction: row; justify-content: center; }
+.btn-see { display: inline-flex; align-items: center; justify-content: center; padding: 15px 24px; border-radius: 12px; border: 1px solid rgba(255,255,255,.28); color: #fff; font-weight: 600; font-size: 16px; text-decoration: none; transition: border-color .2s, background .2s; }
+.btn-see:hover { border-color: rgba(255,255,255,.6); background: rgba(255,255,255,.06); }
+@media (max-width: 700px) {
+  .hero-row .hero-row { flex-direction: column; align-items: stretch; }
+  .cr-f { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 15px; align-self: start; } .cr-m { width: 200px; margin: 0 auto; }
+  .rt-k b { font-size: 20px; } .rt-k > div { padding: 10px 9px; font-size: 11.5px; }
+}
