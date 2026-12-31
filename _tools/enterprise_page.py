@@ -77,7 +77,7 @@ ENT_CSS = """<style>
   .ai-card { border-radius: 24px; padding: 32px; }
   .ai-bad { background: #ECECE8; color: #6B706C; }
   .ai-good { background: radial-gradient(420px 220px at 100% 0%, rgba(82,183,136,.35), transparent 70%), var(--deep); color: #fff; box-shadow: 0 30px 60px -36px rgba(13,29,21,.55); }
-  .ai-card small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .ai-card small { display: block; font-size: 15px; font-weight: 700; letter-spacing: 0; }
   .ai-bad small { color: #8A8F8B; }
   .ai-good small { color: var(--lime); }
   .ai-card blockquote { margin: 16px 0 0; font-size: clamp(18px, 1.7vw, 22px); line-height: 1.45; letter-spacing: -0.01em; }
@@ -207,7 +207,7 @@ C = {
   wf_h='Was wir für dich <em>automatisieren</em>&nbsp;könnten',
   wf_sub="Ein paar Ideen für den Anfang. Nach der Diagnose entscheiden wir gemeinsam, was für dein Unternehmen Sinn&nbsp;ergibt.",
   wf=[
-   ("CONTENT", "Aus Fachwissen wird Content", "Artikel und Ratgeber aus dem, was dein Team schon weiß: Unterlagen, Präsentationen,&nbsp;Vertriebsgespräche.",
+   ("CONTENT", "Aus Fachwissen wird Content", "Artikel und Ratgeber aus dem, was dein Team schon weiß: Unterlagen, Präsentationen, Vertriebsgespräche.",
     '<div class="wf-ui wf-dark"><small>Input → Entwürfe</small><ul class="wf-rows"><li>Notizen aus dem Vertrieb<em class="ok">3 Themen</em></li><li>Produktblatt<em class="ok">1 Ratgeber</em></li><li>FAQ aus dem Support<em class="off">Geplant</em></li></ul><div class="wf-chips"><span>Website</span><span>LinkedIn</span><span>Newsletter</span></div></div>'),
    ("LINKEDIN", "LinkedIn für die Geschäftsführung", "Jede Woche Posts mit fertigem Visual, in der Sprache eurer&nbsp;Geschäftsführung.",
     '<div class="wf-ui wf-light"><small>Diese Woche</small><div class="wf-prod"><i></i><div><b>Post + Visual</b><span>Geschäftsführung</span></div></div><ul class="wf-rows"><li>Di · Learning aus einem Projekt<em class="gr">Fertig</em></li><li>Do · Kundenfrage<em class="gr">Entwurf</em></li></ul></div>'),
@@ -309,7 +309,6 @@ def enquiry(lang):
     return f'''<section id="{f["id"]}" class="lead-section">
   <div class="wrap lead-panel">
     <div class="lead-copy reveal">
-      <span class="eyebrow">{f["eyebrow"]}</span>
       <h2>{f["h"]}</h2>
       <p class="intro">{f["intro"]}</p>
       <ul class="lead-gets">{gets}</ul>
@@ -346,7 +345,7 @@ def build(lang, faq_items):
              f'<g class="g-grid">{grid}</g><path class="g-area" d="M0 340 C 420 335, 720 260, 1000 12 L1000 360 L0 360 Z" fill="url(#gFillE)"/>'
              '<path class="g-line" pathLength="1" d="M0 340 C 420 335, 720 260, 1000 12" fill="none"/></svg></div>'
              f'{reviews(lang)}</div></section>')
-    wf = "".join(f'<article class="wf"><div class="wf-txt"><span class="wf-tag">{t}</span><h3>{h}</h3><p>{p}</p></div>{ui}</article>' for t, h, p, ui in c["wf"])
+    wf = "".join(f'<article class="wf"><div class="wf-txt"><h3>{h}</h3><p>{p}</p></div>{ui}</article>' for t, h, p, ui in c["wf"])
     workflows = f'<section class="ent-sec" id="workflows"><div class="wrap">{head(c["wf_h"], c["wf_sub"])}<div class="wf-grid reveal">{wf}</div></div></section>'
     def card(cls, d):
         lab, txt, flags = d

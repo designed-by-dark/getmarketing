@@ -111,7 +111,7 @@ CSS = """<style>
 
 def section(cards, lang, head=None):
     e = lambda s: html.escape(s, quote=False)
-    items = "".join(f'<a class="rel-card" href="{u}"><small>{e(k)}</small><b>{e(n)}</b><p>{e(t)}</p><em>{L[lang]["more"]}&nbsp;→</em></a>'
+    items = "".join(f'<a class="rel-card" href="{u}"><b>{e(n)}</b><p>{e(t)}</p><em>{L[lang]["more"]}&nbsp;→</em></a>'
                     for u, k, n, t in cards)
     return (f'{CSS}<section class="rel-sec" id="related"><div class="wrap"><h2>{head or L[lang]["head"]}</h2>'
             f'<div class="rel-grid{" rel-4" if len(cards) == 4 else ""} reveal">{items}</div></div></section>')

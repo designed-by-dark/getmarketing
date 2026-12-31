@@ -76,7 +76,7 @@ def faq_section(lang, items=None, sec_id="faq"):
     k, h2 = HEAD[lang]
     det = "".join(f'<details{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(items))
     return (f'<section class="lp-sec lp-faq" id="{sec_id}"><div class="wrap lp-faq-grid"><div class="lp-faq-head reveal">'
-            f'<span class="lp-k">{k}</span><h2>{h2}</h2></div><div class="lp-faq-list">{det}</div></div></section>')
+            f'<h2>{h2}</h2></div><div class="lp-faq-list">{det}</div></div></section>')
 
 
 def faq_ld(lang, items=None):

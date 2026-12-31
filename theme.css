@@ -727,3 +727,10 @@ footer .ft-social a:hover, footer .ft-social a:focus-visible { background: rgba(
   .cms-item:nth-child(odd) .cms-tip::after { left: 40px; right: auto; }
   .cms-item:nth-child(even) .cms-tip::after { left: auto; right: 33px; }
 }
+
+/* phones: long words and links never push the page wider than the screen */
+@media (max-width: 700px) {
+  .legal, .legal a { overflow-wrap: anywhere; }
+  .lp-split-grid > * { min-width: 0; }
+  .lp-split-body h2, .lp-split-head h2 { font-size: 25px; overflow-wrap: break-word; }
+}

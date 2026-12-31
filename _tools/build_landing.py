@@ -65,7 +65,7 @@ def features_html(f, lang):
   <figure class="lx-shot"><img src="{img}" alt="{esc(L[lang]["shot_alt"].format(it["title"]))}" width="1920" height="1060" loading="{"eager" if i == 0 else "lazy"}" decoding="async"></figure>
 </div>''')
     return f'''<section class="lp-sec lx-feat" id="features"><div class="wrap">
-  <div class="sec-head reveal">{f'<span class="lp-k">{esc(f["eyebrow"])}</span>' if f.get("eyebrow") else ""}<h2>{esc(f["h2"])}</h2>{f'<p>{esc(f["sub"])}</p>' if f.get("sub") else ""}</div>
+  <div class="sec-head reveal"><h2>{esc(f["h2"])}</h2>{f'<p>{esc(f["sub"])}</p>' if f.get("sub") else ""}</div>
   <div class="lx-tabs reveal"><div class="lx-tablist" role="tablist">{tabs}</div>
   {"".join(panes)}</div>
   <p class="lx-ex">{L[lang]["ex"]}</p>
@@ -95,7 +95,7 @@ def cases_html(cs, lang):
         sector = re.sub(r"<[^>]+>", "", c["tag"][lang]).split("·")[0].strip()
         bars = "".join(f'<i style="height:{h}%"></i>' for h in (28, 34, 31, 45, 52, 61, 74, 92))
         cards.append(f'''<a class="lx-case" href="{CASE_BASE[lang]}{c["slug"][lang]}/">
-  <div class="lx-case-top"><small>{esc(sector)}</small><b>{esc(n)}</b><span>{esc(re.sub(r"<[^>]+>", "", lab))}</span><div class="lx-bars" aria-hidden="true">{bars}</div></div>
+  <div class="lx-case-top"><b>{esc(n)}</b><small>{esc(sector)}</small><span>{esc(re.sub(r"<[^>]+>", "", lab))}</span><div class="lx-bars" aria-hidden="true">{bars}</div></div>
   <div class="lx-case-body"><p>{c["card"][lang]}</p><em>{L[lang]["case_more"]}&nbsp;→</em></div>
 </a>''')
     return (f'<section class="lp-sec lx-cases"><div class="wrap"><div class="sec-head reveal"><h2>{esc(cs["h2"])}</h2></div><div class="lx-case-grid reveal">{"".join(cards)}</div>'
@@ -149,7 +149,7 @@ def explainer_html(e):
 
 def faq_html(faq, lang, short):
     items = "".join(f'<details{" open" if i == 0 else ""}><summary>{esc(q["q"])}</summary><p>{txt(q["a"])}</p></details>' for i, q in enumerate(faq))
-    return (f'<section class="lp-sec lp-faq" id="faq"><div class="wrap lp-faq-grid"><div class="lp-faq-head reveal"><span class="lp-k">{L[lang]["faq_k"]}</span>'
+    return (f'<section class="lp-sec lp-faq" id="faq"><div class="wrap lp-faq-grid"><div class="lp-faq-head reveal">'
             f'<h2>{esc(L[lang]["faq_h"].format(short))}</h2></div><div class="lp-faq-list">{items}</div></div></section>')
 
 
@@ -191,7 +191,7 @@ def build(slug, d):
 <link rel="stylesheet" href="/home-hero.css?v=17" />
 <link rel="stylesheet" href="/theme.css?v=33" />
 <link rel="stylesheet" href="/landing.css?v=4" />
-<link rel="stylesheet" href="/lx.css?v=8" />
+<link rel="stylesheet" href="/lx.css?v=9" />
 {ld_html}
 <script defer src="/site.js?v=8"></script>
 <script defer src="/home.js?v=11"></script>
@@ -205,7 +205,6 @@ def build(slug, d):
 
 <header class="hero hero-light lp-hero lx-hero">
   <div class="wrap">
-    {f'<span class="lx-eyebrow">{esc(hero["eyebrow"])}</span>' if hero.get("eyebrow") else ""}
     <h1>{hero_h1(hero["h1"], hero.get("highlight"))}</h1>
     <p class="sub">{esc(hero["sub"])}</p>
     <div class="hero-row">
