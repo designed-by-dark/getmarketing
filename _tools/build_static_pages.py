@@ -346,7 +346,7 @@ def enterprise(lang):
             ("What access do you need?", "For the diagnosis, read access to Google Search Console is enough. Write access to your CMS only comes later, when the first changes are approved. Everything is set up step by&nbsp;step."),
             ("Can you work with our developer or freelancer?", "Yes. We brief your own freelancer or developer, and they keep doing the parts they already&nbsp;do."),
             ("Do you also run ads?", "Yes, Google Ads and Google Shopping are available as an add-on in Enterprise. They are not part of the&nbsp;software."),
-            ("Who is behind it?", "Darya Kablash, with more than 8 years in B2B marketing in the DACH region and over 55 completed projects. Every Enterprise client works with her directly, not with&nbsp;juniors.")]
+            ("Who is behind it?", "Darya Kablash, with more than 8 years in B2B marketing in the DACH region and over 60 completed projects. Every Enterprise client works with her directly, not with&nbsp;juniors.")]
         import enterprise_page
         enterprise_page.build(lang, faq_items)
     else:
@@ -356,7 +356,7 @@ def enterprise(lang):
             ("Welche Zugänge braucht ihr?", "Für die Diagnose reicht ein Lesezugriff auf die Google Search Console. Schreibzugriff auf dein CMS kommt erst später, wenn die ersten Änderungen freigegeben sind. Alles wird Schritt für Schritt&nbsp;eingerichtet."),
             ("Arbeitet ihr mit unserem Entwickler oder Freelancer zusammen?", "Ja. Wir briefen deinen eigenen Freelancer oder Entwickler, und er macht weiter, was er schon&nbsp;macht."),
             ("Schaltet ihr auch Werbung?", "Ja, Google Ads und Google Shopping gibt es bei Enterprise als Add-on. In der Software sind sie nicht&nbsp;enthalten."),
-            ("Wer steckt dahinter?", "Darya Kablash, mit mehr als 8 Jahren B2B-Marketing im DACH-Raum und über 55 abgeschlossenen Projekten. Jeder Enterprise-Kunde arbeitet direkt mit ihr, nicht mit&nbsp;Junioren.")]
+            ("Wer steckt dahinter?", "Darya Kablash, mit mehr als 8 Jahren B2B-Marketing im DACH-Raum und über 60 abgeschlossenen Projekten. Jeder Enterprise-Kunde arbeitet direkt mit ihr, nicht mit&nbsp;Junioren.")]
         import enterprise_page
         enterprise_page.build(lang, faq_items)
 

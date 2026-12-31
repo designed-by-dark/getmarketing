@@ -7,7 +7,7 @@ Bei der KI-Marketing-Automatisierung übernehmen KI-Agenten die wiederkehrende A
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
-55+ Projekte in SEO, LinkedIn und KI-Automatisierung · Sondermaschinenbauer: +96 % Sichtbarkeit
+60+ Projekte in SEO, LinkedIn und KI-Automatisierung · Sondermaschinenbauer: +96 % Sichtbarkeit
 
 ## Agenten und Regeln: zwei Arten der Automatisierung
 

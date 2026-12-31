@@ -7,7 +7,7 @@ AI marketing automation lets AI agents run the recurring work behind your visibi
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 
-55+ projects in SEO, LinkedIn and AI automation · special-machinery maker: +96% visibility
+60+ projects in SEO, LinkedIn and AI automation · special-machinery maker: +96% visibility
 
 ## How AI agents differ from rule-based automation
 

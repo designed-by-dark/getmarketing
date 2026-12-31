@@ -7,7 +7,7 @@ Marketing auslagern heißt, dass ein externer Partner die Arbeit macht und du di
 
 [ Website kostenlos prüfen ] · oder [ Kostenlose Diagnose anfragen ] für Enterprise
 
-Monatlich kündbar · Inhalte bleiben nach der Kündigung online · Methode aus über 55 Projekten
+Monatlich kündbar · Inhalte bleiben nach der Kündigung online · Methode aus über 60 Projekten
 
 ## Was beim Auslagern von Marketing passiert
 

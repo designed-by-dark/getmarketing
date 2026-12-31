@@ -7,7 +7,7 @@ An AI marketing manager takes over the recurring tasks a marketing manager in a 
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 
-55+ projects in SEO, LinkedIn and AI automation · 383,000 organic visitors a month for an online jewellery shop · 6M+ organic visitors across client projects
+60+ projects in SEO, LinkedIn and AI automation · 383,000 organic visitors a month for an online jewellery shop · 6M+ organic visitors across client projects
 
 ## The to-do list of a marketing manager in a small company
 

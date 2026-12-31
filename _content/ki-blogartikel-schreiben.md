@@ -7,7 +7,7 @@ Blogartikel mit KI zu schreiben lohnt sich, wenn die KI den Entwurf liefert und 
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
-Methode aus über 55 Projekten · über 6 Mio. organische Besucher in Kundenprojekten · Jeder Beitrag geht erst nach deiner Freigabe live
+Methode aus über 60 Projekten · über 6 Mio. organische Besucher in Kundenprojekten · Jeder Beitrag geht erst nach deiner Freigabe live
 
 ## Warum viele KI-Blogartikel keine Besucher bringen
 

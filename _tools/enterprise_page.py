@@ -144,9 +144,9 @@ C = {
   btn="Book a free diagnosis", dare='Prefer the software? <a href="/pricing/">See pricing&nbsp;→</a>',
   hx=[("Visibility", "+96%", "One B2B client, SISTRIX index"), ("LinkedIn post", "Ready to post", ""), ("Draft check", "", ""), ("New article", "Live in your CMS", "")],
   hx_chk=["Facts", "Your voice", "SEO"],
-  proof_h='Built on <em>55+ projects</em>, not on&nbsp;prompts',
+  proof_h='Built on <em>60+ projects</em>, not on&nbsp;prompts',
   proof_sub='Every Enterprise client works directly with Darya Kablash. Most clients stay anonymous; the numbers come from the respective&nbsp;projects. <a class="cs-all" href="/case-studies/">All case studies&nbsp;→</a>',
-  stats=[("55+", "Completed projects in B2B and e-commerce"), ("383,943", "Organic visitors a month, one online shop"), ("+96%", "Visibility, one B2B client"), ("~200", "Courses sold a month via Google")],
+  stats=[("60+", "Completed projects in B2B and e-commerce"), ("383,943", "Organic visitors a month, one online shop"), ("+96%", "Visibility, one B2B client"), ("~200", "Courses sold a month via Google")],
   wf_h='What we could <em>automate</em> for&nbsp;you',
   wf_sub="A few ideas to start with. After the diagnosis we decide together what makes sense for your&nbsp;company.",
   wf=[
@@ -201,9 +201,9 @@ C = {
   btn="Kostenlose Diagnose anfragen", dare='Lieber die Software? <a href="/de/preise/">Preise ansehen&nbsp;→</a>',
   hx=[("Sichtbarkeit", "+96 %", "Ein B2B-Kunde, SISTRIX-Index"), ("LinkedIn-Post", "Bereit zum Posten", ""), ("Entwurf geprüft", "", ""), ("Neuer Artikel", "Live im CMS", "")],
   hx_chk=["Fakten", "Deine Sprache", "SEO"],
-  proof_h='Gebaut auf <em>55+ Projekten</em>, nicht auf&nbsp;Prompts',
+  proof_h='Gebaut auf <em>60+ Projekten</em>, nicht auf&nbsp;Prompts',
   proof_sub='Jeder Enterprise-Kunde arbeitet direkt mit Darya Kablash. Die meisten Kunden bleiben anonym, die Zahlen stammen aus den jeweiligen&nbsp;Projekten. <a class="cs-all" href="/de/referenzen/">Alle Referenzen&nbsp;→</a>',
-  stats=[("55+", "Abgeschlossene Projekte in B2B und E-Commerce"), ("383.943", "Organische Besucher im Monat, ein Onlineshop"), ("+96 %", "Sichtbarkeit, ein B2B-Kunde"), ("~200", "Verkaufte Kurse im Monat über Google")],
+  stats=[("60+", "Abgeschlossene Projekte in B2B und E-Commerce"), ("383.943", "Organische Besucher im Monat, ein Onlineshop"), ("+96 %", "Sichtbarkeit, ein B2B-Kunde"), ("~200", "Verkaufte Kurse im Monat über Google")],
   wf_h='Was wir für dich <em>automatisieren</em>&nbsp;könnten',
   wf_sub="Ein paar Ideen für den Anfang. Nach der Diagnose entscheiden wir gemeinsam, was für dein Unternehmen Sinn&nbsp;ergibt.",
   wf=[

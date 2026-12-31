@@ -7,7 +7,7 @@ SaaS-Marketing folgt eigenen Regeln, weil Käufer Tools selbst vergleichen und o
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
-+105 % Nicht-Marken-Klicks in zwei Monaten für ein KI-Software-Startup · Platz 1 bei wichtigen Produktbegriffen für einen B2B-Softwarehändler · Methode aus über 55 Projekten
++105 % Nicht-Marken-Klicks in zwei Monaten für ein KI-Software-Startup · Platz 1 bei wichtigen Produktbegriffen für einen B2B-Softwarehändler · Methode aus über 60 Projekten
 
 ## Was SaaS-Marketing von anderem Marketing unterscheidet
 

@@ -384,7 +384,7 @@ def build_page(p, pages):
     notes = cta_buttons(hero_cta, lang)[1] if hero_cta else []
     labels = re.findall(r"\[\s*([^\]]+?)\s*\]", hero_cta or "")
     btn = labels[0] if labels and "plan" not in labels[0].lower() else L["btn"]
-    # proof line right after the hero CTA ("55+ projects · 383,000 ...")
+    # proof line right after the hero CTA ("60+ projects · 383,000 ...")
     proof = ""
     if body and body[0][0] == "p" and "·" in " ".join(body[0][1]) and re.search(r"\d", " ".join(body[0][1])):
         proof = "".join(f"<li>{inline(x.strip())}</li>" for x in " ".join(body[0][1]).split("·")); body = body[1:]
