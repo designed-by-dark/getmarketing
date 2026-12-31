@@ -145,7 +145,7 @@ C = {
   hx=[("Visibility", "+96%", "One B2B client, SISTRIX index"), ("LinkedIn post", "Ready to post", ""), ("Draft check", "", ""), ("New article", "Live in your CMS", "")],
   hx_chk=["Facts", "Your voice", "SEO"],
   proof_h='Built on <em>55+ projects</em>, not on&nbsp;prompts',
-  proof_sub='Every Enterprise client works directly with Darya Kablash. We don’t name clients; the numbers come from the respective&nbsp;projects. <a class="cs-all" href="/case-studies/">All case studies&nbsp;→</a>',
+  proof_sub='Every Enterprise client works directly with Darya Kablash. Most clients stay anonymous; the numbers come from the respective&nbsp;projects. <a class="cs-all" href="/case-studies/">All case studies&nbsp;→</a>',
   stats=[("55+", "Completed projects in B2B and e-commerce"), ("383,943", "Organic visitors a month, one online shop"), ("+96%", "Visibility, one B2B client"), ("~200", "Courses sold a month via Google")],
   wf_h='What we could <em>automate</em> for&nbsp;you',
   wf_sub="A few ideas to start with. After the diagnosis we decide together what makes sense for your&nbsp;company.",
@@ -202,7 +202,7 @@ C = {
   hx=[("Sichtbarkeit", "+96 %", "Ein B2B-Kunde, SISTRIX-Index"), ("LinkedIn-Post", "Bereit zum Posten", ""), ("Entwurf geprüft", "", ""), ("Neuer Artikel", "Live im CMS", "")],
   hx_chk=["Fakten", "Deine Sprache", "SEO"],
   proof_h='Gebaut auf <em>55+ Projekten</em>, nicht auf&nbsp;Prompts',
-  proof_sub='Jeder Enterprise-Kunde arbeitet direkt mit Darya Kablash. Kundennamen nennen wir nicht, die Zahlen stammen aus den jeweiligen&nbsp;Projekten. <a class="cs-all" href="/de/referenzen/">Alle Referenzen&nbsp;→</a>',
+  proof_sub='Jeder Enterprise-Kunde arbeitet direkt mit Darya Kablash. Die meisten Kunden bleiben anonym, die Zahlen stammen aus den jeweiligen&nbsp;Projekten. <a class="cs-all" href="/de/referenzen/">Alle Referenzen&nbsp;→</a>',
   stats=[("55+", "Abgeschlossene Projekte in B2B und E-Commerce"), ("383.943", "Organische Besucher im Monat, ein Onlineshop"), ("+96 %", "Sichtbarkeit, ein B2B-Kunde"), ("~200", "Verkaufte Kurse im Monat über Google")],
   wf_h='Was wir für dich <em>automatisieren</em>&nbsp;könnten',
   wf_sub="Ein paar Ideen für den Anfang. Nach der Diagnose entscheiden wir gemeinsam, was für dein Unternehmen Sinn&nbsp;ergibt.",
@@ -250,6 +250,12 @@ C = {
        ["Freelancer", "Wechseln ständig, niemand kontrolliert sie", "Ein System mit fester Verantwortung. Deinen Freelancer briefen wir&nbsp;mit"],
        ["Berater, ca. 7.000 € einmalig", "Teuer, Konzept ohne Umsetzung", "Die Diagnose ist kostenlos, die Umsetzung ist&nbsp;enthalten"]],
  ),
+}
+
+
+ENT_VOICE = {
+    "de": '<style>.ent-voice{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px 56px;align-items:center;margin:0;padding:clamp(28px,4.5vw,56px);background:#fff;border-radius:28px;box-shadow:var(--card-shadow)}.ent-voice img{width:220px;height:220px;border-radius:50%;object-fit:cover}.ent-voice blockquote{margin:0}.ent-voice .v-big{font-size:clamp(26px,3vw,40px);font-weight:600;letter-spacing:-.035em;line-height:1.12;color:#111}.ent-voice blockquote p+p{margin-top:18px;font-size:17px;line-height:1.6;color:#4A504C;text-wrap:pretty}.ent-voice figcaption{margin-top:22px;font-size:15px;line-height:1.5;color:#55595A}.ent-voice figcaption b{color:#111}@media (max-width:760px){.ent-voice{grid-template-columns:1fr}.ent-voice img{width:112px;height:112px}}</style><section class="ent-sec" id="kundenstimme"><div class="wrap"><figure class="ent-voice reveal"><img src="/img/kunden/petra-husemann.webp" width="320" height="320" loading="lazy" decoding="async" alt="Petra Husemann"><div><blockquote><p class="v-big">„Mein Team ist&nbsp;begeistert.“</p><p>„Als Musikunternehmen haben wir viele Dinge, die sich regelmäßig wiederholen, und uns war klar, dass wir vieles mit Hilfe von KI-Agenten automatisieren können, nur wussten wir nicht wie. Diesen Prozess hat Darya Kablash begleitet, von der Analyse, Wahl des Agenten bis hin zur Mitarbeiterschulung und dem Empowerment. […] Mein Team ist begeistert, schreibt Skills und wir sind auf dem Weg, viel mehr Zeit für Kontaktpflege und Neuakquise zu&nbsp;haben.“</p></blockquote><figcaption><b>Petra Husemann</b><br>Geschäftsführung, Motor Entertainment GmbH (motor.de)</figcaption></div></figure></div></section>',
+    "en": '<style>.ent-voice{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px 56px;align-items:center;margin:0;padding:clamp(28px,4.5vw,56px);background:#fff;border-radius:28px;box-shadow:var(--card-shadow)}.ent-voice img{width:220px;height:220px;border-radius:50%;object-fit:cover}.ent-voice blockquote{margin:0}.ent-voice .v-big{font-size:clamp(26px,3vw,40px);font-weight:600;letter-spacing:-.035em;line-height:1.12;color:#111}.ent-voice blockquote p+p{margin-top:18px;font-size:17px;line-height:1.6;color:#4A504C;text-wrap:pretty}.ent-voice figcaption{margin-top:22px;font-size:15px;line-height:1.5;color:#55595A}.ent-voice figcaption b{color:#111}@media (max-width:760px){.ent-voice{grid-template-columns:1fr}.ent-voice img{width:112px;height:112px}}</style><section class="ent-sec" id="client-voice"><div class="wrap"><figure class="ent-voice reveal"><img src="/img/kunden/petra-husemann.webp" width="320" height="320" loading="lazy" decoding="async" alt="Petra Husemann"><div><blockquote><p class="v-big">“My team is&nbsp;thrilled.”</p><p>“As a music company we have many things that repeat regularly. It was clear to us that AI agents could automate a lot of it, we just didn’t know how. Darya Kablash guided us through the process, from the analysis and the choice of agent to training and empowering our staff. […] My team is thrilled, writes skills, and we are on our way to having much more time for our contacts and for winning new&nbsp;business.”</p></blockquote><figcaption><b>Petra Husemann</b><br>Managing Director, Motor Entertainment GmbH (motor.de). Translated from&nbsp;German.</figcaption></div></figure></div></section>',
 }
 
 
@@ -354,7 +360,7 @@ def build(lang, faq_items):
            f'<a href="#{FORM[lang]["id"]}" class="btn-hero">{c["btn"]}</a></div></div></section>')
     it = S.split(c["it_h"], S.ul(c["it"]) + f'<p><a href="javascript:window.print()">{c["print_"]}</a></p>', k=c["it_k"], flip=True, sid="it")
     cmp = S.table(c["cmp_h"], c["cmp_head"], c["cmp"], k=c["cmp_k"])
-    body = "\n\n".join([ENT_CSS, workflows, quality, proof, steps, cta,
+    body = "\n\n".join([ENT_CSS, workflows, ENT_VOICE[lang], quality, proof, steps, cta,
                         '<div style="height:40px"></div>', it, cmp,
                         S.faq_section(lang, faq_items, sec_id="enterprise-faq"), enquiry(lang)])
     other = "de" if lang == "en" else "en"
