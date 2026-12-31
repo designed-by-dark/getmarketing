@@ -95,7 +95,7 @@
 .lx .lp-sec .sec-head p { max-width: 62ch; margin-left: 0; }
 .lx .lx-tablist { justify-content: flex-start; }
 .lx .lx-ex { text-align: left; }
-.lx .lx-hero:has(.lx-hero-shot) + .lx-feat { padding-top: 190px; }
+.lx .lx-hero:has(.lx-hero-shot) + .lx-feat { padding-top: 72px; }
 .lx .lx-case-top { display: flex; flex-direction: column; align-items: flex-start; }
 .lx .lx-case-top .lx-bars { position: static; align-self: flex-end; margin-top: auto; padding-top: 18px; }
 
@@ -151,3 +151,4 @@
 .lp-hero.gl-hero .hero-row { flex-direction: row; }
 .gl-body .lp-flip .lp-checks li::before { background-color: var(--lime); }
 .gl-body .lpc-steps, .gl-body .lpc-steps[style] { margin-top: 24px; }
+@media (max-width: 600px) { .lx .lx-hero:has(.lx-hero-shot) + .lx-feat { padding-top: 52px; } }
