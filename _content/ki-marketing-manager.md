@@ -3,7 +3,7 @@ DESCRIPTION: Ein KI-Marketing-Manager erledigt die Wochenliste im Marketing klei
 
 # KI-Marketing-Manager: die wöchentliche Aufgabenliste, erledigt
 
-Ein KI-Marketing-Manager übernimmt die wiederkehrenden Aufgaben, die eine Marketing-Managerin in einem kleinen Unternehmen jede Woche abarbeitet. Dazu gehören Rankings prüfen, Inhalte briefen und schreiben, Seiten aktualisieren, LinkedIn-Beiträge vorbereiten und berichten. GetMarketing macht das für Firmen ohne Marketingteam, und du gibst die Ergebnisse einmal pro Woche in einer kurzen Runde frei.
+Ein KI-Marketing-Manager ist eine Software für die wiederkehrenden Aufgaben, die eine Marketing-Managerin in einem kleinen Unternehmen jede Woche abarbeitet. Dazu gehören Rankings prüfen, Inhalte briefen und schreiben, Seiten aktualisieren, LinkedIn-Beiträge vorbereiten und berichten. GetMarketing macht das für Firmen ohne Marketingteam, und du gibst die Ergebnisse einmal pro Woche in einer kurzen Runde frei.
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 

@@ -6,11 +6,11 @@ DESCRIPTION: Google's official guidance, an analysis of 600,000 pages and our cl
 
 # Does Google penalise **AI content**?
 
-Google demotes content that does nothing for searchers, whether a person or an AI wrote it. Publish hundreds of interchangeable AI pages and you lose rankings. Use AI with real search data, your own expertise and human approval, and it ranks as well as a copywriter's work, at a much faster pace.
+AI content is not a reason for a Google penalty. Google demotes content that does nothing for searchers, whether a person or an AI wrote it. Publish hundreds of interchangeable AI pages and you lose rankings. Use AI with real search data, your own expertise and human approval, and it ranks as well as a copywriter's work, at a much faster pace.
 
-## What Google officially says about AI content
+## What does Google officially say about AI content?
 
-In February 2023, Google explained on its Search Central blog how it treats AI-generated content. The key sentence: appropriate use of AI or automation is not against Google's guidelines. Google rewards high-quality content, however it is produced. Automation used mainly to manipulate rankings violates its spam policies.
+Google allows AI content as long as it helps searchers. In February 2023 it explained on its Search Central blog how it treats AI-generated content. The key sentence: appropriate use of AI or automation is not against Google's guidelines. Google rewards high-quality content, however it is produced. Automation used mainly to manipulate rankings violates its spam policies.
 
 In March 2024, Google added a spam policy against scaled content abuse: large numbers of pages with no value for readers. Google states plainly that it makes no difference whether those pages were created with AI, through automation or by people. What gets punished is a pattern: many pages, little substance, with search traffic as the main goal.
 
@@ -28,7 +28,7 @@ Ahrefs took 100,000 random keywords, pulled the top 20 Google results for each, 
 
 Position 1 showed a slight tendency toward less AI text. The effect is weak, but it fits what Google says: the top spot goes to the page that answers a question best, and one prompt rarely gets you there. AI detectors also make mistakes, so read the numbers as a good approximation.
 
-## Why so much AI content still fails to rank
+## Why does so much AI content still fail to rank?
 
 Most AI texts fail before the first word is written. The usual process: someone types "write a blog post about X" into ChatGPT and publishes the result. The steps that decide rankings are missing.
 
@@ -47,7 +47,7 @@ We could not verify these claims independently. In the discussion under a [Linke
 
 The example still makes one thing clear: data research came before writing, every page answers a specific question, and the fact that AI wrote the text did not stop Google from showing it near the top.
 
-## How we use AI so content ranks
+## How do we use AI so content ranks?
 
 At GetMarketing, AI writes the first draft. Search data, your knowledge and your approval decide which page gets built, what it says and whether it goes live. More on the process: [AI blog writing](/ai-blog-writing/).
 
@@ -72,7 +72,7 @@ That is why we measure both: clicks and positions from Search Console, and every
 
 In both projects Google rewarded the pages because they were built for real searches, checked and improved over time.
 
-## Signs of AI content that causes problems
+## How do you spot AI content that causes problems?
 
 - Many pages in a short time, on topics hardly anyone searches for
 - Texts that read like a summary of the top 10 with nothing of their own to say

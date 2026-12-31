@@ -3,7 +3,7 @@ DESCRIPTION: B2B lead generation explained: process, MQL and SQL, the key channe
 
 # B2B lead generation: the complete guide to predictably more leads
 
-Every B2B company lives on its pipeline, and the pipeline starts with leads. Yet many companies rely on luck instead of a system and wonder why leads sometimes pour in and sometimes don't come at all. This guide shows how modern B2B lead generation works: from the definition to the key channels, cost per lead, qualification and the tools that hold it all together. By the end you'll know how to turn anonymous traffic into high-quality leads and hand those leads cleanly to sales, so prospects predictably become customers.
+B2B lead generation is the process of finding companies that fit your offer and turning them into enquiries. Yet many companies rely on luck instead of a system and wonder why leads sometimes pour in and sometimes don't come at all. This guide shows how modern B2B lead generation works: from the definition to the key channels, cost per lead, qualification and the tools that hold it all together. By the end you'll know how to turn anonymous traffic into high-quality leads and hand those leads cleanly to sales, so prospects predictably become customers.
 
 ## What is B2B lead generation?
 

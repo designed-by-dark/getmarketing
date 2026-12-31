@@ -3,7 +3,7 @@ DESCRIPTION: Inbound vs outbound, 10 proven B2B lead generation strategies, lead
 
 # B2B Lead Generation Strategies That Actually Build Pipeline
 
-Every B2B company lives or dies by its pipeline, and pipeline starts with leads. Yet most teams chase the wrong leads, or generate leads they never follow up. This guide walks through the B2B lead generation strategies that consistently work, how to qualify the leads you get, and how to measure whether your lead generation is paying off. Whether you are a founder doing it all or a marketing team scaling up, these are the strategies that turn strangers into qualified leads and qualified leads into revenue.
+A B2B lead generation strategy is a fixed plan for how companies that fit your offer find you and get in touch. Yet most teams chase the wrong leads, or generate leads they never follow up. This guide walks through the B2B lead generation strategies that consistently work, how to qualify the leads you get, and how to measure whether your lead generation is paying off. Whether you are a founder doing it all or a marketing team scaling up, these are the strategies that turn strangers into qualified leads and qualified leads into revenue.
 
 ## What is B2B lead generation?
 

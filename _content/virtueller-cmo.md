@@ -3,7 +3,7 @@ DESCRIPTION: Virtueller CMO, Fractional CMO, Interim-Marketingleiter, Agentur od
 
 # Virtueller CMO: fünf Wege zur Marketingleitung in Teilzeit
 
-Ein virtueller CMO verschafft deinem Unternehmen erfahrene Marketingleitung, ohne dass eine Führungskraft fest angestellt wird. Hinter dem Begriff stehen allerdings sehr unterschiedliche Modelle: virtuelle und Fractional CMOs, Interim-Marketingleiter, Agenturen und KI-basierte virtuelle CMOs. Hier siehst du, was jedes Modell kostet, was es in den ersten 90 Tagen liefert und zu welcher Phase deines Unternehmens es passt.
+Ein virtueller CMO ist eine erfahrene Marketingleitung für dein Unternehmen, ohne dass eine Führungskraft fest angestellt wird. Hinter dem Begriff stehen allerdings sehr unterschiedliche Modelle: virtuelle und Fractional CMOs, Interim-Marketingleiter, Agenturen und KI-basierte virtuelle CMOs. Hier siehst du, was jedes Modell kostet, was es in den ersten 90 Tagen liefert und zu welcher Phase deines Unternehmens es passt.
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 

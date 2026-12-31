@@ -3,7 +3,7 @@ DESCRIPTION: Marketing auslagern mit Plan: welche Aufgaben du abgibst, was im Ha
 
 # Marketing auslagern: was du abgibst und wie die Übergabe gelingt
 
-Marketing auslagern heißt, dass ein externer Partner die Arbeit macht und du die Entscheidungen behältst. Dieser Leitfaden richtet sich an Geschäftsführer und Inhaber, die ihr Marketing zum ersten Mal extern vergeben wollen. Du erfährst, welche Aufgaben sich eignen, wie die Übergabe abläuft, welche Risiken es gibt und was du vor der Unterschrift prüfen solltest.
+Ausgelagertes Marketing ist eine Aufteilung, bei der ein externer Partner die Arbeit macht und du die Entscheidungen behältst. Dieser Leitfaden richtet sich an Geschäftsführer und Inhaber, die ihr Marketing zum ersten Mal extern vergeben wollen. Du erfährst, welche Aufgaben sich eignen, wie die Übergabe abläuft, welche Risiken es gibt und was du vor der Unterschrift prüfen solltest.
 
 [ Website kostenlos prüfen ] · oder [ Kostenlose Diagnose anfragen ] für Enterprise
 

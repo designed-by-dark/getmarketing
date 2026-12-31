@@ -3,7 +3,7 @@ DESCRIPTION: An AI marketing manager works through the weekly to-do list of a sm
 
 # AI marketing manager: your weekly marketing to-do list, done
 
-An AI marketing manager takes over the recurring tasks a marketing manager in a small company works through each week: checking rankings, briefing and writing content, updating pages, preparing LinkedIn posts and reporting. GetMarketing does this for companies without a marketing team, and you approve the results in one short round each week.
+An AI marketing manager is software that takes over the recurring tasks a marketing manager in a small company works through each week: checking rankings, briefing and writing content, updating pages, preparing LinkedIn posts and reporting. GetMarketing does this for companies without a marketing team, and you approve the results in one short round each week.
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 

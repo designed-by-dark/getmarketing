@@ -3,7 +3,7 @@ DESCRIPTION: Marketing for small businesses: audience, positioning, website, SEO
 
 # Marketing for small businesses: strategies, channels, budget
 
-Marketing for small businesses decides whether potential customers find you or end up with your competitors. Many small business owners believe good marketing is expensive and complicated. It isn't: marketing doesn't have to be expensive if you know which channels fit your audience. This guide shows step by step how to build an effective strategy as a small business, with or without a big budget.
+Marketing for small businesses is everything that helps potential customers find you before they end up with your competitors. Many small business owners believe good marketing is expensive and complicated. It isn't: marketing doesn't have to be expensive if you know which channels fit your audience. This guide shows step by step how to build an effective strategy as a small business, with or without a big budget.
 
 ## What is marketing for small businesses?
 

@@ -3,7 +3,7 @@ DESCRIPTION: KI-Marketing-Automatisierung mit Agenten: Monitoring, Content-Produ
 
 # KI-Marketing-Automatisierung: Agenten erledigen, du gibst frei
 
-Bei der KI-Marketing-Automatisierung übernehmen KI-Agenten die wiederkehrende Arbeit hinter deiner Sichtbarkeit bei Google, in KI-Antworten und auf LinkedIn. Die Seite richtet sich an Unternehmen ohne eigene Marketingabteilung, die diese Arbeit trotzdem jede Woche erledigt haben wollen. Du erfährst, welche Workflows selbstständig laufen, wie die Freigabe funktioniert und wie GetMarketing das umsetzt.
+KI-Marketing-Automatisierung ist der Einsatz von KI-Agenten für die wiederkehrende Arbeit hinter deiner Sichtbarkeit bei Google, in KI-Antworten und auf LinkedIn. Die Seite richtet sich an Unternehmen ohne eigene Marketingabteilung, die diese Arbeit trotzdem jede Woche erledigt haben wollen. Du erfährst, welche Workflows selbstständig laufen, wie die Freigabe funktioniert und wie GetMarketing das umsetzt.
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 

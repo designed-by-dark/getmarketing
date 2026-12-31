@@ -2,6 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
+<script>
+/* English is the default. Visitors whose browser is set to German go to /de/, unless they chose English or come from one of our own pages. */
+(function () {
+  try {
+    var l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+    if (/^de\b/i.test(l) && localStorage.getItem('gm-lang') !== 'en' && document.referrer.indexOf(location.origin + '/') !== 0) location.replace('/de/' + location.search + location.hash);
+  } catch (e) {}
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
 <title>AI Marketing Team for Small Businesses | GetMarketing</title>
@@ -190,6 +199,7 @@
 <script defer src="/home.js?v=11"></script>
 <script defer src="/analytics.js?v=4"></script>
 <script defer src="/nav-menu.js?v=5"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "AI Marketing Team for Small Businesses | GetMarketing", "description": "GetMarketing fixes what costs your website visibility and builds the pages and posts that bring enquiries from Google, AI answers and LinkedIn.", "url": "https://getmarketing.team/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "GetMarketing", "url": "https://getmarketing.team/", "logo": "https://getmarketing.team/logo.jpg", "sameAs": ["https://www.linkedin.com/company/getmarketingteam/"]}}</script>
 </head>
 <body>
 
@@ -321,7 +331,7 @@
 <header class="hero hero-light">
   <div class="wrap">
     <h1><span class="h1-pre">You build your business.</span> Let your <span class="hl">AI marketing team</span> <span class="hl2">bring you&nbsp;customers.</span></h1>
-    <p class="sub">More enquiries from Google, AI answers and LinkedIn, without a marketing team. GetMarketing fixes your website, publishes the pages that rank and writes LinkedIn posts with a finished visual. You only&nbsp;approve.</p>
+    <p class="sub">More enquiries from Google, AI answers and LinkedIn, without a marketing team. GetMarketing is an AI marketing system that fixes your website, publishes the pages that rank and writes LinkedIn posts with a finished visual. You only&nbsp;approve.</p>
     <div class="hero-row">
       <div class="hero-row"><a href="https://app.getmarketing.team/registrieren" class="btn-hero">Analyse my website for free</a><a href="/demo/" class="btn-see">See how it works</a></div><p class="hero-facts hp-dare"><span class="hp-line"><span class="hp-faces" role="img" aria-label="Logos: Jing Röttger, Raphael Pilz and The Siss Bliss"><img src="/img/kunden/logo-jing-roettger.svg" alt="" width="96" height="96" decoding="async"><img src="/img/kunden/logo-raphael-pilz.svg" alt="" width="96" height="96" decoding="async"><img src="/img/kunden/logo-siss-bliss.webp" alt="" width="96" height="96" decoding="async"></span><b>Tested on 60+ real projects.</b></span> Sounds too good to be true? Let us prove you&nbsp;wrong.</p>
     </div>
@@ -510,26 +520,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-
-  /* Geo-redirect: send German-speaking visitors to de.html */
-  (function () {
-    // Don't redirect if user already chose English manually
-    if (localStorage.getItem('gm-lang') === 'en') return;
-    // Only check once per browser session
-    if (sessionStorage.getItem('gm-geo-done')) return;
-    sessionStorage.setItem('gm-geo-done', '1');
-    fetch('https://api.country.is/')
-      .then(function (r) { return r.json(); })
-      .then(function (d) {
-        if (['DE', 'AT', 'CH'].includes(d.country)) {
-          window.location.replace('/de/');
-        }
-      })
-      .catch(function () { /* fail silently, stay on English */ });
-  })();
-</script>
 
 </body>
 </html>

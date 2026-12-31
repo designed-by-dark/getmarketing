@@ -6,11 +6,11 @@ DESCRIPTION: Googles Richtlinien, eine Analyse von 600.000 Seiten und unsere Kun
 
 # Bestraft Google **KI-Content**?
 
-Google straft Inhalte ab, die Suchenden nichts bringen, egal ob ein Mensch oder eine KI sie geschrieben hat. Wer mit KI Hunderte austauschbare Seiten veröffentlicht, verliert Rankings. Wer KI mit echten Suchdaten, eigenem Fachwissen und einer Freigabe durch Menschen einsetzt, rankt genauso gut wie mit einem Texter und kommt deutlich schneller voran.
+KI-Content ist für Google kein Grund für eine Strafe. Abgewertet werden Inhalte, die Suchenden nichts bringen, egal ob ein Mensch oder eine KI sie geschrieben hat. Wer mit KI Hunderte austauschbare Seiten veröffentlicht, verliert Rankings. Wer KI mit echten Suchdaten, eigenem Fachwissen und einer Freigabe durch Menschen einsetzt, rankt genauso gut wie mit einem Texter und kommt deutlich schneller voran.
 
-## Was Google offiziell zu KI-Inhalten sagt
+## Was sagt Google offiziell zu KI-Inhalten?
 
-Im Februar 2023 hat Google im Search Central Blog erklärt, wie es mit KI-generierten Inhalten umgeht. Der zentrale Satz: Der angemessene Einsatz von KI oder Automatisierung verstößt nicht gegen Googles Richtlinien. Belohnt werden hochwertige Inhalte, unabhängig davon, wie sie entstanden sind. Gegen die Spam-Richtlinien verstößt Automatisierung, deren Hauptzweck die Manipulation von Rankings ist.
+Google erlaubt KI-Inhalte, solange sie den Suchenden helfen. Im Februar 2023 hat Google im Search Central Blog erklärt, wie es mit ihnen umgeht. Der zentrale Satz: Der angemessene Einsatz von KI oder Automatisierung verstößt nicht gegen Googles Richtlinien. Belohnt werden hochwertige Inhalte, unabhängig davon, wie sie entstanden sind. Gegen die Spam-Richtlinien verstößt Automatisierung, deren Hauptzweck die Manipulation von Rankings ist.
 
 Im März 2024 kam die Spam-Richtlinie gegen „Scaled Content Abuse“ dazu, also gegen massenhaft erstellte Seiten ohne Mehrwert für Leser. Google schreibt dazu ausdrücklich, dass es keine Rolle spielt, ob diese Seiten mit KI, durch Automatisierung oder von Menschen erstellt wurden. Bestraft wird ein Muster: viele Seiten, wenig Substanz, und das Hauptziel ist Suchtraffic.
 
@@ -28,7 +28,7 @@ Ahrefs hat für 100.000 zufällig ausgewählte Keywords jeweils die Top 20 der G
 
 Auf Platz 1 zeigte sich eine leichte Tendenz zu weniger KI-Anteil. Der Effekt ist schwach, passt aber zu dem, was Google sagt: Ganz oben landet die Seite, die eine Frage am besten beantwortet, und dafür reicht ein einzelner Prompt selten aus. KI-Detektoren arbeiten außerdem nicht fehlerfrei, die Zahlen sind deshalb als gute Annäherung zu lesen.
 
-## Warum so viel KI-Content trotzdem nicht rankt
+## Warum rankt so viel KI-Content trotzdem nicht?
 
 Die meisten KI-Texte scheitern schon, bevor das erste Wort geschrieben ist. Der typische Ablauf sieht so aus: Jemand tippt „Schreib einen Blogartikel über X“ in ChatGPT und veröffentlicht das Ergebnis. Dabei fehlen genau die Schritte, die über das Ranking entscheiden.
 
@@ -47,7 +47,7 @@ Unabhängig prüfen konnten wir diese Angaben nicht. In der Diskussion unter ein
 
 Etwas zeigt das Beispiel trotzdem deutlich: Vor dem Schreiben stand eine Datenrecherche, jede Seite beantwortet eine konkrete Frage, und dass die Texte von KI stammen, hat Google nicht davon abgehalten, sie weit oben zu zeigen.
 
-## Wie wir KI einsetzen, damit Inhalte ranken
+## Wie setzen wir KI ein, damit Inhalte ranken?
 
 Bei GetMarketing schreibt die KI den Entwurf vor. Welche Seite entsteht, was darauf steht und ob sie live geht, entscheiden Suchdaten, dein Wissen und deine Freigabe. Mehr zum Ablauf steht unter [KI-Blogartikel schreiben](/ki-blogartikel-schreiben/).
 
@@ -72,7 +72,7 @@ Deshalb messen wir beides: Klicks und Positionen aus der Search Console und jede
 
 In beiden Projekten hat Google die Seiten belohnt, weil sie auf echte Suchen zugeschnitten, geprüft und laufend verbessert wurden.
 
-## Woran du KI-Content erkennst, der Probleme macht
+## Woran erkennst du KI-Content, der Probleme macht?
 
 - Viele Seiten in kurzer Zeit, zu Themen, nach denen kaum jemand sucht
 - Texte, die sich wie eine Zusammenfassung der Top 10 lesen und keine eigene Aussage haben

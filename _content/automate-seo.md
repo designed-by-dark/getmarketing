@@ -3,7 +3,7 @@ DESCRIPTION: Automate SEO task by task: what runs safely on its own, what needs 
 
 # Automate SEO: what to hand to software and what to keep
 
-If you want to automate SEO, the useful question is which tasks can run on their own without hurting your rankings. This guide goes through the work task by task, shows where human judgement is still needed and ends with a step plan you can start this month. It is written for small teams that do SEO alongside everything else.
+SEO automation is the use of software for recurring SEO tasks such as audits, monitoring and drafts. The useful question is which tasks can run on their own without hurting your rankings. This guide goes through the work task by task, shows where human judgement is still needed and ends with a step plan you can start this month. It is written for small teams that do SEO alongside everything else.
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 

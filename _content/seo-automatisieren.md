@@ -3,7 +3,7 @@ DESCRIPTION: SEO automatisieren, Aufgabe für Aufgabe: was sicher allein läuft,
 
 # SEO automatisieren: welche Aufgaben Software übernehmen kann
 
-Wer SEO automatisieren will, muss vor allem wissen, welche Aufgaben ohne Risiko für die Rankings allein laufen dürfen. Dieser Ratgeber geht die Arbeit Aufgabe für Aufgabe durch, zeigt die Grenzen der Automatisierung und endet mit einem Stufenplan für den Einstieg. Er ist für kleine Teams geschrieben, die SEO neben dem Tagesgeschäft machen.
+SEO-Automatisierung ist der Einsatz von Software für wiederkehrende SEO-Aufgaben wie Prüfungen, Überwachung und Entwürfe. Wichtig ist vor allem, welche davon ohne Risiko für die Rankings allein laufen dürfen. Dieser Ratgeber geht die Arbeit Aufgabe für Aufgabe durch, zeigt die Grenzen der Automatisierung und endet mit einem Stufenplan für den Einstieg. Er ist für kleine Teams geschrieben, die SEO neben dem Tagesgeschäft machen.
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 

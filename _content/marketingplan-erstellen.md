@@ -3,7 +3,7 @@ DESCRIPTION: Marketingplan kostenlos erstellen, aus deiner Website und echten Su
 
 # Marketingplan erstellen: kostenlos und auf Basis echter Suchdaten
 
-Gib deine Website ein und bekomm einen Marketingplan, der auf echten Suchdaten beruht: worauf du dich konzentrieren solltest, welche Suchanfragen du gewinnen kannst und was in den nächsten Wochen veröffentlicht werden sollte. Kostenlos. Und wenn du willst, setzt GetMarketing ihn auch um.
+Ein Marketingplan ist eine Liste der nächsten Schritte für dein Marketing. Gib deine Website ein und bekomm deinen auf Basis echter Suchdaten: worauf du dich konzentrieren solltest, welche Suchanfragen du gewinnen kannst und was in den nächsten Wochen veröffentlicht werden sollte. Kostenlos. Und wenn du willst, setzt GetMarketing ihn auch um.
 
 [ Marketingplan erstellen ]
 
