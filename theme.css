@@ -734,3 +734,9 @@ footer .ft-social a:hover, footer .ft-social a:focus-visible { background: rgba(
   .lp-split-grid > * { min-width: 0; }
   .lp-split-body h2, .lp-split-head h2 { font-size: 25px; overflow-wrap: break-word; }
 }
+
+/* results card: the curve has its own strip below the numbers and never crosses text */
+.growth { min-height: 0; padding-bottom: 210px; }
+.growth .g-stats { margin-bottom: 0; }
+.g-curve { height: 180px; }
+@media (max-width: 900px) { .growth { min-height: 0; padding-bottom: 140px; } .g-curve { height: 116px; } }
