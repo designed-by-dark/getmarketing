@@ -11,11 +11,11 @@ LinkedIn funktioniert im B2B, weil es um die berufliche Identität herum gebaut 
 
 ## LinkedIn-Profil und Unternehmensseite optimieren
 
-Bevor du Leads gewinnst, optimiere das, was ein Interessent prüfen wird. Dein LinkedIn-Profil ist eine Landingpage, kein Lebenslauf: Die Headline sollte sagen, wem du wie hilfst, und der Info-Bereich sollte das Problem deines Käufers ansprechen, nicht deinen Werdegang. Optimiere auch deine Unternehmensseite, denn Interessenten besuchen sie, bevor sie antworten. Eine klare Seite mit starker Beschreibung und regelmäßigen Beiträgen zeigt, dass du aktiv und glaubwürdig bist. Kleine Änderungen an Profil und Seite heben die Antwortraten bei jeder anderen Taktik in diesem Leitfaden.
+Bevor du Leads gewinnst, optimiere das, was ein Interessent prüfen wird. Dein LinkedIn-Profil ist eine Landingpage, kein Lebenslauf: Die Headline sollte sagen, wem du wie hilfst, und der Info-Bereich sollte das Problem deines Käufers ansprechen. Optimiere auch deine Unternehmensseite, denn Interessenten besuchen sie, bevor sie antworten. Eine klare Seite mit starker Beschreibung und regelmäßigen Beiträgen zeigt, dass du aktiv und glaubwürdig bist. Kleine Änderungen an Profil und Seite heben die Antwortraten bei jeder anderen Taktik in diesem Leitfaden.
 
 ## Content, der B2B-Leads auf LinkedIn anzieht
 
-Content wärmt Interessenten auf, bevor du sie überhaupt ansprichst. Teile Beiträge, die echte Probleme deiner Zielgruppe lösen: kurze Lektionen, Gegenthesen, Einblicke in Projekte und praktische Anleitungen. Diese Art von LinkedIn-Marketing baut Vertrauen in großer Breite auf, sodass dich ein Interessent schon kennt, wenn deine Vernetzungsanfrage kommt. Es hilft auch, relevanten LinkedIn-Gruppen beizutreten, in denen sich deine Interessenten austauschen, und dort Mehrwert zu liefern. Der beste Content ist konkret und nützlich, nicht werblich. Poste regelmäßig, beteilige dich in den Kommentaren, und deine Sichtbarkeit wächst. So gewinnst du gute Leads, ohne für jeden einzelnen zu zahlen.
+Content wärmt Interessenten auf, bevor du sie überhaupt ansprichst. Teile Beiträge, die echte Probleme deiner Zielgruppe lösen: kurze Lektionen, Gegenthesen, Einblicke in Projekte und praktische Anleitungen. Diese Art von LinkedIn-Marketing baut Vertrauen in großer Breite auf, sodass dich ein Interessent schon kennt, wenn deine Vernetzungsanfrage kommt. Es hilft auch, relevanten LinkedIn-Gruppen beizutreten, in denen sich deine Interessenten austauschen, und dort Mehrwert zu liefern. Der beste Content ist konkret und nützlich. Poste regelmäßig, beteilige dich in den Kommentaren, und deine Sichtbarkeit wächst. So gewinnst du gute Leads, ohne für jeden einzelnen zu zahlen.
 
 ## Die richtigen Interessenten finden und vernetzen
 

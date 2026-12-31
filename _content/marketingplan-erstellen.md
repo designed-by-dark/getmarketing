@@ -37,7 +37,7 @@ Ein Plan hilft nur, wenn ihn jemand umsetzt. Genau daran scheitert Marketing in 
 
 ## Was macht einen guten Marketingplan aus?
 
-- **Auf Daten gebaut, nicht auf Vorlagen:** echte Suchnachfrage, echte Wettbewerber.
+- **Auf echten Daten gebaut:** echte Suchnachfrage, echte Wettbewerber.
 - **Priorisiert:** Drei Dinge gut gemacht schlagen zehn angefangene.
 - **Konkret:** benannte Seiten und Beiträge statt „mehr Content“.
 - **Messbar:** ein Ausgangswert und wenige KPIs, die für Anfragen zählen.

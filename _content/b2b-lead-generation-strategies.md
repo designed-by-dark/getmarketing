@@ -7,7 +7,7 @@ A B2B lead generation strategy is a fixed plan for how companies that fit your o
 
 ## What is B2B lead generation?
 
-B2B lead generation is the process of attracting business prospects and turning them into leads, meaning contacts who have shown interest in your product or service. A lead is any prospect who gives you permission to follow up, usually by sharing contact information. B2B lead generation differs from B2C because deals are larger, sales cycles are longer, and several decision-makers are involved, so lead quality matters far more than lead volume. The goal is not just more leads, but the right leads for your business.
+B2B lead generation is the process of attracting business prospects and turning them into leads, meaning contacts who have shown interest in your product or service. A lead is any prospect who gives you permission to follow up, usually by sharing contact information. B2B lead generation differs from B2C because deals are larger, sales cycles are longer, and several decision-makers are involved, so lead quality matters far more than lead volume. The goal is leads that fit your business.
 
 ## Why B2B lead generation matters
 
@@ -79,7 +79,7 @@ Modern lead generation increasingly relies on AI and automation to research pros
 
 ## Combine multiple strategies into one system
 
-No single tactic wins on its own. The B2B companies that grow fastest combine multiple strategies into one connected lead generation strategy, so content feeds ads, ads feed email, and email feeds the sales team. A single channel is fragile; a system compounds. The point is not to do everything, but to make the few strategies you choose work together.
+No single tactic wins on its own. The B2B companies that grow fastest combine multiple strategies into one connected lead generation strategy, so content feeds ads, ads feed email, and email feeds the sales team. A single channel is fragile; a system compounds. Pick a few strategies and make them work together.
 
 ## How to qualify and score your leads
 
@@ -103,7 +103,7 @@ GetMarketing focuses on the part of lead generation that compounds: inbound from
 - **Fixes:** the technical problems that keep good pages from ranking
 - **Pages that capture demand:** use-case, industry and comparison pages, plus guides, published after your approval
 - **LinkedIn drafts** for founders and management, published after your approval
-- **A monthly report** in enquiries, not just traffic
+- **A monthly report** that counts enquiries
 
 It costs €249 per month per domain and you can cancel monthly. Need outbound, email nurturing or a named person who owns the result? Our Enterprise team works like a boutique agency on the same system.
 
