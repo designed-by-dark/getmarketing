@@ -7,7 +7,7 @@ Marketing for SaaS follows its own rules, because buyers compare tools on their 
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 
-+105% non-brand clicks in two months for an AI software startup · #1 for key product terms for a B2B software reseller · Method from 55+ projects
++105% non-brand clicks in two months for an AI software startup · #1 for key product terms for a B2B software reseller · Method from 60+ projects
 
 ## What makes marketing for SaaS different
 

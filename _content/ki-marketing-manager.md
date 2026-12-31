@@ -7,7 +7,7 @@ Ein KI-Marketing-Manager übernimmt die wiederkehrenden Aufgaben, die eine Marke
 
 [ Website kostenlos prüfen ] · 249 € im Monat pro Domain · monatlich kündbar
 
-Über 55 Projekte in SEO, LinkedIn und KI-Automatisierung · 383.000 organische Besucher im Monat für einen Schmuck-Onlineshop · über 6 Mio. organische Besucher über alle Kundenprojekte
+Über 60 Projekte in SEO, LinkedIn und KI-Automatisierung · 383.000 organische Besucher im Monat für einen Schmuck-Onlineshop · über 6 Mio. organische Besucher über alle Kundenprojekte
 
 ## Die Aufgabenliste im Marketing eines kleinen Unternehmens
 

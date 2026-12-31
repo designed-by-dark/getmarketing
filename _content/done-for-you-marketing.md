@@ -7,7 +7,7 @@ Done-for-you marketing means another party runs your marketing work while you ke
 
 [ Check my website for free ] · or [ Book a free diagnosis ] for Enterprise
 
-Cancel monthly · Content stays online after cancelling · 55+ projects behind the method
+Cancel monthly · Content stays online after cancelling · 60+ projects behind the method
 
 ## What done-for-you marketing covers
 

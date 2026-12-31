@@ -179,6 +179,12 @@
     .hp-shot, .hp-wide .hp-shot { height: 210px; }
     .hp-cms { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 0 22px 24px 0; }
   }
+  .hp-faces { display: inline-flex; vertical-align: middle; margin: -3px 10px 0 0; }
+  .hp-faces img { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--deep); }
+  .hp-faces img + img { margin-left: -7px; }
+  .hp-dare b { white-space: nowrap; }
+  @media (max-width: 374px) { .hp-dare .hp-line .hp-faces { display: flex; justify-content: center; margin: 0 0 6px; } }
+  @media (max-width: 600px) { .hp-faces { margin-right: 7px; } .hp-faces img { width: 20px; height: 20px; } .hp-dare .hp-line { display: block; white-space: nowrap; } }
   .cs-f.hp-lv { min-height: 400px; grid-template-columns: minmax(0, 1fr) minmax(0, 570px); gap: 32px; align-items: center; padding: 44px 0 44px 44px; color: #fff; background: radial-gradient(620px 420px at 78% 0%, rgba(82,183,136,.34), transparent 70%), var(--deep); }
   .hp-lv .cs-f-txt { padding: 0; align-self: center; }
   .hp-lv .cs-logo { height: 30px; filter: brightness(0) invert(1); }
@@ -255,7 +261,7 @@
     <h1><span class="h1-pre">Du baust dein Business.</span> Lass dein <span class="hl">KI-Marketingteam</span> <span class="hl2">die Kunden&nbsp;bringen.</span></h1>
     <p class="sub">Mehr Anfragen über Google, KI-Antworten und LinkedIn, ohne Marketingteam. GetMarketing repariert deine Website, veröffentlicht die Seiten, die ranken, und schreibt LinkedIn-Posts mit fertigem Visual. Du gibst nur&nbsp;frei.</p>
     <div class="hero-row">
-      <div class="hero-row"><a href="https://app.getmarketing.team/registrieren" class="btn-hero">Kostenlosen Plan erstellen</a></div><p class="hero-facts hp-dare"><b>Erprobt in 55 echten Projekten.</b> Klingt zu schön, um wahr zu sein? Wir beweisen es dir&nbsp;gern.</p>
+      <div class="hero-row"><a href="https://app.getmarketing.team/registrieren" class="btn-hero">Kostenlosen Plan erstellen</a></div><p class="hero-facts hp-dare"><span class="hp-line"><span class="hp-faces" role="img" aria-label="Menschen, mit denen Darya gearbeitet hat"><img src="/img/kunden/catalina-turlea.webp" alt="" width="160" height="160" decoding="async"><img src="/img/kunden/nicholas-ottersbach.webp" alt="" width="160" height="160" decoding="async"><img src="/img/kunden/petra-husemann-160.webp" alt="" width="160" height="160" decoding="async"><img src="/img/kunden/ketan-barve.webp" alt="" width="160" height="160" decoding="async"><img src="/img/kunden/katya-de-fredericksz.webp" alt="" width="160" height="160" decoding="async"></span><b>Erprobt in 60+ echten Projekten.</b></span> Klingt zu schön, um wahr zu sein? Wir beweisen es dir&nbsp;gern.</p>
     </div>
 
     <div class="dash" id="ccal" data-lang="de" aria-label="Beispielansicht des GetMarketing-Dashboards">
@@ -418,7 +424,7 @@
 </section>
 
 <!-- ===== ABOUT / GRÜNDERIN ===== -->
-<section class="hp-founder" id="founder"><div class="wrap hp-founder-grid"><div class="reveal"><h2>Gute Ideen sollen nicht sterben, <em>nur weil das Marketingbudget&nbsp;fehlt.</em></h2><p>Zu viele großartige Produkte verschwinden, weil sie niemand findet. Ein Marketingteam kostet 5.000 € im Monat und mehr, also gewinnen meistens die größten&nbsp;Budgets.</p><p>Ich habe selbst Marken von null aufgebaut und an 55 Projekten gearbeitet, von KMU in Industrie und Solar bis zu internationalem Tech. Mit GetMarketing werden auch gute, mutige Projekte&nbsp;gefunden.</p><div class="hp-who"><img src="/img/darya-128.webp" alt="Darya Kablash" width="60" height="60" loading="lazy"><p><b>Darya Kablash</b> <a href="https://www.linkedin.com/in/darya-kablash-37288a254/" target="_blank" rel="noopener">LinkedIn&nbsp;↗</a><br>Gründerin von GetMarketing, 8+ Jahre Digital Marketing</p></div><p class="mv-note">Die Videos laufen über YouTube (Google) und starten erst beim Klick auf Play; die Vorschaubilder werden von YouTube geladen. <a href="/de/datenschutz/">Datenschutz</a> · <a href="/de/agb/">AGB</a></p></div><div class="mission-collage reveal">
+<section class="hp-founder" id="founder"><div class="wrap hp-founder-grid"><div class="reveal"><h2>Gute Ideen sollen nicht sterben, <em>nur weil das Marketingbudget&nbsp;fehlt.</em></h2><p>Zu viele großartige Produkte verschwinden, weil sie niemand findet. Ein Marketingteam kostet 5.000 € im Monat und mehr, also gewinnen meistens die größten&nbsp;Budgets.</p><p>Ich habe selbst Marken von null aufgebaut und an über 60 Projekten gearbeitet, von KMU in Industrie und Solar bis zu internationalem Tech. Mit GetMarketing werden auch gute, mutige Projekte&nbsp;gefunden.</p><div class="hp-who"><img src="/img/darya-128.webp" alt="Darya Kablash" width="60" height="60" loading="lazy"><p><b>Darya Kablash</b> <a href="https://www.linkedin.com/in/darya-kablash-37288a254/" target="_blank" rel="noopener">LinkedIn&nbsp;↗</a><br>Gründerin von GetMarketing, 8+ Jahre Digital Marketing</p></div><p class="mv-note">Die Videos laufen über YouTube (Google) und starten erst beim Klick auf Play; die Vorschaubilder werden von YouTube geladen. <a href="/de/datenschutz/">Datenschutz</a> · <a href="/de/agb/">AGB</a></p></div><div class="mission-collage reveal">
     <figure class="mission-photo"><img src="/mission-booth.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Darya am GetMarketing-Stand auf einer Messe" /><figcaption>An unserem Stand, November&nbsp;2026</figcaption></figure>
         <div class="player mv-vid mv-a" data-yt="JSS69NFfwg8" data-title="GetMarketing Founder Preview mit Darya Kablash">
           <button type="button" class="player-btn" aria-label="Founder Preview mit Darya Kablash abspielen (lädt YouTube)">

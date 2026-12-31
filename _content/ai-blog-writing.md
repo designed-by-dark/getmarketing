@@ -7,7 +7,7 @@ AI blog writing works when the AI drafts and a clear process handles everything 
 
 [ Check my website for free ] · €249 per month per domain · cancel monthly
 
-Method from 55+ projects · 6M+ organic visitors across client projects · Every post approved by you before it goes live
+Method from 60+ projects · 6M+ organic visitors across client projects · Every post approved by you before it goes live
 
 ## Why most AI-written blog posts get no traffic
 
