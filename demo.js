@@ -186,7 +186,9 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
   main.addEventListener('load', place, true);
   side.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { open(b.dataset.v); track('Demo Action', { action: 'nav', view: shown, lang: c }); } });
-  $('.go', stage).addEventListener('click', function () { stage.hidden = true; app.hidden = false; step(0); });
+  function start() { stage.hidden = true; app.hidden = false; step(0); }
+  $('.go', stage).addEventListener('click', start);
+  if ($('.go', stage).dataset.c) start(); /* clicked before this script was ready */
   function slide(s, d) {
     var im = [].slice.call(s.children), mid = s.scrollLeft + s.clientWidth / 2, at = 0;
     var x = im.map(function (e) { return e.offsetLeft - s.offsetLeft + e.offsetWidth / 2; });
