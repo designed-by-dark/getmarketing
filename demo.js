@@ -151,7 +151,7 @@
     if (at < 0) return;
     var el = $(T[at][1], app); if (!el) return;
     var G = 16, vw = innerWidth, vh = innerHeight, phone = vw <= 820, inMain = main.contains(el), M = main.getBoundingClientRect(), W = Math.min(380, vw - 2 * G), y;
-    card.style.width = W + 'px';
+    card.style.width = W + 'px'; card.classList.toggle('slim', W < 335);
     var H = card.offsetHeight, end = phone ? vh - H - 2 * G : vh - G, r = el.getBoundingClientRect();
     if (inMain) { y = r.top - M.top + main.scrollTop; main.scrollTop = M.top + y + r.height + 10 <= Math.min(end, M.bottom) ? 0 : y - 18; r = el.getBoundingClientRect(); }
     else if (phone) { side.scrollLeft = el.offsetLeft - 60; r = el.getBoundingClientRect(); }
