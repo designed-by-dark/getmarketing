@@ -44,13 +44,9 @@ def url(key, lang):
 
 def proof(c, lang):
     stats = "".join(f"<div><b>{n}</b><span>{l}</span></div>" for n, l in c["stats"])
-    grid = "".join(f'<line x1="{x}" y1="0" x2="{x}" y2="360"/>' for x in range(0, 1001, 91))
     return (f'<section class="cs-section ent-proof"><div class="wrap"><div class="growth reveal"><div class="g-head"><h2>{c["stats_h"]}</h2>'
             f'<p class="sec-sub">{c["stats_sub"]}</p></div><div class="g-stats">{stats}</div>'
-            '<svg class="g-curve" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gFillU" x1="0" y1="0" x2="0" y2="1">'
-            '<stop offset="0" stop-color="#52B788" stop-opacity=".22"/><stop offset="1" stop-color="#52B788" stop-opacity="0"/></linearGradient></defs>'
-            f'<g class="g-grid">{grid}</g><path class="g-area" d="M0 340 C 420 335, 720 260, 1000 12 L1000 360 L0 360 Z" fill="url(#gFillU)"/>'
-            '<path class="g-line" pathLength="1" d="M0 340 C 420 335, 720 260, 1000 12" fill="none"/></svg></div>'
+             '</div>'
             f'{E.reviews(lang)}</div></section>')
 
 

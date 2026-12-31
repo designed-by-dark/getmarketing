@@ -371,7 +371,7 @@ UC["b2b"] = {
     '<div class="wf-ui wf-dark"><small>Quellen heute, 14 gelesen, 1 übernommen</small><ul class="wf-rows"><li>Neue Verordnung<em class="ok">Übernommen</em></li><li>Fachartikel<em class="off">Aussortiert</em></li></ul><div class="wf-chips"><span>Website</span><span>LinkedIn</span><span>Newsletter</span></div></div>')],
   stats_h='Ergebnisse aus <em>B2B-Projekten</em>',
   stats_sub='Kundennamen nennen wir nicht, die Zahlen stammen aus den jeweiligen&nbsp;Projekten. <a class="cs-all" href="/de/referenzen/">Alle Referenzen&nbsp;→</a>',
-  stats=[("34.000", "Besucher im Monat, Industrie und Maschinenbau, gestartet bei null"), ("+96 %", "Sichtbarkeit, Sondermaschinenbau"), ("360.000", "Impressionen bei Google, B2B-Software"), ("1.486 €", "Traffic-Wert pro Monat, Sondermaschinenbau")],
+  stats=[("34.000", "Besucher im Monat, Industrie und Maschinenbau, gestartet bei null"), ("+96 %", "Sichtbarkeit, Sonder&shy;maschinenbau"), ("360.000", "Impressionen bei Google, B2B-Software"), ("1.486 €", "Traffic-Wert pro Monat, Sonder&shy;maschinenbau")],
   tl=[("1", "Diagnose", "Tag 1", ["Sichtbarkeit und Markenanteil", "Technische Fehler", "Themen mit Nachfrage"]),
       ("2", "Plan", "Woche 1", ["Seiten pro Produkt und Thema", "LinkedIn-Themen", "Abgestimmt mit eurem Team"]),
       ("3", "Umsetzung", "ab Woche 2", ["Entwürfe aus eurem Material", "Fachliche Freigabe", "Veröffentlichung im CMS"]),
