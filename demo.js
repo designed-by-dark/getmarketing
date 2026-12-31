@@ -1,13 +1,14 @@
-/* Guided click-through demo for /demo/ and /de/demo/, with GetMarketing itself as the example company.
-   Screens, labels and colours follow the real app. Search volumes are real: DE = DataForSEO, Germany; EN = Google Ads via
+/* Product demo for /demo/ and /de/demo/: "your team is ready", then the dashboard with a short tour, then free clicking.
+   GetMarketing itself is the example company.
+   Screens, labels, colours and the tour follow the real app. Search volumes are real: DE = DataForSEO, Germany; EN = Google Ads via
    DataForSEO, United States; fetched 31 Dec 2026. Website findings come from our own SEO check. Results: published Lovelaice case study. */
 (function () {
   'use strict';
   var de = document.documentElement.lang === 'de', t = function (en, d) { return de ? d : en; };
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
-  var SIGNUP = 'https://app.getmarketing.team/registrieren', nf = function (n) { return n.toLocaleString(de ? 'de-DE' : 'en-US'); };
-  var app = $('.app'), main = $('.main'), coach = $('.coach'), side = $('.side');
-  function fresh() { return { kw: 0, plan: 0, art: 0, edit: 0, no: 0, posts: [0, 0, 0], open: [0, 0, 0], fix: 0, fact: 0 }; }
+  var SIGNUP = 'https://app.getmarketing.team/registrieren', CTA = t('Analyse my website for free', 'Website kostenlos analysieren'), nf = function (n) { return n.toLocaleString(de ? 'de-DE' : 'en-US'); };
+  var app = $('.app'), main = $('.main'), side = $('.side'), stage = $('.stage'), tour = $('.tour');
+  function fresh() { return { art: 0, edit: 0, no: 0, posts: [0, 0, 0], open: [0, 0, 0], fix: 0, fact: 0 }; }
   var st = fresh();
   var P = {
     overview: '<rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/>',
@@ -16,6 +17,7 @@
     results: '<path d="M16 7h6v6"/><path d="m22 7-8.500 8.500-5-5L2 17"/>',
     about: '<circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/>',
     globe: '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.500 14.500 0 0 0 0 20 14.500 14.500 0 0 0 0-20M2 12h20"/>',
+    chat: '<path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.290a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/>',
     updown: '<path d="m7 15 5 5 5-5M7 9l5-5 5 5"/>', left: '<path d="m15 18-6-6 6-6"/>', right: '<path d="m9 18 6-6-6-6"/>', arrow: '<path d="M5 12h14M12 5l7 7-7 7"/>',
     check: '<circle cx="12" cy="12" r="10"/><path d="m16 9-5.500 5.500L8 12"/>', tick: '<path d="M20 6 9 17l-5-5"/>',
     pen: '<path d="M13 21h8M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.320a2 2 0 0 0 .83-.497z"/>',
@@ -26,18 +28,6 @@
   };
   function ic(n) { return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">' + P[n] + '</svg>'; }
 
-  var KW = de ? [['content marketing', 12100, 'Große Nachfrage, aber sehr breit. Wer das sucht, will oft nur lesen. Kommt später dran.', 'Später'],
-    ['marketing agentur', 2900, 'Wer das sucht, will Arbeit abgeben. Dafür entsteht eine eigene Seite mit Preisen und Ablauf.', 'Neue Seite in Woche 2'],
-    ['marketingstrategie', 1300, 'Viele suchen hier nur eine Definition. Das reicht für einen Abschnitt in einem Ratgeber.', 'Später'],
-    ['ki marketing', 320, 'Kleineres Volumen, dafür genau das Angebot. Hier lohnt sich ein ausführlicher Ratgeber.', 'Ratgeber in Woche 3'],
-    ['linkedin karussell', 140, 'Passt gut als Post, weil das Ergebnis direkt zu sehen ist.', 'Post in Woche 3'],
-    ['seo automation', 110, 'Wenige Suchen, aber wer das eingibt, sucht genau so ein Werkzeug. Deshalb kommt dieser Ratgeber zuerst.', 'Ratgeber in Woche 1']]
-    : [['ai seo', 6600, 'High demand and a close match to the product. Gets a full guide.', 'Guide in week 4'],
-    ['ai marketing', 4400, 'Broad topic. Becomes the main page that links to every guide.', 'Guide in week 3'],
-    ['ai marketing tools', 2900, 'People here compare options. A comparison page fits better than a blog post.', 'Later'],
-    ['ai marketing agency', 2400, 'Whoever searches this wants to hand work over. That earns its own page with prices and process.', 'New page in week 2'],
-    ['seo automation', 1600, 'Fewer searches with a clear problem behind them. That is why this guide comes first.', 'Guide in week 1'],
-    ['linkedin carousel', 1300, 'Works well as a post, because people see the result right away.', 'Post in week 3']];
   var GK = 'seo automation', GN = de ? 110 : 1600;
   var GUIDE = t('Guide on ', 'Ratgeber zu '), Q = function (x) { return t('“', '„') + x + t('”', '“'); }, M = '<mark>' + GK + '</mark>';
   var TX = de ? ['Bei der SEO-Automatisierung erledigt Software eine wiederkehrende Aufgabe nach Zeitplan oder Auslöser und liefert ein festgelegtes Ergebnis.', 'Drei Stufen', 'Auf der ersten Stufe beobachtet die Software und meldet sich bei Auffälligkeiten. Auf der zweiten bereitet sie Arbeit vor und wartet auf deine Freigabe. Auf der dritten setzt sie die Änderung selbst um.', 'Was du sicher automatisieren kannst', 'Gut geeignet sind Aufgaben, die oft anfallen, festen Regeln folgen und sich leicht prüfen lassen. Ein wöchentlicher Crawl findet zum Beispiel kaputte Links, fehlende Titles und langsame Vorlagen.']
@@ -59,7 +49,7 @@
     : ['/case-studies/course-provider/', 'Course provider in a major city: ~200 courses a month sold through Google', 'Course provider: 200 courses a month through Google'];
 
   var APP = t('Approve', 'Freigeben');
-  function bar(ok, text, a, more) { return '<div class="sb">' + (ok ? '<p class="done" role="status">' + ic('check') + text + '</p>' : '<button class="btn" data-a="' + a + '">' + APP + '</button>') + (more || '') + '</div>'; }
+  function bar(ok, text, a, more) { return '<div class="sb">' + (ok ? '<p class="done" role="status">' + ic('check') + text + '</p><button class="btn alt" data-v="overview">' + t('To the overview', 'Zur Übersicht') + '</button>' : '<button class="btn" data-a="' + a + '">' + APP + '</button>') + (more || '') + '</div>'; }
   function back() { return '<button class="back" data-v="plan">' + ic('left') + t('To the plan', 'Zum Plan') + '</button>'; }
   function task(title, ok, proof, note) {
     return back() + '<h2>' + title + '</h2><p class="sub">' + t('GetMarketing does this', 'GetMarketing macht das') + ' · <b>' + (ok || t('Ready for approval', 'Zur Freigabe')) + '</b></p><div class="card ev"><p><span>' + t('Evidence', 'Beleg') + '</span>' + proof + '</p><p class="ok">' + ic('check') + (note || t('checked: facts, voice, production', 'geprüft: Fakten, Stimme, Produktion')) + '</p></div>';
@@ -67,33 +57,13 @@
   function dl(a) { return '<div class="card ab" id="d-ab"><h3>' + t('What it is about', 'Worum es geht') + '</h3><dl>' + a.map(function (x) { return '<dt>' + x[0] + '</dt><dd>' + x[1] + '</dd>'; }).join('') + '</dl></div>'; }
   function wait() { return (st.art ? 0 : 1) + (st.posts[0] ? 0 : 1) + (st.fix ? 0 : 1); }
   function next() { return !st.art ? 'article' : !st.posts[0] ? 'social' : !st.fix ? 'site' : 'calendar'; }
-  function ob(n, head, body, foot) {
-    var N = [['search', t('What your customers search for', 'Was deine Kunden suchen')], ['gaps', t('Why they don’t find you', 'Warum sie dich nicht finden')], ['way', t('How you get there', 'So kommst du hin')]];
-    return '<div class="prog">' + [1, 2, 3, 4, 5].map(function (i) { return '<i' + (i <= n ? ' class="on"' : '') + '></i>'; }).join('') + '</div>' + (n > 1 ? '<h2>' + t('Your marketing plan for ', 'Dein Marketingplan für ') + 'getmarketing.team</h2><div class="chap">' + N.map(function (x, i) { return '<button data-v="' + x[0] + '"' + (x[0] === head ? ' aria-current="step"' : '') + '><b>' + (i + 1) + '</b>' + x[1] + '</button>'; }).join('') + '</div>' : '') + body + (foot || '');
-  }
-  function nxt(v, l, a) { return '<div class="fwd"><button class="btn" ' + (a ? 'data-a="' + a + '"' : 'data-v="' + v + '"') + ' id="d-fwd">' + l + ic('arrow') + '</button></div>'; }
   function row(kind, title, who, why, v) { return '<button class="tk" data-v="' + v + '"><i>' + ic(kind) + '</i><span><b>' + title + '</b>' + who + '<small>' + why + '</small></span>' + ic('right') + '</button>'; }
 
   var V = {
-    start: function () {
-      return ob(1, '', '<div class="web" id="d-url"><h2>' + t('Enter website', 'Website eingeben') + '</h2><label>' + t('Your website address', 'Adresse deiner Website') + '</label><div class="inp">getmarketing.team</div><button class="btn" data-a="scan">' + t('Analyse website', 'Website analysieren') + '</button></div>');
-    },
-    search: function () {
-      var m = KW[0][1], k = KW[st.kw];
-      return ob(4, 'search', '<div class="two"><div class="card pad"><h3>' + t('What they search for on Google', 'Wonach sie bei Google suchen') + '</h3><p class="mu">' + t('The most important search terms for your services. Google, United States, December 2026', 'Die wichtigsten Suchbegriffe zu deinen Leistungen. Google, Deutschland, Dezember 2026') + '</p><div class="kw" id="d-kw"><p><span>' + t('Search term', 'Suchbegriff') + '</span><span>' + t('Searches per month', 'Suchen im Monat') + '</span><span>' + t('What we do', 'Das machen wir') + '</span></p>' + KW.map(function (x, i) { return '<button data-a="kw" data-i="' + i + '" aria-pressed="' + (st.kw === i) + '"><span>' + x[0] + '</span><i><u style="width:' + Math.max(4, Math.round(x[1] / m * 100)) + '%"></u></i><b>' + nf(x[1]) + '</b><em>' + x[3] + '</em></button>'; }).join('') + '</div></div>' +
-        '<div class="card ab" id="d-why" aria-live="polite"><h3>' + t('Why this term', 'Warum dieser Begriff') + '</h3><dl><dt>' + t('Search term', 'Suchbegriff') + '</dt><dd><mark>' + k[0] + '</mark></dd><dt>' + t('Searches per month', 'Suchen im Monat') + '</dt><dd>' + nf(k[1]) + '</dd><dt>' + t('What we do', 'Das machen wir') + '</dt><dd class="p">' + k[2] + '</dd></dl></div></div>', nxt('gaps', t('Next: Why they don’t find you', 'Weiter: Warum sie dich nicht finden')));
-    },
-    gaps: function () {
-      var g = '<b>' + t('GetMarketing takes care of this:', 'Das übernimmt GetMarketing:') + '</b> ';
-      return ob(4, 'gaps', '<div class="card gb" id="d-gb"><div><h3><i>' + ic('tick') + '</i>' + t('What you do well', 'Das machst du gut') + '</h3><ul><li>' + t('All 84 pages can be reached and are open to Google.', 'Alle 84 Seiten sind erreichbar und für Google offen.') + '</li><li>' + t('The website exists in German and English.', 'Die Website gibt es auf Deutsch und Englisch.') + '</li><li>' + t('Every page has its own title and description.', 'Jede Seite hat einen eigenen Titel und eine eigene Beschreibung.') + '</li></ul></div><div><h3><i>!</i>' + t('Where you lose customers', 'Hier verlierst du Kunden') + '</h3><ul><li>' + t('3 headings are too long.', '3 Überschriften sind zu lang.') + '<small>' + g + t('We start with the longest one, week 1.', 'Wir fangen mit der längsten an, Woche 1.') + '</small></li><li>' + t('1 page has very little text.', '1 Seite hat sehr wenig Text.') + '<small>' + g + t('We expand the page, week 2.', 'Wir bauen die Seite aus, Woche 2.') + '</small></li><li>' + t('Important search terms have no page of their own yet.', 'Wichtige Suchbegriffe haben noch keine eigene Seite.') + '<small>' + g + t('We write guides for them, one a week.', 'Wir schreiben dafür Ratgeber, jede Woche einen.') + '</small></li></ul></div></div>', nxt('way', t('Next: How you get there', 'Weiter: So kommst du hin')));
-    },
-    way: function () {
-      var r = function (a, b) { return '<li>' + a + '<span class="tag">' + b + '</span></li>'; }, Y = t('You', 'Du');
-      return ob(4, 'way', '<div class="card st3" id="d-way"><div><i>1</i><h3>' + t('Fix the basics', 'Grundlagen reparieren') + '</h3><p>' + t('Week 1', 'Woche 1') + '</p><ul>' + r(t('Improve the heading on 1 page', 'Überschrift auf 1 Seite verbessern'), 'SEO') + r(t('Connect your website', 'Website verbinden'), Y) + '</ul></div><div><i>2</i><h3>' + t('Build pages and guides', 'Seiten und Ratgeber bauen') + '</h3><p>' + t('Weeks 1 to 4', 'Woche 1 bis 4') + '</p><ul>' + r(GUIDE + Q(GK), 'Content') + r(t('Page on “ai marketing agency”', 'Seite zu „marketing agentur“'), 'SEO') + r(t('LinkedIn post: Plenty of clicks, no enquiries', 'LinkedIn-Post: Viele Klicks, keine Anfragen'), 'Social') + '</ul></div><div><i>3</i><h3>' + t('Measure and plan ahead', 'Messen und nachplanen') + '</h3><p>' + t('from month 2', 'ab Monat 2') + '</p><ul>' + r(t('Every week: what did it bring?', 'Jede Woche: was hat es gebracht?'), t('Analysis', 'Analyse')) + r(t('Next month with your real numbers', 'Nächster Monat mit deinen echten Zahlen'), t('Project manager', 'Projektmanager')) + r(t('You only approve', 'Du gibst nur frei'), Y) + '</ul></div></div>', nxt('', t('Approve plan and continue', 'Plan freigeben und weiter'), 'plan'));
-    },
     overview: function () {
       var w = wait(), n = next(), H = { article: [t('Approve the guide', 'Gib den Ratgeber frei'), GUIDE + Q(GK)], social: [t('Approve the post', 'Gib den Post frei'), t('LinkedIn post: Plenty of clicks, no enquiries', 'LinkedIn-Post: Viele Klicks, keine Anfragen')], site: [t('Approve the fix', 'Gib die Korrektur frei'), t('Improve the heading on 1 page', 'Überschrift auf 1 Seite verbessern')], calendar: [t('All done for this week', 'Für diese Woche alles erledigt'), t('Your team carries on.', 'Dein Team macht weiter.')] }[n];
-      return '<h2>' + t('Welcome to your marketing team', 'Willkommen bei deinem Marketing-Team') + '</h2><p class="sub">' + (w ? t(w + (w > 1 ? ' pieces are' : ' piece is') + ' waiting for you this week.', 'Diese Woche ' + (w > 1 ? 'warten ' + w + ' Entwürfe' : 'wartet 1 Entwurf') + ' auf dich.') : t('Nothing is waiting for you this week.', 'Diese Woche wartet nichts auf dich.')) + '</p><div class="hero2"><div class="nxc" id="d-next"><p>' + t('Up next', 'Als Nächstes') + '</p><h3>' + H[0] + '</h3><p>' + H[1] + '</p><button class="lime" data-v="' + n + '">' + t('View', 'Ansehen') + '</button></div><div class="card nums"><p><b>' + w + '</b>' + t('open', 'offen') + '</p><p><b>' + (8 - w - st.fix) + '</b>' + t('scheduled', 'geplant') + '</p><p><b>' + st.fix + t(' of 8', ' von 8') + '</b>live</p></div></div><h3 class="h">' + t('This week', 'Diese Woche') + '</h3><div class="card">' + tasks() + '</div>';
+      var pc = function (v, k, x, ok) { return '<button data-v="' + v + '"><span>' + k + '<b>' + x + '</b></span><em>' + (ok ? t('Approved', 'Freigegeben') : t('Waiting for you', 'Wartet auf dich')) + '</em>' + ic('right') + '</button>'; };
+      return '<h2>' + t('Welcome to your marketing team', 'Willkommen bei deinem Marketing-Team') + '</h2><p class="sub">' + (w ? t(w + (w > 1 ? ' pieces are' : ' piece is') + ' waiting for you this week.', 'Diese Woche ' + (w > 1 ? 'warten ' + w + ' Entwürfe' : 'wartet 1 Entwurf') + ' auf dich.') : t('Nothing is waiting for you this week.', 'Diese Woche wartet nichts auf dich.')) + '</p><div class="hero2"><div class="nxc" id="d-next"><p>' + t('Up next', 'Als Nächstes') + '</p><h3>' + H[0] + '</h3><p>' + H[1] + '</p><div class="pcs" id="d-pcs"><p>' + t('Your first pieces', 'Deine ersten Beiträge') + '</p>' + pc('article', t('Guide', 'Ratgeber'), t('Automating SEO: what is safe', 'SEO automatisieren: was sicher geht'), st.art) + pc('social', 'Post', t('Plenty of clicks, no enquiries', 'Viele Klicks, keine Anfragen'), st.posts[0]) + '</div><button class="lime" data-v="' + n + '">' + t('View', 'Ansehen') + '</button></div><div class="card nums"><p><b>' + w + '</b>' + t('open', 'offen') + '</p><p><b>' + (9 - w - st.fix) + '</b>' + t('scheduled', 'geplant') + '</p><p><b>' + st.fix + t(' of 9', ' von 9') + '</b>live</p></div></div><h3 class="h">' + t('This week', 'Diese Woche') + '</h3><div class="card">' + tasks() + '</div>';
     },
     plan: function () {
       var L = [[2, t('Page on “ai marketing agency”', 'Seite zu „marketing agentur“'), 'page', t('Post: What does an approval take?', 'Post: Wie lange dauert eine Freigabe?')], [3, t('Guide on “ai marketing”', 'Ratgeber zu „ki marketing“'), 'guide', t('Post: One topic, three formats', 'Post: Ein Thema, drei Formate')], [4, t('Guide on “ai seo”', 'Ältere Ratgeber aktualisieren'), 'guide', t('Post: What we learned this month', 'Post: Was wir diesen Monat gelernt haben')]];
@@ -101,7 +71,7 @@
     },
     article: function () {
       var ce = st.edit ? ' contenteditable="true" spellcheck="false"' : '';
-      return task(GUIDE + Q(M), st.art && t('Approved', 'Freigegeben'), Q(GK) + ': ' + nf(GN) + t(' searches a month', ' Suchen im Monat')) + '<div class="doc"><div><p class="mu">' + t('This is how the post will look on your website.', 'So sieht der Beitrag auf deiner Website aus.') + '</p><div class="txt' + (st.edit ? ' ed' : '') + '" id="d-txt"' + ce + '><p>' + TX[0] + '</p><h3>' + TX[1] + '</h3><p>' + TX[2] + '</p><h3>' + TX[3] + '</h3><p>' + TX[4] + '</p></div></div>' + dl([[t('Search term', 'Suchbegriff'), M], [t('Searches per month', 'Suchen im Monat'), nf(GN)], [t('Why this text', 'Warum dieser Text'), '<span class="p">' + KW.filter(function (k) { return k[0] === GK; })[0][2] + '</span>']]) + '</div>' + (st.no ? '<p class="note" role="status">' + t('In your account you write what is missing here, and the text comes back revised.', 'In deinem Konto schreibst du hier, was fehlt, und bekommst den Text überarbeitet zurück.') + '</p>' : '') +
+      return task(GUIDE + Q(M), st.art && t('Approved', 'Freigegeben'), Q(GK) + ': ' + nf(GN) + t(' searches a month', ' Suchen im Monat')) + '<div class="doc"><div><p class="mu">' + t('This is how the post will look on your website.', 'So sieht der Beitrag auf deiner Website aus.') + '</p><div class="txt' + (st.edit ? ' ed' : '') + '" id="d-txt"' + ce + '><p>' + TX[0] + '</p><h3>' + TX[1] + '</h3><p>' + TX[2] + '</p><h3>' + TX[3] + '</h3><p>' + TX[4] + '</p></div></div>' + dl([[t('Search term', 'Suchbegriff'), M], [t('Searches per month', 'Suchen im Monat'), nf(GN)], [t('Why this text', 'Warum dieser Text'), '<span class="p">' + t('Fewer searches with a clear problem behind them. That is why this guide comes first.', 'Wenige Suchen, aber wer das eingibt, sucht genau so ein Werkzeug. Deshalb kommt dieser Ratgeber zuerst.') + '</span>']]) + '</div>' + (st.no ? '<p class="note" role="status">' + t('In your account you write what is missing here, and the text comes back revised.', 'In deinem Konto schreibst du hier, was fehlt, und bekommst den Text überarbeitet zurück.') + '</p>' : '') +
         bar(st.art, t('Approved. Goes live on Tuesday.', 'Freigegeben. Geht am Dienstag online.'), 'art', st.art ? '' : '<button class="btn alt" data-a="edit">' + ic('pen') + (st.edit ? t('Save', 'Speichern') : t('Edit yourself', 'Selbst bearbeiten')) + '</button><button class="btn alt" data-a="no">' + t('Reject with comment', 'Ablehnen mit Kommentar') + '</button>');
     },
     social: function () {
@@ -135,8 +105,8 @@
       var f = function (a, ok) { return '<div class="fa"><p><b>' + a + '</b><span class="tag">' + (ok ? t('confirmed', 'bestätigt') : t('waiting for confirmation', 'wartet auf Bestätigung')) + '</span></p>' + (ok ? '' : '<button class="btn" data-a="fact">' + t('Correct', 'Stimmt') + '</button>') + '</div>'; };
       return '<h2>' + t('About you', 'Über dich') + '</h2><p class="sub">' + t('Everything we know about you. Every text uses only what is written here.', 'Alles, was wir über dich wissen. Jeder Text nutzt nur, was hier steht.') + '</p><div class="card pad" id="d-fact"><h3>' + t('Fact sheet', 'Faktenblatt') + '</h3><p class="mu">' + t('Check what comes from your website.', 'Prüf, was von deiner Website kommt.') + '</p>' + f(t('Over 6 million organic visitors in client projects', 'Über 6 Millionen organische Besucher in Kundenprojekten'), st.fact) + f(t('Works with WordPress, Shopify and TYPO3', 'Arbeitet mit WordPress, Shopify und TYPO3'), 1) + f(t('Nothing goes live without approval', 'Ohne Freigabe geht nichts online'), 1) + '</div>';
     },
-    end: function () {
-      return '<div class="fin"><h2>' + t('Now with your website', 'Jetzt mit deiner Website') + '</h2><p>' + t('Enter your address and see what people search for in your market. Your marketing plan is free and takes about ten minutes.', 'Trag deine Adresse ein und sieh, wonach in deinem Markt gesucht wird. Dein Marketingplan ist kostenlos und dauert etwa zehn Minuten.') + '</p><a class="cta" href="' + SIGNUP + '">' + t('Analyse my website for free', 'Website kostenlos analysieren') + '</a><button data-a="again">' + t('Start the demo again', 'Demo noch mal starten') + '</button></div>';
+    chat: function () {
+      return '<h2>' + t('Ask GetMarketing', 'Frag GetMarketing') + '</h2><p class="sub">' + t('In your account you chat with your marketing team here at any time.', 'In deinem Konto chattest du hier jederzeit mit deinem Marketing-Team.') + '</p><div class="card pad"><p>' + t('It starts with your website: free, and your plan is ready in about ten minutes.', 'Los geht es mit deiner Website: kostenlos, und dein Plan steht in etwa zehn Minuten.') + '</p><a class="btn" href="' + SIGNUP + '">' + CTA + '</a></div>';
     }
   };
   function tasks() {
@@ -145,66 +115,78 @@
       row('guide', GUIDE + Q(GK), we + '<em>' + (st.art ? G : F) + '</em>', t('Evidence: ', 'Beleg: ') + nf(GN) + t(' searches a month', ' Suchen im Monat'), 'article') +
       row('post', t('LinkedIn post: Plenty of clicks, no enquiries', 'LinkedIn-Post: Viele Klicks, keine Anfragen'), we + '<em>' + (st.posts[0] ? G : F) + '</em>', t('Goal: enquiries from your network', 'Ziel: Anfragen aus deinem Netzwerk'), 'social');
   }
-  /* [view, target, title, text, optional task, optional check that the task is done] */
+  /* tour stations: [view, lit place, title, text] */
   var T = [
-    ['start', '#d-url', t('It starts with your website', 'Es beginnt mit deiner Website'), t('You enter your address. GetMarketing reads your pages, your market and your competitors.', 'Du gibst deine Adresse ein. GetMarketing liest deine Seiten, deinen Markt und deine Wettbewerber.'), t('Click “Analyse website”', 'Klick auf „Website analysieren“')],
-    ['search', '#d-kw', t('Here you see what people search for', 'Hier siehst du, wonach gesucht wird'), t('The longer the bar, the more people type it into Google. For each term you can read whether it is worth it for you.', 'Je länger der Balken, desto mehr Menschen geben es bei Google ein. Zu jedem Begriff liest du, ob er sich für dich lohnt.'), t('Click a search term', 'Klick auf einen Suchbegriff'), function () { return st.kw; }],
-    ['gaps', '#d-gb', t('Then you get the honest version', 'Dann kommt die ehrliche Ansage'), t('These findings are from our own website. We are not perfect either.', 'Diese Funde stammen von unserer eigenen Website. Auch bei uns ist nicht alles perfekt.')],
-    ['way', '#d-way', t('That becomes your plan', 'Daraus wird dein Plan'), t('You see who does what. Your part carries the label “You”.', 'Du siehst, wer was macht. Deine Aufgaben sind mit „Du“ markiert.'), t('Approve the plan', 'Gib den Plan frei'), function () { return st.plan; }],
-    ['overview', '#d-next', t('Your week on one page', 'Deine Woche auf einer Seite'), t('The dark card always shows the next thing that needs you.', 'Die dunkle Karte zeigt immer das Nächste, wofür du gebraucht wirst.'), t('Click “View”', 'Klick auf „Ansehen“')],
-    ['article', '#d-txt', t('A finished guide, waiting for you', 'Ein fertiger Ratgeber, der auf dich wartet'), t('This is a text from our own website. After your approval it goes live on WordPress, Shopify or TYPO3.', 'Der Text stammt von unserer eigenen Website. Nach deiner Freigabe geht er auf WordPress, Shopify oder TYPO3 online.'), t('Click “Approve”', 'Klick auf „Freigeben“'), function () { return st.art; }],
-    ['social', '#d-post', t('Posts in your brand’s look', 'Posts im Look deiner Marke'), t('You see your post the way it appears on LinkedIn. Colours, fonts and image style come from the website, that’s why every brand looks different.', 'Du siehst deinen Post so, wie er auf LinkedIn erscheint. Farben, Schriften und Bildstil kommen von der Website, deshalb sieht jede Marke anders aus.'), t('Click “Approve”', 'Klick auf „Freigeben“'), function () { return st.posts[0]; }],
-    ['site', '#d-ch', t('Errors on your website get fixed', 'Fehler auf deiner Website werden behoben'), t('Before and after stand side by side. If you change your mind, you undo it.', 'Vorher und nachher stehen nebeneinander. Überlegst du es dir anders, nimmst du es zurück.'), t('Click “Approve”', 'Klick auf „Freigeben“'), function () { return st.fix; }],
-    ['calendar', '#d-cal', t('Your calendar fills itself', 'Dein Kalender füllt sich von selbst'), t('Green is approved, yellow is waiting for you. Drafts reach you in time.', 'Grün ist freigegeben, Gelb wartet auf dich. Entwürfe landen rechtzeitig bei dir.')],
-    ['results', '#d-k', t('What comes of it', 'Was dabei herauskommt'), t('What works gets expanded, what doesn’t gets reworked. The next monthly plan starts with this knowledge.', 'Was läuft, wird ausgebaut, was nicht zieht, überarbeitet. Der nächste Monatsplan startet mit diesem Wissen.')],
-    ['end', null, t('That’s all there is to it', 'Mehr ist es nicht'), t('You approve, the rest runs. You can click through everything again at any time.', 'Du gibst frei, der Rest läuft. Du kannst dir alles jederzeit noch mal ansehen.')]];
-  /* views outside the guided path */
-  var X = { plan: ['plan', '#d-plan', t('All four weeks in a list', 'Alle vier Wochen als Liste'), t('Every task says why it is on the plan. Click one to open it.', 'Zu jeder Aufgabe steht, warum sie im Plan ist. Klick eine an, um sie zu öffnen.')],
-    about: ['about', '#d-fact', t('No invented claims', 'Keine erfundenen Behauptungen'), t('You confirm what is true about your company. Texts use only these facts.', 'Du bestätigst, was über deine Firma stimmt. Texte nutzen nur diese Fakten.')] };
-  var NAV = [['overview', t('Overview', 'Übersicht')], ['calendar', t('Calendar', 'Kalender')], ['plan', 'Plan'], ['results', t('Results', 'Ergebnisse')], ['about', t('About you', 'Über dich')]];
-  var OB = { start: 1, search: 1, gaps: 1, way: 1, end: 1 }, cur = 0, extra = '', shown = '';
+    ['overview', '#d-next', t('This is your overview', 'Das ist deine Übersicht'), t('This always shows you first what comes next. That is all you need to remember.', 'Hier siehst du immer zuerst, was als Nächstes dran ist. Mehr musst du dir nicht merken.')],
+    ['overview', '#d-pcs', t('You approve, we do the rest', 'Du gibst frei, wir machen den Rest'), t('Your team writes the texts. You read them, approve them or tell us what to change. Nothing goes out without your yes.', 'Dein Team schreibt die Texte. Du liest sie, gibst sie frei oder sagst, was anders sein soll. Ohne dein Ja geht kein Beitrag raus.')],
+    ['article', '#d-txt', t('Your guides', 'Deine Ratgeber'), t('A finished text for a term people really search for. After your approval it goes live on WordPress, Shopify or TYPO3.', 'Ein fertiger Text zu einem Begriff, nach dem wirklich gesucht wird. Nach deiner Freigabe geht er auf WordPress, Shopify oder TYPO3 online.')],
+    ['social', '#d-post', t('Your posts', 'Deine Posts'), t('This is how they appear on LinkedIn. Colours and fonts come from your website, that’s why every brand looks different.', 'So erscheinen sie auf LinkedIn. Farben und Schriften kommen von deiner Website, deshalb sieht jede Marke anders aus.')],
+    ['site', '#d-ch', t('Fixes on your website', 'Korrekturen auf deiner Website'), t('You see before and after. If you change your mind later, you undo it.', 'Du siehst vorher und nachher. Überlegst du es dir später anders, nimmst du es zurück.')],
+    ['calendar', '#d-cal', t('Your calendar', 'Dein Kalender'), t('Here you see which piece is planned for which day.', 'Hier siehst du, welcher Beitrag wann geplant ist.')],
+    ['results', '#d-k', t('Your results', 'Deine Ergebnisse'), t('Here you see what your marketing brings. These are real numbers from our client Lovelaice.', 'Hier siehst du, was dein Marketing bringt. Das sind echte Zahlen unseres Kunden Lovelaice.')],
+    ['overview', '[data-v=chat]', t('Questions? Just write to us', 'Fragen? Schreib uns einfach'), t('Here you can chat with your marketing team at any time. And now it’s your website’s turn.', 'Hier kannst du jederzeit mit deinem Marketing-Team chatten. Und jetzt ist deine Website dran.')]];
+  var NAV = [['overview', t('Overview', 'Übersicht')], ['calendar', t('Calendar', 'Kalender')], ['plan', 'Plan'], ['results', t('Results', 'Ergebnisse')], ['about', t('About you', 'Über dich')], ['chat', t('Ask GetMarketing', 'Frag GetMarketing')]];
+  var at = -1, shown = '', hole = $('.hole'), card = $('.tour-c');
 
   side.insertAdjacentHTML('beforeend', '<p class="dom">' + ic('globe') + '<span></span>' + ic('updown') + '</p>' + NAV.map(function (k) { return '<button data-v="' + k[0] + '">' + ic(k[0]) + '<span>' + k[1] + '</span></button>'; }).join(''));
-  function S() { return extra ? X[extra] : T[cur]; }
   function track(name, p) {
     try {
       if (window.amplitude && window.amplitude.track) window.amplitude.track(name, p);
       if (window.gtag) window.gtag('event', name.toLowerCase().replace(/ /g, '_'), p);
     } catch (e) {}
   }
-  function ring(scroll) {
-    var sel = S()[1], el = sel && $(sel, main);
-    $$('.ring', main).forEach(function (r) { r.classList.remove('ring'); });
-    if (!el) return;
-    el.classList.add('ring');
-    if (!scroll) return;
-    var r = el.getBoundingClientRect(), m = main.getBoundingClientRect();
-    if (r.top < m.top + 16 || r.top > m.bottom - 180) main.scrollTop += r.top - m.top - 24;
-  }
   function draw(top) {
     var y = main.scrollTop;
-    main.innerHTML = '<div class="v' + (OB[shown] ? ' obv' : '') + '"' + (top ? '' : ' style="animation:none"') + '>' + V[shown]() + '</div>';
+    main.innerHTML = '<div class="v"' + (top ? '' : ' style="animation:none"') + '><p class="demo-b"><span>' + t('You are in the demo with our website.', 'Du bist in der Demo mit unserer Website.') + '</span><button data-a="tour">' + t('Watch the tour again', 'Tour noch mal ansehen') + '</button><a href="' + SIGNUP + '">' + CTA + '</a></p>' + V[shown]() + '</div>';
     main.scrollTop = top ? 0 : y;
   }
-  function say() {
-    var s = S(), done = s[5] && s[5](), last = !extra && cur === T.length - 1;
-    coach.innerHTML = '<span class="coach-n">' + (cur + 1) + t(' of ', ' von ') + T.length + '</span><div class="coach-p"><i style="width:' + (cur + 1) / T.length * 100 + '%"></i></div><div aria-live="polite"><h3>' + s[2] + '</h3><p class="coach-t">' + s[3] + '</p>' + (s[4] && !done ? '<p class="coach-do">' + s[4] + '</p>' : '') + '</div><div class="coach-b"><button class="bk" aria-label="' + t('Back', 'Zurück') + '"' + (cur || extra ? '' : ' disabled') + '>←</button>' + (last ? '' : '<button class="nx">' + (extra ? t('Continue the tour', 'Weiter im Rundgang') : t('Next', 'Weiter')) + '</button>') + '</div>';
-  }
-  function show(v, first) {
-    var on = { article: 'plan', social: 'plan', site: 'plan' }[v] || v;
-    if (v !== shown || first) { shown = v; draw(true); }
-    app.classList.toggle('ob', !!OB[v]);
+  function open(v) {
+    var on = { article: 'plan', social: 'plan', site: 'plan' }[v] || v, same = v === shown;
+    shown = v; if (!same) draw(true);
     $('.dom span', side).textContent = v === 'results' ? 'Lovelaice' : 'getmarketing.team';
     $$('button', side).forEach(function (b) { var is = b.dataset.v === on; b.classList.toggle('on', is); if (is) { b.setAttribute('aria-current', 'page'); if (innerWidth <= 820) side.scrollLeft = b.offsetLeft - 60; } else b.removeAttribute('aria-current'); });
-    var ch = $('.chap [aria-current]', main); if (ch) ch.parentNode.scrollLeft = ch.offsetLeft - ch.parentNode.offsetLeft - 16;
-    say(); ring(true);
-    if (!first) track(v === 'end' ? 'Demo Completed' : 'Demo Step Viewed', { step: cur + 1, view: v, lang: c });
   }
-  function go(i, first) { extra = ''; cur = Math.max(0, Math.min(T.length - 1, i)); show(T[cur][0], first); }
-  function open(v) { if (X[v]) { extra = v; show(v); } else go(T.findIndex(function (s) { return s[0] === v; })); }
-  side.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) open(b.dataset.v); });
-  coach.addEventListener('click', function (e) { if (e.target.closest('.nx')) { if (extra) go(cur); else go(cur + 1); } else if (e.target.closest('.bk')) go(extra ? cur : cur - 1); else return; if ($('.nx', coach)) $('.nx', coach).focus({ preventScroll: true }); });
-  document.addEventListener('keydown', function (e) { if (e.target.isContentEditable) return; if (e.key === 'ArrowRight') go(cur + 1); else if (e.key === 'ArrowLeft') go(cur - 1); });
+  /* light around the place, card beside it; on small screens the card sits at the bottom edge */
+  function place() {
+    if (at < 0) return;
+    var el = $(T[at][1], app); if (!el) return;
+    var G = 16, vw = innerWidth, vh = innerHeight, phone = vw <= 820, inMain = main.contains(el), M = main.getBoundingClientRect(), W = Math.min(380, vw - 2 * G), y;
+    card.style.width = W + 'px';
+    var H = card.offsetHeight, end = phone ? vh - H - 2 * G : vh - G, r = el.getBoundingClientRect();
+    if (inMain) { y = r.top - M.top + main.scrollTop; main.scrollTop = M.top + y + r.height + 10 <= Math.min(end, M.bottom) ? 0 : y - 18; r = el.getBoundingClientRect(); }
+    else if (phone) { side.scrollLeft = el.offsetLeft - 60; r = el.getBoundingClientRect(); }
+    var pad = 5, top = Math.max(r.top - pad, inMain ? M.top + 4 : 4), bot = Math.min(r.bottom + pad, inMain ? Math.min(M.bottom - 4, end) : end), l = Math.max(r.left - pad, 4), w = Math.min(r.right + pad, vw - 4) - l;
+    var x;
+    if (phone) { x = (vw - W) / 2; y = vh - H - G; }
+    else {
+      y = Math.min(Math.max(r.top, G), vh - H - G);
+      if (r.right + G + W + G <= vw) x = r.right + G;
+      else if (r.left - G - W >= G) x = r.left - G - W;
+      else if (r.bottom + G + H + G <= vh) { x = r.left; y = r.bottom + G; }
+      else { x = r.left - G - W < G && r.left > 230 ? G : vw - W - 2 * G; y = vh - H - 2 * G; if (x === G) { W = Math.min(W, r.left - 2 * G); card.style.width = W + 'px'; y = Math.max(M.top + G, 0); } }
+    }
+    hole.style.cssText = 'top:' + top + 'px;left:' + l + 'px;width:' + w + 'px;height:' + (bot - top) + 'px;border-radius:' + (parseFloat(getComputedStyle(el).borderTopLeftRadius) + pad) + 'px';
+    card.style.left = x + 'px'; card.style.top = y + 'px';
+  }
+  function step(i) {
+    at = Math.max(0, Math.min(T.length - 1, i));
+    var s = T[at], last = at === T.length - 1;
+    open(s[0]); tour.hidden = false; app.inert = true;
+    card.innerHTML = '<div aria-live="polite"><p class="tour-n">' + (at + 1) + t(' of ', ' von ') + T.length + '</p><h3 id="tour-h">' + s[2] + '</h3><p>' + s[3] + '</p></div><div class="tour-b"><button class="skip">' + (last ? t('Look around first', 'Erst umsehen') : t('Skip', 'Überspringen')) + '</button>' + (at ? '<button class="btn alt bk">' + t('Back', 'Zurück') + '</button>' : '') + (last ? '<a class="btn" href="' + SIGNUP + '">' + t('Start for free', 'Kostenlos starten') + '</a>' : '<button class="btn nx">' + t('Next', 'Weiter') + '</button>') + '</div>';
+    place(); card.focus({ preventScroll: true });
+    track(last ? 'Demo Completed' : 'Demo Step Viewed', { step: at + 1, view: s[0], lang: c });
+  }
+  function end() { track('Demo Tour Closed', { step: at + 1, lang: c }); at = -1; tour.hidden = true; app.inert = false; main.scrollTop = 0; main.focus({ preventScroll: true }); }
+  card.addEventListener('click', function (e) { if (e.target.closest('.nx')) step(at + 1); else if (e.target.closest('.bk')) step(at - 1); else if (e.target.closest('.skip')) end(); });
+  document.addEventListener('keydown', function (e) {
+    if (at < 0) return;
+    if (e.key === 'Escape') end(); else if (e.key === 'ArrowRight' && at < T.length - 1) step(at + 1); else if (e.key === 'ArrowLeft' && at) step(at - 1);
+  });
+  addEventListener('resize', place);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
+  main.addEventListener('load', place, true);
+  side.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { open(b.dataset.v); track('Demo Action', { action: 'nav', view: shown, lang: c }); } });
+  $('.go', stage).addEventListener('click', function () { stage.hidden = true; app.hidden = false; step(0); });
   function slide(s, d) {
     var im = [].slice.call(s.children), mid = s.scrollLeft + s.clientWidth / 2, at = 0;
     var x = im.map(function (e) { return e.offsetLeft - s.offsetLeft + e.offsetWidth / 2; });
@@ -219,15 +201,8 @@
     var a = b.dataset.a, i = +b.dataset.i;
     if (a === 'sl') { slide($('.sl', b.parentNode), i); return; }
     track('Demo Action', { action: a, view: shown, lang: c });
-    if (a === 'again') { st = fresh(); go(0); return; }
-    if (a === 'scan') {
-      var L = t('Reading your website …|Checking demand on Google …|Comparing competitors …|Building your plan …', 'Website wird gelesen …|Nachfrage bei Google wird geprüft …|Wettbewerber werden verglichen …|Dein Plan entsteht …').split('|');
-      b.disabled = true; b.insertAdjacentHTML('afterend', '<ul class="scan" role="status">' + L.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>');
-      setTimeout(function () { if (shown === 'start') go(1); }, 2300); return;
-    }
-    if (a === 'plan') { st.plan = 1; go(4); return; }
+    if (a === 'tour') { step(0); return; }
     if (a === 'edit') { if (st.edit) $$('p,h3', $('#d-txt')).forEach(function (n, k) { if (k < 5) TX[k] = n.textContent; }); st.edit = !st.edit; st.no = 0; }
-    if (a === 'kw') st.kw = i;
     if (a === 'art') { st.art = 1; st.edit = st.no = 0; }
     if (a === 'no') st.no = 1;
     if (a === 'more') st.open[i] = 1;
@@ -235,11 +210,7 @@
     if (a === 'fix') st.fix = 1;
     if (a === 'undo') st.fix = 0;
     if (a === 'fact') st.fact = 1;
-    draw(false); say(); ring(false);
+    draw(false);
     if (a === 'edit' && st.edit) $('#d-txt').focus({ preventScroll: true });
-    if (a === 'kw' && innerWidth <= 1180) $('#d-why').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-    var f = !isNaN(i) && $('[data-a="' + a + '"][data-i="' + i + '"]', main);
-    if (f) f.focus({ preventScroll: true });
   });
-  go(0, true);
 })();
