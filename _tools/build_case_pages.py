@@ -47,7 +47,7 @@ CSS = """<style>
   .cs-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
   a.cs-card { display: flex; flex-direction: column; gap: 10px; padding: 28px 26px; background: #fff; border-radius: var(--r-card); box-shadow: var(--card-shadow); text-decoration: none; color: inherit; transition: transform .2s ease, box-shadow .2s ease; }
   a.cs-card:hover { transform: translateY(-3px); box-shadow: 0 24px 50px -28px rgba(13,29,21,.45); }
-  a.cs-card small { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--forest); }
+  a.cs-card small { font-size: 15px; font-weight: 600; color: var(--forest); }
   a.cs-card b { font-size: 34px; font-weight: 700; letter-spacing: -0.04em; line-height: 1.05; color: var(--black); }
   a.cs-card p { font-size: 15.5px; line-height: 1.55; color: #4A504C; flex: 1; }
   a.cs-card em { font-style: normal; font-weight: 600; color: var(--forest); }
@@ -82,7 +82,7 @@ def card_list(cases, lang):
     out = []
     for c in cases:
         n, l = c["stats"][lang][0]
-        out.append(f'<a class="cs-card" href="{BASE[lang]}{c["slug"][lang]}/"><small>{c["tag"][lang]}</small><b>{n}</b>'
+        out.append(f'<a class="cs-card" href="{BASE[lang]}{c["slug"][lang]}/"><b>{n}</b><small>{c["tag"][lang]}</small>'
                    f'<p>{c["card"][lang]}</p><em>{T[lang]["read"]}</em></a>')
     return '<div class="cs-cards">' + "".join(out) + "</div>"
 
@@ -117,7 +117,7 @@ def build():
                 "{LEAD}"])
             plain_h1 = S.re.sub(r"<[^>]+>", "", c["h1"][lang])
             S.page(lang, key, plain_h1 + t["suffix"], S.re.sub(r"<[^>]+>|&nbsp;", " ", c["card"][lang]).strip(),
-                   c["h1"][lang], (f'<img src="{c["logo"]}" alt="" style="display:block;height:40px;width:auto;margin:0 auto 18px;filter:brightness(0) invert(1)">' if c.get("logo") else "") + f'<span class="cs-tag">{c["tag"][lang]}</span><br>' + c["sub"][lang],
+                   c["h1"][lang], (f'<img src="{c["logo"]}" alt="" style="display:block;height:40px;width:auto;margin:0 auto 18px;filter:brightness(0) invert(1)">' if c.get("logo") else "") + c["sub"][lang],
                    action(lang), t["back"], body, [], S.PATHS[key][other])
         key = "cases"
         S.PATHS[key] = dict(BASE)

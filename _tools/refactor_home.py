@@ -33,7 +33,6 @@ def lead_section(old, lang):
   <span id="cta"></span>
   <div class="wrap lead-panel">
     <div class="lead-copy reveal">
-      <span class="eyebrow">{L["eyebrow"]}</span>
       <h2>{L["h2"]}</h2>
       <p class="intro">{L["intro"]}</p>
       <ul class="lead-gets">{gets}</ul>

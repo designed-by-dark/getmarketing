@@ -42,28 +42,28 @@ def ul(items, cls="lp-checks"):
 
 def split(h2, body, k="", flip=False, sid="", lead=""):
     return (f'<section class="lp-sec lp-split{" lp-flip" if flip else ""}"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}><div class="wrap lp-split-grid">'
-            f'<div class="lp-split-head reveal">{f"<span class={chr(34)}lp-k{chr(34)}>{k}</span>" if k else ""}<h2>{h2}</h2>{f"<p class={chr(34)}px-lead{chr(34)}>{lead}</p>" if lead else ""}</div>'
+            f'<div class="lp-split-head reveal"><h2>{h2}</h2>{f"<p class={chr(34)}px-lead{chr(34)}>{lead}</p>" if lead else ""}</div>'
             f'<div class="lp-split-body reveal">{body}</div></div></section>')
 
 
 def cards(h2, items, k="", sub="", sid=""):
     c = "".join(f'<div class="lpc-card"><span class="lp-num">{n}</span><h3>{t}</h3><p>{p}</p></div>' for n, t, p in items)
     return (f'<section class="lp-sec"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}><div class="wrap"><div class="sec-head reveal">'
-            f'{f"<span class={chr(34)}lp-k{chr(34)}>{k}</span>" if k else ""}<h2>{h2}</h2>{f"<p class={chr(34)}sec-sub{chr(34)}>{sub}</p>" if sub else ""}</div>'
+            f'<h2>{h2}</h2>{f"<p class={chr(34)}sec-sub{chr(34)}>{sub}</p>" if sub else ""}</div>'
             f'<div class="lp-body reveal"><div class="lpc-cards">{c}</div></div></div></section>')
 
 
 def table(h2, head, rows, k="", after=""):
     th = "".join(f'<th{" class=" + chr(34) + "gm" + chr(34) if i == len(head) - 1 else ""}>{h}</th>' for i, h in enumerate(head))
     tr = "".join("<tr>" + "".join(f'<td{" class=" + chr(34) + "gm" + chr(34) if i == len(r) - 1 else ""}>{c}</td>' for i, c in enumerate(r)) + "</tr>" for r in rows)
-    return (f'<section class="lp-sec lp-cmp"><div class="wrap"><div class="sec-head reveal">{f"<span class={chr(34)}lp-k{chr(34)}>{k}</span>" if k else ""}<h2>{h2}</h2></div>'
+    return (f'<section class="lp-sec lp-cmp"><div class="wrap"><div class="sec-head reveal"><h2>{h2}</h2></div>'
             f'<div class="lp-table reveal"><table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>'
             f'{f"<div class={chr(34)}lp-after reveal{chr(34)}><p>{after}</p></div>" if after else ""}</div></section>')
 
 
 def steps(h2, items, k="", sub=""):
     li = "".join(f'<div class="lpc-card ent-step"><span class="lp-num">{n}</span><h3>{t}</h3><p class="ent-price">{price}</p>{ul(pts, "ent-pts")}</div>' for n, t, price, pts in items)
-    return (f'<section class="lp-sec" id="stages"><div class="wrap"><div class="sec-head reveal">{f"<span class={chr(34)}lp-k{chr(34)}>{k}</span>" if k else ""}<h2>{h2}</h2>'
+    return (f'<section class="lp-sec" id="stages"><div class="wrap"><div class="sec-head reveal"><h2>{h2}</h2>'
             f'{f"<p class={chr(34)}sec-sub{chr(34)}>{sub}</p>" if sub else ""}</div><div class="lp-body reveal"><div class="lpc-cards ent-steps">{li}</div></div></div></section>')
 
 
@@ -88,7 +88,7 @@ PRICE_CSS = """<style>
   /* price ladder: three equal tiles, from the most expensive option to ours */
   .px-ladder { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .px-ladder > div { display: flex; flex-direction: column; gap: 6px; background: #fff; border-radius: 22px; padding: 28px 26px; box-shadow: var(--card-shadow); }
-  .px-ladder small { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6B706C; }
+  .px-ladder small { font-size: 15px; font-weight: 700; letter-spacing: 0; color: #6B706C; }
   .px-ladder b { font-size: clamp(26px, 2.6vw, 34px); font-weight: 700; letter-spacing: -0.03em; color: var(--black); line-height: 1.1; margin-top: 6px; }
   .px-ladder p { margin-top: 6px; font-size: 15.5px; line-height: 1.6; color: #4A504C; text-wrap: pretty; }
   .px-ladder > div.px-us { background: var(--forest); }
@@ -102,14 +102,14 @@ PRICE_CSS = """<style>
 
 def ent_band(k, h2, p, points, foot, btn, href):
     li = "".join(f"<li><b>{t}</b>{d}</li>" for t, d in points)
-    return (f'<section class="lp-sec"><div class="wrap"><div class="px-ent reveal"><div><span class="lp-k">{k}</span><h2>{h2}</h2><p>{p}</p></div>'
+    return (f'<section class="lp-sec"><div class="wrap"><div class="px-ent reveal"><div><h2>{h2}</h2><p>{p}</p></div>'
             f'<ul>{li}</ul><div class="px-ent-foot"><p>{foot}</p><a class="btn-hero" href="{href}">{btn}&nbsp;→</a></div></div></div></section>')
 
 
 def ladder(k, h2, sub, items, note):
     tiles = "".join(f'<div{" class=" + chr(34) + "px-us" + chr(34) if i == len(items) - 1 else ""}><small>{a}</small><b>{b}</b><p>{c}</p></div>'
                     for i, (a, b, c) in enumerate(items))
-    return (f'<section class="lp-sec"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">{k}</span><h2>{h2}</h2>'
+    return (f'<section class="lp-sec"><div class="wrap"><div class="sec-head reveal"><h2>{h2}</h2>'
             f'<p class="sec-sub">{sub}</p></div><div class="px-ladder reveal">{tiles}</div><p class="px-note reveal">{note}</p></div></section>')
 
 
@@ -370,7 +370,7 @@ MAIL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 
 def sup_cards(h2, items, k, sid):
     c = "".join(f'<div class="lpc-card sup-card"><span class="lp-num">{n}</span><h3>{t}</h3><p>{p}</p>{l}</div>' for n, t, p, l in items)
-    return (f'<section class="lp-sec" id="{sid}"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">{k}</span><h2>{h2}</h2></div>'
+    return (f'<section class="lp-sec" id="{sid}"><div class="wrap"><div class="sec-head reveal"><h2>{h2}</h2></div>'
             f'<div class="lp-body reveal"><div class="lpc-cards">{c}</div></div></div></section>')
 
 

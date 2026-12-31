@@ -62,7 +62,7 @@ def interest_script(value):
 def usecase(key, lang):
     c = UC[key][lang]
     find = S.split(c["find_h"], S.ul(c["find"]), k=c["find_k"], sid="problems").replace('class="lp-sec lp-split"', 'class="lp-sec lp-split uc-find"', 1)
-    wf = "".join(f'<article class="wf"><div class="wf-txt"><span class="wf-tag">{t}</span><h3>{h}</h3><p>{p}</p></div>{ui}</article>' for t, h, p, ui in c["wf"])
+    wf = "".join(f'<article class="wf"><div class="wf-txt"><h3>{h}</h3><p>{p}</p></div>{ui}</article>' for t, h, p, ui in c["wf"])
     workflows = f'<section class="ent-sec" id="workflows"><div class="wrap">{E.head(c["wf_h"], c["wf_sub"])}<div class="wf-grid reveal">{wf}</div></div></section>'
     tl = "".join(f'<div class="tl-step"><i>{n}</i><h3>{t}</h3><p class="tl-p">{p}</p>{S.ul(li, "")}</div>' for n, t, p, li in c["tl"])
     tl_h = "So läuft es ab dem ersten&nbsp;Tag" if lang == "de" else "How it runs from day&nbsp;one"
@@ -87,8 +87,8 @@ def hub(lang):
         rest = c["h1"].split('h1-rest">')[1].split("</span>")[0]
         title = rest[0].upper() + rest[1:]
         first = c["desc"].split(". ")[0].rstrip(".") + "."
-        return (f'<a class="uc-card" href="{url(k, lang)}"><small>{m[k][0]}</small><b>{title}</b>'
-                f'<p>{first}</p><em>{h["more"]}&nbsp;→</em></a>')
+        return (f'<a class="uc-card" href="{url(k, lang)}"><b>{m[k][0]}</b>'
+                f'<p>{title}. {first}</p><em>{h["more"]}&nbsp;→</em></a>')
     cards = "".join(card(k) for k in ORDER)
     grid = f'<section class="ent-sec" id="use-cases"><div class="wrap"><div class="uc-hub reveal">{cards}</div></div></section>'
     body = "\n\n".join([E.ENT_CSS, UC_CSS, grid, proof(UC["startups"][lang] | {

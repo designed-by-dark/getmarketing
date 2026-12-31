@@ -272,7 +272,7 @@ def render_section(h2, blocks, lang, faq, idx):
         if pairs:
             faq.extend(pairs)
             items = "".join(f'<details{" open" if i == 0 else ""}><summary>{inline(q)}</summary>' + "".join(f"<p>{inline(a)}</p>" for a in ans) + "</details>" for i, (q, ans) in enumerate(pairs))
-            return f'<section class="lp-sec lp-faq"><div class="wrap lp-faq-grid"><div class="lp-faq-head reveal"><span class="lp-k">{L["faq_k"]}</span>{head}</div><div class="lp-faq-list">{items}</div></div></section>'
+            return f'<section class="lp-sec lp-faq"><div class="wrap lp-faq-grid"><div class="lp-faq-head reveal">{head}</div><div class="lp-faq-list">{items}</div></div></section>'
     steps = step_paras(blocks)
     paras = [b for b in blocks if b[0] == "p" and not step_paras([b])]
     lists = [b for b in blocks if b[0] in ("ul", "ol")]
@@ -317,12 +317,12 @@ def render_section(h2, blocks, lang, faq, idx):
             if b[0] == "table": seen = True; continue
             (after if seen else before).append(b)
         def mix(bs): return "".join(list_html(k, v) if k in ("ul", "ol") else text_html([(k, v)]) for k, v in bs)
-        return f'<section class="lp-sec lp-cmp"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">{L["cmp_k"]}</span>{head}<div class="lp-lead">{mix(before)}</div></div>{tbl}<div class="lp-after">{mix(after)}</div></div></section>'
+        return f'<section class="lp-sec lp-cmp"><div class="wrap"><div class="sec-head reveal">{head}<div class="lp-lead">{mix(before)}</div></div>{tbl}<div class="lp-after">{mix(after)}</div></div></section>'
     # numbered steps written as bold paragraphs
     if len(steps) >= 3:
         step_w = "Schritt" if lang == "de" else "Step"
         cards = "".join(f'<div class="lpc-step reveal"><span class="lpc-chip"><span class="bolt-badge">{BOLT}</span>{step_w} {i + 1}</span><h3>{inline(a)}</h3><p>{inline(b)}</p></div>' for i, (a, b) in enumerate(steps))
-        return f'<section class="lp-sec lpc-steps-sec"><div class="wrap"><div class="sec-head reveal"><span class="lp-k">{L["how_k"]}</span>{head}<div class="lp-lead">{text_html(paras)}</div></div><div class="lpc-steps" style="--n:{min(len(steps), 5)}">{cards}</div></div></section>'
+        return f'<section class="lp-sec lpc-steps-sec"><div class="wrap"><div class="sec-head reveal">{head}<div class="lp-lead">{text_html(paras)}</div></div><div class="lpc-steps" style="--n:{min(len(steps), 5)}">{cards}</div></div></section>'
     # list-led section: cards or checks next to the text
     if lists:
         body_bits = []
@@ -641,7 +641,6 @@ def build_blog(p):
 
 <header class="blog-hero">
   <div class="blog-hero-inner">
-    {f'<span class="blog-eyebrow">{esc(p["eyebrow"])}</span>' if p.get("eyebrow") else ""}
     <h1>{blog_h1(h1)}</h1>
     {f'<p class="blog-lead">{inline(" ".join(lead))}</p>' if lead else ""}
     <div class="blog-meta"><img src="/darya.jpg" alt="" width="40" height="40" /><span><b>Darya Kablash</b> · {B["role"]}<br>{B["updated"]} {date_txt} · {mins} {B["read"]}</span></div>
