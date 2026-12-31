@@ -196,7 +196,7 @@ def build(slug, d):
 <script defer src="/site.js?v=8"></script>
 <script defer src="/home.js?v=11"></script>
 <script defer src="/lx.js?v=1"></script>
-<script defer src="/analytics.js?v=5"></script>
+<script defer src="/analytics.js?v=6"></script>
 <script defer src="/nav-menu.js?v=3"></script>
 </head>
 <body class="lp lx">
